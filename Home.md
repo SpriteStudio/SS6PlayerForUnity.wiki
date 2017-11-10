@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity　v1.0.0
+# SS6Player For Unity　v0.8.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -12,7 +12,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 
 
 ## プレイヤーの対応バージョンについて  
-- SS6PlayerForUnity Ver1.0.0
+- SS6PlayerForUnity Ver0.8.0
   - Unity2017   
   - SpriteStudio 6.0.0（メッシュ機能は未対応）
 [対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
