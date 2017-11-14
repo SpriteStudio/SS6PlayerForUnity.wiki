@@ -8,9 +8,6 @@
 - [「Overwrite Confirm」オプション](#Group-OverwriteConfirm)
 - [「Checking SSxx Version」オプション](#Group-CheckingSSxxVersion)
 - [ 高度(Advanced)なオプション](#Group-Advanced)
-    - [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
-    - [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
-    - [「Attribute data Packing」オプション](#Group-Advanced-AttributePacking)
 
 上記の中で、注意していただきたいのが「高度(Advanced)なオプション」の中にあるオプション群です。  
 基本的に「高度(Advanced)なオプション」の中にあるオプション群は、通常の状態でSS6Player for Unity（以降「SS6PU」）を使用している分には設定を変更する必要のないオプション群です。  
@@ -53,6 +50,11 @@
 また、変更する際でもSS6PUの詳細な仕様を十分に理解してから行うようにしてください（設定を間違えると誤動作などを起こす可能性があるオプション群です）。  
 
 ![Importer-SS6PU-AdvancedOverview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_Overview.jpg)
+
+- [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
+- [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
+- [「Attribute data Packing」オプション](#Group-Advanced-AttributePacking)
+
 
 ### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
