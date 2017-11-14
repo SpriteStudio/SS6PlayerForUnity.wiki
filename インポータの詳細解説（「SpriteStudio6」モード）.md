@@ -83,25 +83,49 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 ![Importer-SS6PU-OverwriteConfirm](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/OverwriteConfirm.jpg)
 
 ### <a name="Group-OverwriteConfirm-PrefabAnimation">Prefab-Animation
+チェックされていると、アニメーション用プレハブを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-PrefabEffect">Prefab-Effect
+チェックされていると、エフェクト用プレハブを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-DataCellMap">Data-CellMap
+チェックされていると、セルマップの静的データを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-DataAnimation">Data-Animation
+チェックされていると、アニメーションの静的データを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-DataEffect">Data-Effect
+チェックされていると、エフェクトの静的データを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-MaterialsForAnimation">Materials for Animation
+チェックされていると、アニメーション用のマテリアルを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-MaterialsForEffect">Materials for Effect
+チェックされていると、エフェクト用のマテリアルを上書しようとした場合に確認ダイアログが出ます。
+
 ### <a name="Group-OverwriteConfirm-Textures">Textures
+チェックされていると、テクスチャを上書しようとした場合に確認ダイアログが出ます。
 
 
 ## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
-このグループには、データのバージョンチェックを行って対応していないデータバージョンのチェックなどを行うかどうかのオプションがまとめられています。  
+このグループには、データのバージョンチェックを行って対応していないデータの無効バージョンのチェックなどを行うかどうかのオプションがまとめられています。  
+チェックされていない場合は、原則的に「対応しているデータより古いバージョンを検知した場合は、対応している最も古いバージョンとして」「対応しているデータより新しいバージョンを検知した場合は、対応している最も新しいバージョンとして」扱います。  
+※ただし、このオプションの設定をもってSpriteStudio5のデータを読むことはできません（SpriteStudio5のデータは互換性の関係で「読むことができません」ので、必ずSpriteStudio6で保存しなおしてからインポートしてください）。  
 ※本オプションは、将来的な予備のために搭載されていますので、現在は本オプション群は未チェック状態で構いません。
 
 ![Importer-SS6PU-CheckingVersion](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/CheckingSSxxVersion.jpg)
 
 ### <a name="Group-CheckingVersion-SSPJ">SSPJ(Project)
+チェックされていると、SpriteStudio6のプロジェクト（sspj）の無効バージョンチェックを行います。
+
 ### <a name="Group-CheckingVersion-SSCE">SSCE(CellMap)
+チェックされていると、SpriteStudio6のセルマップ（ssce）の無効バージョンチェックを行います。
+
 ### <a name="Group-CheckingVersion-SSAE">SSAE(Animation)
+チェックされていると、SpriteStudio6のアニメーション（ssae）の無効バージョンチェックを行います。
+
 ### <a name="Group-CheckingVersion-SSEE">SSEE(Effect)
+チェックされていると、SpriteStudio6のエフェクト（ssee）の無効バージョンチェックを行います。
 
 
 ## <a name="Group-Advanced"> 高度(Advanced)なオプション
