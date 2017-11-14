@@ -54,7 +54,7 @@
 
 ![Importer-SS6PU-AdvancedOverview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_Overview.jpg)
 
-### <a name="GroupAdvanced-NamingAssets">「Naming Assets」オプション
+### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
 主に、アセットバンドルなどにデータを格納する際に名前が重複しないようにするためのものですが、初期設定の段階で基本的には重複しないように設定されています（基本的に変更する必要のないオプションです）。  
 通常の使用方法では回避できないアセットバンドルへの格納状態などを制御する際に使用してください。
@@ -62,14 +62,14 @@
 ![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
 
 
-### <a name="GroupAdvanced-NamingAssetFolders">「Naming Asset-Folders」オプション
+### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
 これも[「Naming Assets」オプション](#GroupAdvanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
 
 ![Importer-SS6PU-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
 
 
-### <a name="GroupAdvanced-AttributePacking">「Attribute data Packing」オプション
+### <a name="Group-Advanced-AttributePacking">「Attribute data Packing」オプション
 アニメーションの各アトリビュートデータの格納形式を変更するためのオプション群です。  
 このオプションは、変更に際して相当なSS6PUの仕様への理解が必要になります。  
 各アトリビュートに対して使用不可能なデータ形式は選択できないようになっていますが、これらのデータ格納形式はデータの大きさやパフォーマンスに直結しますので、特段の理由とSS6PUへの理解がない限り操作しないでください。
