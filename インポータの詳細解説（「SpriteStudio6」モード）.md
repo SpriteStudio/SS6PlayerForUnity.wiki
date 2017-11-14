@@ -146,18 +146,40 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 ### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
 主に、アセットバンドルなどにデータを格納する際に名前が重複しないようにするためのものですが、初期設定の段階で基本的には重複しないように設定されています（基本的に変更する必要のないオプションです）。  
-通常の使用方法では回避できないアセットバンドルへの格納状態などを制御する際に使用してください。
+通常の使用方法では回避できないアセットバンドルへの格納状態などを制御する際に使用してください。  
+  
+指定によってどのようなアセット名になるかは、「State of Assets-Naming」のフォールドアウトを開くと表示されます。  
+  
+現在設定されているモード以外のモードの設定は操作できません。
 
 ![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
 
+### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
+インポートしたSpriteStudio6のプロジェクト（sspj）のファイル名を追加します。
+
 ### <a name="Group-Advanced-NamingAssets-Texture">Texture
+テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Animation
+アニメーション用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Effect
+エフェクト用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+アニメーションの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
+エフェクトの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
+アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
 ### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
+エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
 
 ### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
@@ -167,13 +189,28 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 ![Importer-SS6PU-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
 
 ### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+テクスチャを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-PrefabAnimation">Prefab-Animation
+アニメーション用プレハブを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-PrefabEffect">Prefab-Effect
+エフェクト用プレハブを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-DataCellMap">Data-CellMap
+セルマップの静的データを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-DataAnimation">Data-Animation
+アニメーションの静的データを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-DataEffect">Data-Effect
+エフェクトの静的データを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-MaterialAnimation">Material-Animation
+アニメーション用マテリアルを格納するサブフォルダ名を指定します。
+
 ### <a name="Group-Advanced-NamingAssetFolders-MaterialEffect">Material-Effect
+エフェクト用マテリアルを格納するサブフォルダ名を指定します。
 
 
 ### <a name="Group-Advanced-AttributePacking">「Attribute data Packing」オプション
