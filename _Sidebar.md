@@ -22,7 +22,7 @@
 - [アニメーションのラベル名について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
 - [再生フレームの検知について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
 - [シーンセーブ時などに出るWarningについて](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
-- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
+- [SS6での非表示方法の違いについて](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
 
 ### ダウンロード
 - [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.8.0.unitypackage?raw=true)
