@@ -29,5 +29,5 @@
 - [最新の開発版](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/develop.zip)
 - [過去のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/releases)
 
-### [お問い合わせ]
+### お問い合わせ
 - [お問い合わせ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki#inquiry)
