@@ -2,15 +2,15 @@
 
 ![Importer-SS6PU-Overview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Overview.jpg)
 
-- 「Basic」オプション
-- 「PreCalculation」オプション
-- 「Collider」オプション
-- 「Overwrite Confirm」オプション
-- 「Checking SSxx Version」オプション
--  高度(Advanced)なオプション
-    - 「Naming Assets」オプション
-    - 「Naming Asset-Folders」オプション
-    - 「Attribute data Packing」オプション
+- [「Basic」オプション](#Group-Basic)
+- [「PreCalculation」オプション](#Group-PreCalculation)
+- [「Collider」オプション](#Group-Collider)
+- [「Overwrite Confirm」オプション](#Group-OverwriteConfirm)
+- [「Checking SSxx Version」オプション](#Group-CheckingSSxxVersion)
+- [ 高度(Advanced)なオプション](#Group-Advanced)
+    - [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
+    - [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
+    - [「Attribute data Packing」オプション](#Group-Advanced-AttributePacking)
 
 上記の中で、注意していただきたいのが「高度(Advanced)なオプション」の中にあるオプション群です。  
 基本的に「高度(Advanced)なオプション」の中にあるオプション群は、通常の状態でSS6Player for Unity（以降「SS6PU」）を使用している分には設定を変更する必要のないオプション群です。  
