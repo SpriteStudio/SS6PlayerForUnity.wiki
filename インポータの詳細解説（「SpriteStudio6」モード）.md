@@ -19,23 +19,42 @@
 
 ![Importer-SS6PU-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Basic.jpg)
 
+### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
+### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
+### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
+### <a name="Group-Basic-TrackingAssets">"Tracking Assets
 
 ## <a name="Group-PreCalculation">「PreCalculation」オプション
-このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。
+このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。  
+※このグループは、Ver.0.8.0では対応していません。Ver.1.0.0までに実装される予定ですので、少々お待ちください。
 
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
+### <a name="Group-PreCalculation-FixSprite">Fix Sprite
+### <a name="Group-PreCalculation-TrimTransparentPixels">Trim transparent-pixels
 
 ## <a name="Group-Collider">「Collider」オプション
 このグループには、「あたり判定」データをインポートする時の設定を行うためのオプションがまとめられています。
 
 ![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
 
+### <a name="Group-Collider-AttachCollider">Attach Collider
+### <a name="Group-Collider-AttachRigidBody">Attach Rigid-Body
+### <a name="Group-Collider-SizeZ">Collider Size-Z
 
 ## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
 このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。
 
 ![Importer-SS6PU-OverwriteConfirm](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/OverwriteConfirm.jpg)
+
+### <a name="Group-OverwriteConfirm-PrefabAnimation">Prefab-Animation
+### <a name="Group-OverwriteConfirm-PrefabEffect">Prefab-Effect
+### <a name="Group-OverwriteConfirm-DataCellMap">Data-CellMap
+### <a name="Group-OverwriteConfirm-DataAnimation">Data-Animation
+### <a name="Group-OverwriteConfirm-DataEffect">Data-Effect
+### <a name="Group-OverwriteConfirm-MaterialsForAnimation">Materials for Animation
+### <a name="Group-OverwriteConfirm-MaterialsForEffect">Materials for Effect
+### <a name="Group-OverwriteConfirm-Textures">Textures
 
 
 ## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
@@ -43,6 +62,11 @@
 ※本オプションは、将来的な予備のために搭載されていますので、現在は本オプション群は未チェック状態で構いません。
 
 ![Importer-SS6PU-CheckingVersion](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/CheckingSSxxVersion.jpg)
+
+### <a name="Group-CheckingVersion-SSPJ">SSPJ(Project)
+### <a name="Group-CheckingVersion-SSCE">SSCE(CellMap)
+### <a name="Group-CheckingVersion-SSAE">SSAE(Animation)
+### <a name="Group-CheckingVersion-SSEE">SSEE(Effect)
 
 
 ## <a name="Group-Advanced"> 高度(Advanced)なオプション
