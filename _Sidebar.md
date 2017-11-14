@@ -17,19 +17,17 @@
 - [何も表示されない場合](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)  
 
 ### ご注意
-- [プロジェクトのスクリプト改行設定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Script-ReturnCode)
-- [当たり判定について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)
-- [制御用プレハブの更新について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
-- [アニメーションのラベル名について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
-- [再生フレームの検知について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
-- [シーンセーブ時などに出るWarningについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
-- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
-- [別アニメーションの付加について](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Child)
+- [当たり判定について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)
+- [制御用プレハブの更新について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
+- [アニメーションのラベル名について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
+- [再生フレームの検知について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
+- [シーンセーブ時などに出るWarningについて](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
+- [SS5での非表示方法の違いについて](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
 
 ### ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS5PlayerForUnity/blob/master/SS5PlayerForUnity_v1.5.17.unitypackage?raw=true)
-- [最新の開発版](https://github.com/SpriteStudio/SS5PlayerForUnity/archive/develop.zip)
-- [過去のバージョン](https://github.com/SpriteStudio/SS5PlayerForUnity/releases)
+- [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.8.0.unitypackage?raw=true)
+- [最新の開発版](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/develop.zip)
+- [過去のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/releases)
 
 ### [お問い合わせ]
-- [お問い合わせ](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki#inquiry)
+- [お問い合わせ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki#inquiry)
