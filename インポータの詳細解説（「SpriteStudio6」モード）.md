@@ -1,5 +1,7 @@
 インポータの「SpriteStudio6 Player」モードには、下記のオプション群があります。  
 
+![Importer-SS6PU-Overview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Overview.jpg)
+
 - 「Basic」オプション
 - 「PreCalculation」オプション
 - 「Collider」オプション
@@ -10,20 +12,70 @@
     - 「Naming Asset-Folders」オプション
     - 「Attribute data Packing」オプション
 
-上記の中で、注意していただきたいのが「高度(Advanced)なオプション」の下にあるオプション群です。  
+上記の中で、注意していただきたいのが「高度(Advanced)なオプション」の中にあるオプション群です。  
 基本的に「高度(Advanced)なオプション」の中にあるオプション群は、通常の状態でSS6Player for Unity（以降「SS6PU」）を使用している分には設定を変更する必要のないオプション群です。  
 むしろ、SS6PUの詳細な仕様を十分に理解していない状態で操作すると誤動作を招きかねないオプション群となります。  
 これらの値を変更する時には、十分な注意を払うようにしてください。
 
-## 「Basic」オプション
-## 「PreCalculation」オプション
-## 「Collider」オプション
-## 「Overwrite Confirm」オプション
-## 「Checking SSxx Version」オプション
-##  高度(Advanced)なオプション
-- 「Naming Assets」オプション
-- 「Naming Asset-Folders」オプション
-- 「Attribute data Packing」オプション
+## <a name="Group-Basic">「Basic」オプション
+このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
+
+![Importer-SS6PU-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Basic.jpg)
+
+
+## <a name="Group-PreCalculation">「PreCalculation」オプション
+このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。
+
+![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
+
+
+## <a name="Group-Collider">「Collider」オプション
+このグループには、「あたり判定」データをインポートする時の設定を行うためのオプションがまとめられています。
+
+![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
+
+
+## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
+このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。
+
+![Importer-SS6PU-OverwriteConfirm](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/OverwriteConfirm.jpg)
+
+
+## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
+このグループには、データのバージョンチェックを行って対応していないデータバージョンのチェックなどを行うかどうかのオプションがまとめられています。  
+※本オプションは、将来的な予備のために搭載されていますので、現在は本オプション群は未チェック状態で構いません。
+
+![Importer-SS6PU-CheckingVersion](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/CheckingSSxxVersion.jpg)
+
+
+## <a name="Group-Advanced"> 高度(Advanced)なオプション
+基本的に本オプション群はみだりに変更しないでください。  
+また、変更する際でもSS6PUの詳細な仕様を十分に理解してから行うようにしてください（設定を間違えると誤動作などを起こす可能性があるオプション群です）。  
+
+![Importer-SS6PU-AdvancedOverview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_Overview.jpg)
+
+### <a name="GroupAdvanced-NamingAssets">「Naming Assets」オプション
+各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
+主に、アセットバンドルなどにデータを格納する際に名前が重複しないようにするためのものですが、初期設定の段階で基本的には重複しないように設定されています（基本的に変更する必要のないオプションです）。  
+通常の使用方法では回避できないアセットバンドルへの格納状態などを制御する際に使用してください。
+
+![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
+
+
+### <a name="GroupAdvanced-NamingAssetFolders">「Naming Asset-Folders」オプション
+各データ別の格納サブフォルダ名を変更することができるオプション群です。  
+これも[「Naming Assets」オプション](#GroupAdvanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
+
+![Importer-SS6PU-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
+
+
+### <a name="GroupAdvanced-AttributePacking">「Attribute data Packing」オプション
+アニメーションの各アトリビュートデータの格納形式を変更するためのオプション群です。  
+このオプションは、変更に際して相当なSS6PUの仕様への理解が必要になります。  
+各アトリビュートに対して使用不可能なデータ形式は選択できないようになっていますが、これらのデータ格納形式はデータの大きさやパフォーマンスに直結しますので、特段の理由とSS6PUへの理解がない限り操作しないでください。
+
+![Importer-SS6PU-AdvancedAttributePacking](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_AttributeDataPacking.jpg)
+
 
 
 
