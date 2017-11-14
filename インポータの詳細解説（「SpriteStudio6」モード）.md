@@ -65,8 +65,17 @@
 ![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
 
 ### <a name="Group-Collider-AttachCollider">Attach Collider
+チェックされていた場合、SpriteStudio6上でパーツにあたり判定を設定していた場合に、パーツに対応するGameObjectにコライダが付加されます。  
+チェックされていない場合、SpriteStudio6上での設定に関わらず、GameObjectにコライダがつきません。
+
 ### <a name="Group-Collider-AttachRigidBody">Attach Rigid-Body
+チェックされていた場合、コライダにRigid-Bodyを設定します。  
+Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS6PUのアニメーションデータに指定する衝突時のコールバックの種類が変わるので、目的と実装にあわせて指定してください。
+
 ### <a name="Group-Collider-SizeZ">Collider Size-Z
+パーツが描画面に正対している（X軸回転やY軸回転していない）時のコライダのZ軸方向の厚みです。  
+あたり判定が円形である場合、コライダはカプセルになり、その円柱部の長さになります。  
+あたり判定が四角形である場合、コライダはボックスになり、直方体の厚みになります。
 
 ## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
 このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。
