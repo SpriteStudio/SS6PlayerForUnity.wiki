@@ -154,31 +154,31 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
 
-### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
+#### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
 インポートしたSpriteStudio6のプロジェクト（sspj）のファイル名を追加します。
 
-### <a name="Group-Advanced-NamingAssets-Texture">Texture
+#### <a name="Group-Advanced-NamingAssets-Texture">Texture
 テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Animation
+#### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Animation
 アニメーション用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Effect
+#### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Effect
 エフェクト用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+#### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
 セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+#### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
 アニメーションの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
+#### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
 エフェクトの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
+#### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
 アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
+#### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
 エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
 
@@ -188,28 +188,28 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
 
-### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+#### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
 テクスチャを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-PrefabAnimation">Prefab-Animation
+#### <a name="Group-Advanced-NamingAssetFolders-PrefabAnimation">Prefab-Animation
 アニメーション用プレハブを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-PrefabEffect">Prefab-Effect
+#### <a name="Group-Advanced-NamingAssetFolders-PrefabEffect">Prefab-Effect
 エフェクト用プレハブを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-DataCellMap">Data-CellMap
+#### <a name="Group-Advanced-NamingAssetFolders-DataCellMap">Data-CellMap
 セルマップの静的データを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-DataAnimation">Data-Animation
+#### <a name="Group-Advanced-NamingAssetFolders-DataAnimation">Data-Animation
 アニメーションの静的データを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-DataEffect">Data-Effect
+#### <a name="Group-Advanced-NamingAssetFolders-DataEffect">Data-Effect
 エフェクトの静的データを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-MaterialAnimation">Material-Animation
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialAnimation">Material-Animation
 アニメーション用マテリアルを格納するサブフォルダ名を指定します。
 
-### <a name="Group-Advanced-NamingAssetFolders-MaterialEffect">Material-Effect
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialEffect">Material-Effect
 エフェクト用マテリアルを格納するサブフォルダ名を指定します。
 
 
@@ -221,78 +221,78 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedAttributePacking](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_AttributeDataPacking.jpg)
 
-### <a name="Group-Advanced-AttributePacking-Status">[Common]Status
+#### <a name="Group-Advanced-AttributePacking-Status">[Common]Status
 非表示・左右上下反転・イメージ反転や描画チェイン情報の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-Position">[Common]Position
+#### <a name="Group-Advanced-AttributePacking-Position">[Common]Position
 X/Y/Z座標の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-Rotation">[Common]Rotation
+#### <a name="Group-Advanced-AttributePacking-Rotation">[Common]Rotation
 X/Y/Z軸回転の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-Scaling">[Common]Scaling
+#### <a name="Group-Advanced-AttributePacking-Scaling">[Common]Scaling
 X/Yスケールの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-ScalingLocal">[Common]ScalingLocal
+#### <a name="Group-Advanced-AttributePacking-ScalingLocal">[Common]ScalingLocal
 X/Yローカルスケールの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-RateOpacity">[Common]RateOpacity
+#### <a name="Group-Advanced-AttributePacking-RateOpacity">[Common]RateOpacity
 不透明度の格納形式を選択します。  
 このアトリビュートは、ローカル不透明度とマスク強度と格納領域を共有します。
 
-### <a name="Group-Advanced-AttributePacking-PartsColor">[Common]PartsColor
+#### <a name="Group-Advanced-AttributePacking-PartsColor">[Common]PartsColor
 パーツカラーの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PositionAnchor">[Common]PositionAnchor
+#### <a name="Group-Advanced-AttributePacking-PositionAnchor">[Common]PositionAnchor
 X/Yアンカー座標の格納形式を選択します。  
 ※設定項目は存在しますが、SS6PUはアンカーには非対応なので設定しても意味はありません（将来での対応もしくは拡張用に予約してあります）。
 
-### <a name="Group-Advanced-AttributePacking-RadiusCollision">[Common]RadiusCollision
+#### <a name="Group-Advanced-AttributePacking-RadiusCollision">[Common]RadiusCollision
 当たり半径の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-UserData">[Common]UserData
+#### <a name="Group-Advanced-AttributePacking-UserData">[Common]UserData
 ユーザーデータの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-Instance">[Common]Instance
+#### <a name="Group-Advanced-AttributePacking-Instance">[Common]Instance
 インスタンスの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-Effect">[Common]Effect
+#### <a name="Group-Advanced-AttributePacking-Effect">[Common]Effect
 エフェクトの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainCell">[Plain]Cell
+#### <a name="Group-Advanced-AttributePacking-PlainCell">[Plain]Cell
 （Fix Spriteがチェックされていない時の）参照セルの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainSizeForce">[Plain]SizeForce
+#### <a name="Group-Advanced-AttributePacking-PlainSizeForce">[Plain]SizeForce
 （Fix Spriteがチェックされていない時の）X/Yサイズの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">[Plain]VertexCorrection
+#### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">[Plain]VertexCorrection
 （Fix Spriteがチェックされていない時の）頂点変形の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">[Plain]OffsetPivot
+#### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">[Plain]OffsetPivot
 （Fix Spriteがチェックされていない時の）原点オフセットの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">[Plain]PositionTexture
+#### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">[Plain]PositionTexture
 （Fix Spriteがチェックされていない時の）UV X/Y移動の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">[Plain]ScalingTexture
+#### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">[Plain]ScalingTexture
 （Fix Spriteがチェックされていない時の）UV X/Yスケールの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">[Plain]RotationTexture
+#### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">[Plain]RotationTexture
 （Fix Spriteがチェックされていない時の）UV回転の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-FixIndexCellMap">[Fix]IndexCellMap
+#### <a name="Group-Advanced-AttributePacking-FixIndexCellMap">[Fix]IndexCellMap
 （Fix Spriteがチェックされている時の）参照セルのセルマップ番号の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-FixCoordinate">[Fix]Coordinate
+#### <a name="Group-Advanced-AttributePacking-FixCoordinate">[Fix]Coordinate
 （Fix Spriteがチェックされている時の）頂点座標の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-FixUV0">[Fix]UV0
+#### <a name="Group-Advanced-AttributePacking-FixUV0">[Fix]UV0
 （Fix Spriteがチェックされている時の）UV情報の格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-FixSizeCollision">[Fix]SizeCollision
+#### <a name="Group-Advanced-AttributePacking-FixSizeCollision">[Fix]SizeCollision
 （Fix Spriteがチェックされている時の）長方形コリジョンのサイズの格納形式を選択します。
 
-### <a name="Group-Advanced-AttributePacking-FixPivotCollision">[Fix]PivotCollision
+#### <a name="Group-Advanced-AttributePacking-FixPivotCollision">[Fix]PivotCollision
 （Fix Spriteがチェックされている時の）長方形コリジョンの原点情報の格納形式を選択します。
 
 ## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
