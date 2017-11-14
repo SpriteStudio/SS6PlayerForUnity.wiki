@@ -245,7 +245,7 @@ X/Yローカルスケールの格納形式を選択します。
 
 ### <a name="Group-Advanced-AttributePacking-PositionAnchor">[Common]PositionAnchor
 X/Yアンカー座標の格納形式を選択します。  
-※設定項目は存在しますが、SS6PUはアンカーには非対応なので設定しても意味はありません。将来対応か拡張用に予約してあります。
+※設定項目は存在しますが、SS6PUはアンカーには非対応なので設定しても意味はありません（将来での対応もしくは拡張用に予約してあります）。
 
 ### <a name="Group-Advanced-AttributePacking-RadiusCollision">[Common]RadiusCollision
 当たり半径の格納形式を選択します。
