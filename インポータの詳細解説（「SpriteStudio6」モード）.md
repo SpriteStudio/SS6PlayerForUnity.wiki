@@ -295,4 +295,10 @@ X/Yアンカー座標の格納形式を選択します。
 ### <a name="Group-Advanced-AttributePacking-FixPivotCollision">[Fix]PivotCollision
 （Fix Spriteがチェックされている時の）長方形コリジョンの原点情報の格納形式を選択します。
 
+## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
+### 「Stadard Uncompressed」（非圧縮）
+### 「Stadard CPE」（変化点抽出）
+### 「CPE & GOF-Flyweigh」（変化点抽出 + GOF's Flyweight pattern）
+### 「CPE & Interpolate」（変化点抽出 + 補間式）
+
 
