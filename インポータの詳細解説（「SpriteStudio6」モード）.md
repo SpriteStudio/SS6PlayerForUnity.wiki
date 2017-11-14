@@ -87,6 +87,15 @@
 
 ![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
 
+### <a name="Group-Advanced-NamingAssets-Texture">Texture
+### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Animation
+### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Effect
+### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
+### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
+### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
+
 
 ### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
@@ -94,14 +103,47 @@
 
 ![Importer-SS6PU-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
 
+### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+### <a name="Group-Advanced-NamingAssetFolders-PrefabAnimation">Prefab-Animation
+### <a name="Group-Advanced-NamingAssetFolders-PrefabEffect">Prefab-Effect
+### <a name="Group-Advanced-NamingAssetFolders-DataCellMap">Data-CellMap
+### <a name="Group-Advanced-NamingAssetFolders-DataAnimation">Data-Animation
+### <a name="Group-Advanced-NamingAssetFolders-DataEffect">Data-Effect
+### <a name="Group-Advanced-NamingAssetFolders-MaterialAnimation">Material-Animation
+### <a name="Group-Advanced-NamingAssetFolders-MaterialEffect">Material-Effect
+
 
 ### <a name="Group-Advanced-AttributePacking">「Attribute data Packing」オプション
 アニメーションの各アトリビュートデータの格納形式を変更するためのオプション群です。  
 このオプションは、変更に際して相当なSS6PUの仕様への理解が必要になります。  
-各アトリビュートに対して使用不可能なデータ形式は選択できないようになっていますが、これらのデータ格納形式はデータの大きさやパフォーマンスに直結しますので、特段の理由とSS6PUへの理解がない限り操作しないでください。
+各アトリビュートに対して使用不可能なデータ形式は選択できないようになっていますが、これらのデータ格納形式はデータの大きさやパフォーマンスに直結しますので、特段の理由とSS6PUへの理解がない限り操作しないでください。  
+一応、こちらに各格納形式の特性を記載しておきます。
 
 ![Importer-SS6PU-AdvancedAttributePacking](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_AttributeDataPacking.jpg)
 
-
+### <a name="Group-Advanced-AttributePacking-Status">[Common]Status
+### <a name="Group-Advanced-AttributePacking-Position">[Common]Position
+### <a name="Group-Advanced-AttributePacking-Rotation">[Common]Rotation
+### <a name="Group-Advanced-AttributePacking-Scaling">[Common]Scaling
+### <a name="Group-Advanced-AttributePacking-ScalingLocal">[Common]ScalingLocal
+### <a name="Group-Advanced-AttributePacking-RateOpacity">[Common]RateOpacity
+### <a name="Group-Advanced-AttributePacking-PartsColor">[Common]PartsColor
+### <a name="Group-Advanced-AttributePacking-PositionAnchor">[Common]PositionAnchor
+### <a name="Group-Advanced-AttributePacking-RadiusCollision">[Common]RadiusCollision
+### <a name="Group-Advanced-AttributePacking-UserData">[Common]UserData
+### <a name="Group-Advanced-AttributePacking-Instance">[Common]Instance
+### <a name="Group-Advanced-AttributePacking-Effect">[Common]Effect
+### <a name="Group-Advanced-AttributePacking-PlainCell">[Plain]Cell
+### <a name="Group-Advanced-AttributePacking-PlainSizeForce">[Plain]SizeForce
+### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">[Plain]VertexCorrection
+### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">[Plain]OffsetPivot
+### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">[Plain]PositionTexture
+### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">[Plain]ScalingTexture
+### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">[Plain]RotationTexture
+### <a name="Group-Advanced-AttributePacking-FixIndexCellMap">[Fix]IndexCellMap
+### <a name="Group-Advanced-AttributePacking-FixCoordinate">[Fix]Coordinate
+### <a name="Group-Advanced-AttributePacking-FixUV0">[Fix]UV0
+### <a name="Group-Advanced-AttributePacking-FixSizeCollision">[Fix]SizeCollision
+### <a name="Group-Advanced-AttributePacking-FixPivotCollision">[Fix]PivotCollision
 
 
