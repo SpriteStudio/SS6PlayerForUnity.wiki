@@ -20,9 +20,25 @@
 ![Importer-SS6PU-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Basic.jpg)
 
 ### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
+チェックされている場合、「制御プレハブ」を作成します。  
+「制御プレハブ」についてはこちらを参照してください。
+
 ### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
+チェックされている場合、指定されたインポート先のアセットフォルダの直下にインポートしたsspjファイルのボディ名のアセットフォルダを作成して、その下に全てのデータを（各サブフォルダを作成して）格納します。  
+チェックされていない場合は、指定されたインポート先のアセットフォルダの下に全てのデータを（各サブフォルダを作成して）格納します。
+
 ### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
-### <a name="Group-Basic-TrackingAssets">"Tracking Assets
+チェックされている場合、SpriteStudio6上でパーツが不可視（フレームコントロールのパーツ名の前の目のアイコンが閉じている）場合、そのパーツは「全てのフレームが非表示」としてインポートします（パーツが削除されるわけではありません）。  
+チェックされていない場合、SpriteStudio6上でのパーツの可視状態に関わらず、非表示のキーデータに従ってアニメーションをインポートします。
+
+### <a name="Group-Basic-TrackingAssets">Tracking Assets
+チェックされている場合、最初にインポートした後に、データ群の一部（例えばテクスチャのみ）を別のアセットフォルダなどに移動したりした場合に、再インポート時にアニメーション用プレハブとエフェクト用プレハブの内容を見て、データの移動先を追跡して上書インポートを行います。  
+チェックされていない場合、データの移動先の追跡を行わず、指定したアセットフォルダの下に（最初のインストールと同じように）データを作成します。  
+  
+注意点としては、アニメーション用プレハブとエフェクト用プレハブ（初期状態では「PrefabAnimation」「PrefabEffect」の中のプレハブ群）については、最初のインポート時と同じサブフォルダとファイル名でないと、追跡を行いません（この2種類のプレハブが、追跡の起点となるためです）。  
+また、制御用プレハブを作成する指定であった場合は、制御用プレハブも同様になります。  
+  
+削除されていたデータ等があった場合、最初のインポートと同じサブフォルダ名とファイル名で新規にデータが作成されます。
 
 ## <a name="Group-PreCalculation">「PreCalculation」オプション
 このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。  
@@ -31,7 +47,17 @@
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
 ### <a name="Group-PreCalculation-FixSprite">Fix Sprite
+チェックされていた場合、スプライトのデータを事前計算することで、プレーヤーのランタイムでの計算を行わないようにして、実行時の負荷を減らします。  
+ただし、チェック時には以下のようなデメリットが生じますので、目的にあわせて運用を判断してください。  
+- データが肥大する傾向にあります。
+- 動的セル変更・動的セルマップ変更の機能が使用できなくなります。
+
 ### <a name="Group-PreCalculation-TrimTransparentPixels">Trim transparent-pixels
+チェックされていた場合、セルのデータを事前に検査して、透明ピクセルを部分をなるだけ含まないセルの大きさに変更することで、GPUのフィルレートを稼ぎます。  
+ただし、チェック時には以下のようなデメリットが生じますので、目的にあわせて運用を判断してください。  
+- パーツカラーや動的パーツカラー（AdditionalColor）の効果状態が変わる可能性があります。
+- 動的セル変更の機能を使用した場合に結果が変わる場合があります。
+- 動的セルマップ変更・マテリアル書き換えによるテクスチャ変更の機能が（ほとんどの場合）期待通りの結果になりません。
 
 ## <a name="Group-Collider">「Collider」オプション
 このグループには、「あたり判定」データをインポートする時の設定を行うためのオプションがまとめられています。
