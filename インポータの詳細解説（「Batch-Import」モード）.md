@@ -24,6 +24,9 @@ SS6PU-Message: [Date imported] 月/日/年 時:分:秒 AM/PM UTCとの時差
 SS6PU-Message: [In charge] PC名 (ユーザー名)
 SS6PU-Message: Importing Start [インポートしたsspjファイルのフルパス]
 SS6PU-Message: Success
+SS6PU-Message: Importing Start [インポートしたsspjファイルのフルパス]
+SS6PU-Message: Success
+...
 ```
 インポートの途中で発生した警告やエラーなども出力されます。  
 
