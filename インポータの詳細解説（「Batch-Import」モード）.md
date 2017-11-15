@@ -1,12 +1,12 @@
 インポータの「Batch Import」モードには、下記のオプション群があります。  
 
+[本モードで使用する「バッチリスト」のリファレンスはこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%80%8C%E3%83%90%E3%83%83%E3%83%81%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+
 ![Importer-Batch-Overview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/Batch/Overview.jpg)
 
 - [Output log file](#Group-Basic-OutputLogFile)
 - [Not break processing when error occurs](#Group-Basic-NotBreakError)
 - [「Options」オプション](#Group-Options)
-
-[また、「Batch Import」モードで使用する「バッチリスト」ファイルのリファレンスはこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%80%8C%E3%83%90%E3%83%83%E3%83%81%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ## <a name="Group-Basic">基本オプション
 「Batch Import」モードの基本オプションは、（フォールドアウトでたたむことはできず）常に表示されています。  
