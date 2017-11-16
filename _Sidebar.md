@@ -23,7 +23,7 @@
 
 ### リファレンス
 - [スクリプト](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
-- [バッチインポートリスト](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%80%8C%E3%83%90%E3%83%83%E3%83%81%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+- [バッチインポート用リスト](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%80%8C%E3%83%90%E3%83%83%E3%83%81%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### ご注意
 - [当たり判定について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)
