@@ -21,7 +21,7 @@
 
 ### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
 チェックされている場合、「制御プレハブ」を作成します。  
-「制御プレハブ」についてはこちらを参照してください。
+[「制御プレハブ」（の目的と役割）についてはこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)
 
 ### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
 チェックされている場合、指定されたインポート先のアセットフォルダの直下にインポートしたsspjファイルのボディ名のアセットフォルダを作成して、その下に全てのデータを（各サブフォルダを作成して）格納します。  
