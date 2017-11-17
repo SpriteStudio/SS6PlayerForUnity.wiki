@@ -74,7 +74,7 @@ bool AnimationPlay(
 - frameRangeOffsetStart : 再生区間先頭オフセット
 - labelRangeEnd : 再生区間終端ラベル
 - frameRangeOffsetEnd : 再生区間終端オフセット
-- framePerSecond : 再生FPS（※常に0か省略記載してください）
+- framePerSecond : 再生FPS（※常に本引数は省略してください）
 
 ### 返値  
 true ... 成功  
@@ -100,7 +100,7 @@ timesPlayは「再生回数」で、1を指定するとループしない・0を
 styleは、Library_SpriteStudio6.KindStylePlayに定義される再生方法種別で、「NORMAL」なら単方向再生・「PINGPONG」なら往復再生を行います。  
 本値にPINGPONGを指定した場合、「区間を1往復したら、再生回数1回」とカウントされます。  
   
-framePerSecondは再生時の基準FPSを設定できますが、常に0もしくは省略記載を行ってください（主にインスタンスアニメーションの内部制御のために設置されている引数です）。  
+framePerSecondは再生時の基準FPSを設定できますが、常に省略してください（主にインスタンスアニメーションの内部制御のために設置されている引数です。この引数は予告なく削除される可能性があります）。  
   
 本関数は再生できないようなパラメータを与えられた場合（アニメーション番号が不正など）にエラーを返します。
 
