@@ -5,7 +5,7 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 ## <a name="Function-CountGetParts">アニメーション番号の取得
 ### 関数（動的）  
 ````
-public int CountGetParts()
+int CountGetParts()
 ````
 
 ### 引数  
@@ -23,7 +23,7 @@ public int CountGetParts()
 
 ### 関数（動的）  
 ````
-public int IDGetParts(string name)
+int IDGetParts(string name)
 ````
 
 ### 引数  
