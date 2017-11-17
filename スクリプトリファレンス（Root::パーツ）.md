@@ -19,9 +19,7 @@ public int CountGetParts()
 
 ### 関数（動的）  
 ````
-public int IDGetParts(  
-        string name  
-        )
+public int IDGetParts(string name)
 ````
 
 ### 引数  
