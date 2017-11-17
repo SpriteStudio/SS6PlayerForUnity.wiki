@@ -19,7 +19,7 @@ public int CountGetParts()
 
 ***
 
-## <a name="IDGetParts">パーツIDの取得
+## <a name="Function-IDGetParts">パーツIDの取得
 
 ### 関数（動的）  
 ````
