@@ -121,10 +121,10 @@ void AnimationStop(
 ### 引数  
 - indexTrack : トラック番号
 - flagJumpEnd : 停止後のマスタトラックフレームの扱い   
-true ... 終端までフレームを飛ばす  
+true ... フレームを終端にジャンプさせる  
 false ... 停止時点フレームのまま
 - flagJumpEndSlave : 停止後のスレーブトラックフレームの扱い  
-true ... 終端までフレームを飛ばす  
+true ... フレームを終端にジャンプさせる  
 false ... 停止時点フレームのまま
 
 ### 返値  
