@@ -2,7 +2,9 @@
 
 ## <a name="Function-CountGetParts">アニメーション番号の取得
 ### 関数（動的）  
+````
 public int CountGetParts()
+````
 
 ### 引数  
 
@@ -16,9 +18,11 @@ public int CountGetParts()
 ## <a name="CountGetParts">パーツIDの取得
 
 ### 関数（動的）  
+````
 public int IDGetParts(  
         string name  
         )
+````
 
 ### 引数  
 - name : パーツ名
