@@ -140,4 +140,32 @@ indexTrackに「-1」を設定すると、「全てのトラックのアニメ�
 
 ***
 
+## <a name="Function-AnimationPause">アニメーション再生の一時停止
+
+### 関数（動的）  
+````
+bool AnimationPause(
+        int indexTrack,
+        bool flagSwitch
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- flagSwitch : 一時停止状態  
+true ... 一時停止  
+false ... 一時停止解除
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定トラックのアニメーション再生を停止します。  
+再生していないトラックに対して本関数を使用すると、falseを返します。  
+  
+indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
+その際の返値は「全ての（再生中）トラックへの設定に成功」した時にtrueを返します。  
+
+***
 
