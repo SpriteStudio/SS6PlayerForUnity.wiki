@@ -105,3 +105,36 @@ framePerSecondは再生時の基準FPSを設定できますが、常に省略し
   
 本関数は再生できないようなパラメータを与えられた場合（アニメーション番号が不正など）にエラーを返します。
 
+***
+
+## <a name="Function-AnimationStop">アニメーション再生の停止
+
+### 関数（動的）  
+````
+void AnimationStop(
+        int indexTrack,
+        bool flagJumpEnd = false,
+        bool flagJumpEndSlave = false
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- flagJumpEnd : 停止後のマスタトラックフレームの扱い   
+true ... 終端までフレームを飛ばす  
+true ... 停止時点フレームのまま
+- flagJumpEndSlave : 停止後のスレーブトラックフレームの扱い  
+true ... 終端までフレームを飛ばす  
+true ... 停止時点フレームのまま
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定トラックのアニメーション再生を停止します。  
+本関数で再生を停止した場合、停止した状態から再度再生復帰することはできません（そのような停止の場合、原則としてAnimationPauseを使用してください）。
+
+***
+
+
