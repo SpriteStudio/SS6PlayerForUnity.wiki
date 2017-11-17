@@ -1,1 +1,104 @@
-※編集中
+SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）のアニメーション管理関係の機能群のスクリプトリファレンスです。
+
+***
+
+## <a name="Function-CountGetAnimation">アニメーション数の取得
+### 関数（動的）  
+````
+public int CountGetAnimation()
+````
+
+### 引数  
+
+### 返値  
+アニメーション数  
+-1 ... 失敗（エラー）
+
+### 解説  
+所有しているアニメーション数を取得します。  
+
+***
+
+## <a name="Function-IndexGetAnimation">アニメーション番号の取得
+
+### 関数（動的）  
+````
+public int IndexGetAnimation(string name)
+````
+
+### 引数  
+- name : アニメーション名
+
+### 返値  
+アニメーション番号
+-1 ... 失敗（エラー）
+
+### 解説  
+アニメーション名からアニメーション番号を取得します。  
+アニメーションの再生開始で、必ずこの値が必要になります。  
+  
+アニメーションのオブジェクト（シーン上の実体に限らず、その元になっているプレハブなど）が同一である限り、アニメーション名とアニメーション番号は静的に一対になっています（元のデータが再インポートなどで変わらない限り、名前に対応したアニメーション番号が変わることはありません）。  
+そのため、使用する頻度が高いアニメーションの場合、目的のアニメーション番号をキャッシュ（最初に取得して、その値を保持）しておくことを推奨します。  
+  
+アニメーション番号は、「0 ～ CountGetAnimation-1」の値をとります。  
+
+***
+
+## <a name="Function-AnimationPlay">アニメーション再生の開始
+
+### 関数（動的）  
+````
+public bool AnimationPlay(
+        int indexTrack,
+        int indexAnimation = -1,
+        int timesPlay = -1,
+        int frameOffset = int.MinValue,
+        float rateTime = float.NaN,
+        Library_SpriteStudio6.KindStylePlay style = Library_SpriteStudio6.KindStylePlay.NO_CHANGE,
+        string labelRangeStart = null,
+        int frameRangeOffsetStart = int.MinValue,
+        string labelRangeEnd = null,
+        int frameRangeOffsetEnd = int.MaxValue,
+        int framePerSecond = 0
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- indexAnimation : アニメーション番号
+- timesPlay : 再生回数
+- frameOffset : 再生開始オフセットフレーム
+- rateTime : 再生速度
+- style : 再生スタイル
+- labelRangeStart : 再生区間先頭ラベル
+- frameRangeOffsetStart : 再生区間先頭オフセット
+- labelRangeEnd : 再生区間終端ラベル
+- frameRangeOffsetEnd : 再生区間終端オフセット
+- framePerSecond : 再生FPS（※常に0か省略記載してください）
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定したトラックでアニメーションの再生を開始します。  
+引数の省略記載設定値（引数の後ろに=で書かれている値）は「同じトラックで直前に再生した時の設定のまま」を意味します。  
+
+indexTrackに「-1」を設定すると、「現在再生している全てのトラックのアニメーション再生を停止し・トラック0で再生を開始」します。  
+  
+再生区間は「labelRangeStartが示すフレーム+frameRangeOffsetStart」～「labelRangeEndが示すフレーム+frameRangeOffsetEnd」で、ループ時も本区間が適用されます（ただし、指定された開始・終端位置がアニメーションの有効フレーム外の場合、有効フレーム内に修正されます）。  
+frameStartがアニメーション中に発見できない場合、再生区間の先頭基準位置は指定アニメーションの先頭になります。  
+frameEndがアニメーション中に発見できない場合、再生区間の終端基準位置は指定アニメーションの末尾になります。  
+frameOffsetは、再生区間の先頭からのオフセットフレーム数です。  
+  
+rateTimeは再生速度の係数（倍率）で、2.0fなら倍速、0.5fなら半分速になります。
+また、本値に負数を設定すると逆再生を行います。
+  
+timesPlayは「再生回数」で、1を指定するとループしない・0を指定すると無限ループ指定となります。  
+指定された再生回数を再生終了すると、再生終了時のコールバックが行われます。  
+  
+KindStyleは、Library_SpriteStudio6.KindStylePlayに定義される再生方法種別で、「NORMAL」なら単方向再生・「PINGPONG」なら往復再生を行います。  
+本値にPINGPONGを指定した場合、「区間を1往復したら、再生回数1回」とカウントされます。  
+  
+本関数は再生できないようなパラメータを与えられた場合（アニメーション番号が不正など）にエラーを返します。
+
