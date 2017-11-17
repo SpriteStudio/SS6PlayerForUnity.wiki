@@ -30,7 +30,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 [スクリプトの解説はこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ## <a name="sample">サンプルプログラム
-sampledevelopブランチにアニメーション制御のサンプルが含まれていますので参考にしてください。  
+[sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。  
 
 ## ご注意・プレイヤーの制限
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
