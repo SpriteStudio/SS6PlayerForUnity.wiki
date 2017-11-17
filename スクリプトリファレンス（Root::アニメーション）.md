@@ -5,7 +5,7 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 ## <a name="Function-CountGetAnimation">アニメーション数の取得
 ### 関数（動的）  
 ````
-public int CountGetAnimation()
+int CountGetAnimation()
 ````
 
 ### 引数  
@@ -23,7 +23,7 @@ public int CountGetAnimation()
 
 ### 関数（動的）  
 ````
-public int IndexGetAnimation(string name)
+int IndexGetAnimation(string name)
 ````
 
 ### 引数  
@@ -48,7 +48,7 @@ public int IndexGetAnimation(string name)
 
 ### 関数（動的）  
 ````
-public bool AnimationPlay(
+bool AnimationPlay(
         int indexTrack,
         int indexAnimation = -1,
         int timesPlay = -1,
