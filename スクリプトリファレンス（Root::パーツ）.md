@@ -1,5 +1,7 @@
 アニメーション制御用クラス（Script_SpriteStudio6_Root）のパーツ管理関係の機能群のスクリプトリファレンスです。
 
+***
+
 ## <a name="Function-CountGetParts">▼ アニメーション番号の取得
 ### 関数（動的）  
 ````
