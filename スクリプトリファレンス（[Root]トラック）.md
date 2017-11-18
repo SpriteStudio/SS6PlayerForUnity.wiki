@@ -132,6 +132,9 @@ indexTrackSlaveに「-1」を指定すると、マスタトラックで実行さ
 indexTrackに「-1」を設定することができるのは、「全トラックのトランジションを解除する」場合のみで、その際にはindexTrackSlaveは必ず「-1」である必要があります。  
   
 timeの単位は秒で、1.0で1秒を表します。  
+このtimeは、トラックの再生速度（[AnimationPlay関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-AnimationPlay)などで与えたrateTime）の影響を受けません。  
+影響を受けるのは、[FunctionTimeElapse（時間経過管理関数定義）](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89#Property-FunctionTimeElapse)に定義された関数が返す時間に対してのみです。  
+  
 トランジションは「必ずtimeで終了」し、その最中にマスタまたはスレーブのアニメーション再生が終了状態になっても、必ず遷移にはtime秒の時間を要します（その期間、アニメーションもトランジションも終了したことにはなりません。つまり、後述のトランジション終了のコールバックは、必ず本関数からtime後に起こることになります）。  
 マスタとスレーブで再生されているアニメーションのブレンド率は、「本関数実行からの経過時間 / time」の値（0.0～1.0）になります。  
 ※トランジション中には、アニメーション全体の再生終了コールバック（FunctionPlayEnd）も働きません。再生終了コールバックは、全てのトラックでアニメーションが終了しており・全てのトランジションも終了している段階で発行されます。
