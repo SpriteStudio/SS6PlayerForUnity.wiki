@@ -170,6 +170,7 @@ indexTrackに「-1」を設定すると、「全てのトラックのアニメ�
 ***
 
 ## <a name="Function-AnimationSetRateTime">アニメーション再生の速度変更
+※本関数は近日中（Ver.0.8.x）に関数名を変更する予定です（予定名「RateTimeGet」）。  
 
 ### 関数（動的）  
 ````
