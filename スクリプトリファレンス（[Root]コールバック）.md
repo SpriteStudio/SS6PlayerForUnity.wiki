@@ -9,9 +9,9 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 Library_SpriteStudio6.CallBack.FunctionTimeElapse FunctionTimeElapse
 ````
 
-### 定義関数型
+### 定義関数型（デリゲート定義）
 ````
-float Function(Script_SpriteStudio6_Root scriptRoot)
+delegate float Function(Script_SpriteStudio6_Root scriptRoot)
 ````
 
 ### 定義関数引数  
