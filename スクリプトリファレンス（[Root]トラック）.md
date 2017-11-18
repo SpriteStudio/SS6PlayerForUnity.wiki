@@ -77,9 +77,34 @@ false ... 失敗（エラー）
 この機能を使用することで、ひとつのアニメーションオブジェクトに対して、複数のアニメーションを合成して反映することができます。  
   
 idPartに「-1」を設定すると、全てのパーツに対してindexTrackを設定します（「idPart=0・flagChildParts=true」と同じ動作を行います）。  
+パーツIDは、[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)で取得してください。  
   
 flagChildPartsは、「true時はidPartsの子パーツにもindexTrackを設定」「false時はidPartsのみにindexTrackを設定」の動作となります。  
 
 ***
 
+
+## <a name="Function-TrackTransition">トラックトランジション開始
+
+### 関数（動的）  
+````
+bool TrackTransition(
+        int indexTrack,
+        int indexTrackSlave,
+        float time,
+        bool flagCancelPauseAfterTransition
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- indexTrackSlave: トラック番号
+- time: トラック番号
+- flagCancelPauseAfterTransition: 子パーツの扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
 
