@@ -132,10 +132,7 @@ false ... 失敗（エラー）
   
 indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
   
-flagJumpEndとflagJumpEndSlaveの値は、それぞれ
-true時は「フレームを終端にジャンプさせる」  
-false時は「停止時点フレームのまま」  
-の動作になります。  
+flagJumpEndとflagJumpEndSlaveの値は、それぞれ「true時はフレームを終端にジャンプさせる」「false時は停止時点フレームのまま」の動作となります。  
   
 本関数で再生を停止した場合、停止した状態から再度再生復帰することはできません（そのような停止の場合、原則としてAnimationPauseを使用してください）。
 
@@ -154,8 +151,6 @@ bool AnimationPause(
 ### 引数  
 - indexTrack : トラック番号
 - flagSwitch : 一時停止状態  
-true ... 一時停止  
-false ... 一時停止解除
 
 ### 返値  
 true ... 成功  
@@ -167,6 +162,8 @@ false ... 失敗（エラー）
   
 indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
 その際の返値は「全ての（再生中）トラックへの設定に成功」した時にtrueを返します。  
+  
+flagSwitchは、「true時は一時停止」「false時は一時停止解除」の動作となります。  
 
 ***
 
