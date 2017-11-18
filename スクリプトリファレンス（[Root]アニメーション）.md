@@ -86,8 +86,9 @@ false ... 失敗（エラー）
 
 indexTrackに「-1」を設定すると、「現在再生している全てのトラックのアニメーション再生を停止し・トラック0で再生を開始」します。  
 特に再生トラックが1つしかない場合は、本引数は0もしくは-1で構いません。  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
   
-indexAnimationは[IndexGetAnimation関数](#Function-IndexGetAnimation)で取得されたアニメーション番号です（0オリジン）。  
+indexAnimationは[IndexGetAnimation関数](#Function-IndexGetAnimation)で取得された0オリジンのアニメーション番号です。  
   
 再生区間は「labelRangeStartが示すフレーム+frameRangeOffsetStart」～「labelRangeEndが示すフレーム+frameRangeOffsetEnd」で、ループ時も本区間が適用されます（ただし、指定された開始・終端位置がアニメーションの有効フレーム外の場合、有効フレーム内に修正されます）。  
 frameStartがアニメーション中に発見できない場合、再生区間の先頭基準位置は指定アニメーションの有効フレーム区間先頭になります。  
@@ -132,6 +133,8 @@ false ... 失敗（エラー）
 ### 解説  
 指定トラックのアニメーション再生を停止します。  
   
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+  
 indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
   
 flagJumpEndとflagJumpEndSlaveの値は、それぞれ「true時はフレームを終端にジャンプさせる」「false時は停止時点フレームのまま」の動作となります。  
@@ -162,6 +165,8 @@ false ... 失敗（エラー）
 指定トラックのアニメーション再生を停止します。  
 再生していないトラックに対して本関数を使用すると、falseを返します。  
   
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+  
 indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
 その際の返値は「全ての（再生中）トラックへの設定に成功」した時にtrueを返します。  
   
@@ -191,6 +196,8 @@ false ... 失敗（エラー）
 ### 解説  
 指定トラックの再生アニメーションの再生速度を変更します。  
 再生していないトラックに対して本関数を使用すると、falseを返します。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
   
 indexTrackに「-1」を設定すると、「全ての再生しているトラックのアニメーション再生速度を変更」します。  
   
