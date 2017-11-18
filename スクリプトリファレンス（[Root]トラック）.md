@@ -52,4 +52,34 @@ countに0以下の値を与えないでください（明確なトラック数�
 
 ***
 
+## <a name="Function-TrackConnectParts">再生トラックをパーツに接続
+
+### 関数（動的）  
+````
+bool TrackConnectParts(
+        int idParts,
+        int indexTrack,
+        bool flagChildParts = false
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- indexTrack : トラック番号
+- flagChildParts : 子パーツの扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定パーツに、指定トラックの再生アニメーションを反映するように設定します。  
+この機能を使用することで、ひとつのアニメーションオブジェクトに対して、複数のアニメーションを合成して反映することができます。  
+  
+idPartに「-1」を設定すると、全てのパーツに対してindexTrackを設定します（「idPart=0・flagChildParts=true」と同じ動作を行います）。  
+  
+flagChildPartsは、「true時はidPartsの子パーツにもindexTrackを設定」「false時はidPartsのみにindexTrackを設定」の動作となります。  
+
+***
+
 
