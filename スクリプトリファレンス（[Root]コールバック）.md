@@ -2,7 +2,7 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ***
 
-## <a name="Function-FunctionTimeElapse">時間経過管理関数定義
+## <a name="Property-FunctionTimeElapse">時間経過管理関数定義
 
 ### プロパティ（動的）  
 ````
