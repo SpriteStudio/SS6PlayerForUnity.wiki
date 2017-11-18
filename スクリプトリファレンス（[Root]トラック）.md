@@ -163,5 +163,3 @@ int IndexGetTrackSlave(int indexTrack)
 indexTrackは「0 ～ CountGetTrack-1」の値である必要があります（0オリジンの番号です）。  
   
 ただし、スレーブ側のトラックを指定して、マスタ側のトラック番号を取得することはできませんので、注意してください。  
-
-
