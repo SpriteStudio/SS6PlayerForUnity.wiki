@@ -203,7 +203,7 @@ indexTrackに「-1」を設定すると、「全ての再生しているトラ�
   
 再生速度をアプリケーションの都合で変更する方法には、  
 「本関数を使用してトラックのアニメーション再生速度を変更する方法」  
-「FunctionTimeElapseで時間経過管理関数を設定する方法」  
+「[FunctionTimeElapse](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89#Property-FunctionTimeElapse)で時間経過管理関数を設定する方法」  
 の2つが存在します。  
 ※この2つの方法はそれぞれ独立して動作させることが可能です。  
   
