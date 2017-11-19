@@ -144,6 +144,48 @@ flagCancelPauseAfterTransitionは、大半の場合スレーブ側が一時停�
   
 トランジション終了のタイミングは、マスタトラックのFunctionPlayEndTrackに登録されている関数でコールバックを受けることができます（トラック再生終了コールバック受領関数と同じになりますが、トランジション終了の場合スレーブトラック情報なども渡されますので、明確にどちらかの判別がつきます）。  
 
+***
+
+## <a name="Function-IndexGetAnimationTrack">トラックで再生中のアニメーション番号の取得
+
+### 関数（動的）  
+````
+int IndexGetAnimationTrack(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+トラックで再生しているのアニメーション番号  
+-1 ... エラー
+
+### 解説  
+指定トラックで再生しているのアニメーション番号を取得します。  
+再生していないトラックに対して本関数を使用すると、最近の再生アニメーション番号を返します。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+***
+
+## <a name="Function-IndexGetTrack">パーツに接続されているトラック番号の取得
+
+### 関数（動的）  
+````
+int IndexGetTrack(int idParts)
+````
+
+### 引数  
+- idParts : パーツ番号
+
+### 返値  
+パーツに接続されているトラック番号  
+-1 ... エラー / 未接続
+
+### 解説  
+指定パーツに接続されている再生トラック番号を取得します。  
+  
+idPartsは[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)を使用して取得してください。
 
 ***
 
@@ -166,7 +208,6 @@ int IndexGetTrackSlave(int indexTrack)
 indexTrackは「0 ～ CountGetTrack-1」の値である必要があります（0オリジンの番号です）。  
   
 ただし、スレーブ側のトラックを指定して、マスタ側のトラック番号を取得することはできませんので、注意してください。  
-
 
 ***
 
@@ -209,4 +250,28 @@ indexTrackに「-1」を設定すると、「全ての再生しているトラ�
 という点です（そしてその差が、使い分けのガイドラインでもあります）。  
   
 似た機能ではあるので、アプリケーションの実装を考慮して・設計と実装が混乱しないように留意してください。  
+
+***
+
+## <a name="Function-RateTimeGet">再生の速度取得
+※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」になっています。  
+
+### 関数（動的）  
+````
+float RateTimeGet(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+現在の再生速度（1.0で等速）  
+float.NaN ... エラー
+
+### 解説  
+指定トラックの現在の再生速度を取得します。  
+再生していないトラックに対して本関数を使用すると、最近の再生速度を返します。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
 
