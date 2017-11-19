@@ -91,7 +91,7 @@ nullを設定するとコールバックは発行されません。
 Library_SpriteStudio6.CallBack.FunctionControlEndTrackPlay FunctionPlayEndTrack
 
 ※「FunctionPlayEndTrack[トラック番号] 」でのアクセスです。
-　「FunctionPlayEndTrack」は配列への参照なので直接変更しないでください（正常動作の保証をしません）。
+　「FunctionPlayEndTrack」は配列への参照なので操作しないでください（正常動作の保証をしません）。
 ````
 
 ### 定義関数型
