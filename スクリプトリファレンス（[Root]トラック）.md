@@ -273,4 +273,26 @@ float.NaN ... エラー
   
 indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
 
+***
 
+## <a name="Function-PlayTimesGetRemain">残り再生（ループ）回数の取得
+
+### 関数（動的）  
+````
+int PlayTimesGetRemain(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+残りの再生（ループ）回数  
+0 ... 無限ループ（終らない）  
+-1 ... エラー
+
+### 解説  
+指定トラックの残りの再生回数を取得します。  
+
+1が「現在の再生区間」を指しますので、「残りのループ回数」は「本関数-1」になります。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
