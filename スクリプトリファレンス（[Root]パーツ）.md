@@ -72,9 +72,11 @@ false ... 失敗（エラー）
   
 idPartsに「-1」を指定すると、「アニメーションオブジェクト自体に非表示状態を設定」します。  
 一見すると、「idPartsを0・flagInvolveChildrenをtrue」を指定した場合と同じように見えます（そして結果もほぼ同じになります）が、用途が明確に異なるので注意してください。  
+※「パーツIDが0」は「Rootパーツ」を意味し・全てのアニメーションパーツは「Rootパーツの子パーツ」なので、「idPartsを0・flagInvolveChildrenをtrue」は、すなわち「全てのパーツ」の意味に直結します。  
+  
 idPartsを-1にした場合は、[インスペクタのHide Force](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC#IntialPlaySetting-HideForce)と同じもので、有効なidParts（0 ～ CountGetParts-1）での指定と別に働きます（優先度としては最上位なります）。  
 一方「idPartsを0・flagInvolveChildrenをtrue」は「全てのパーツに非表示状態を設定」します。  
-そのため、idPartsを「-1」に指定した設定を再設定するには（同様に）idPartsに「-1」を指定して再設定する必要があります（同様に、「idPartsを0・flagInvolveChildrenをtrue」の場合は、「idPartsを0・flagInvolveChildrenをtrue」か「全てのパーツに対して」再設定を行う必要があります）。
+そのため、idPartsを「-1」に指定した設定を再設定するには（同様に）idPartsに「-1」を指定して再設定する必要があります（同様に、「idPartsを0・flagInvolveChildrenをtrue」の場合は、「idPartsを0・flagInvolveChildrenをtrue」か「（forループなどで）全てのパーツに対して」再設定を行う必要があります）。  
   
 flagInvolveChildrenに「true」に指定すると、idPartsが示すパーツの子パーツに対しても、flagSwitchを設定します。  
 
