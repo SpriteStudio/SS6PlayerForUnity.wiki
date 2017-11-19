@@ -146,11 +146,11 @@ flagCancelPauseAfterTransitionは、大半の場合スレーブ側が一時停�
 
 ***
 
-## <a name="Function-IndexGetAnimationTrack">トラックで再生中のアニメーション番号の取得
+## <a name="Function-IndexGetAnimation">トラックで再生中のアニメーション番号の取得
 
 ### 関数（動的）  
 ````
-int IndexGetAnimationTrack(int indexTrack)
+int IndexGetAnimation(int indexTrack)
 ````
 
 ### 引数  
