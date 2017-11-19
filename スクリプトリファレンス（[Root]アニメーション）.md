@@ -175,11 +175,11 @@ flagSwitchは、「true時は一時停止」「false時は一時停止解除」�
 ***
 
 ## <a name="Function-AnimationSetRateTime">アニメーション再生の速度変更
-※本関数は近日中（Ver.0.8.x）に関数名を変更する予定です（予定名「RateTimeGet」）。  
+※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」に関数名になっています。  
 
 ### 関数（動的）  
 ````
-bool AnimationSetRateTime(
+bool RateTimeGet(
         int indexTrack,
         float rateTime
     )
