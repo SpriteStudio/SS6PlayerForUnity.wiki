@@ -2,6 +2,53 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ***
 
+## <a name="Function-StatusGetPlay">再生状態を取得
+### 関数（動的）  
+````
+bool StatusGetPlay(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+true ... 再生状態  
+false ... エラー / 停止状態
+
+### 解説  
+再生トラックがアニメーションを再生しているかを取得します。  
+具体的には、AnimationPlayが行われた後に、アニメーションが終了するか・AnimationStopされるまでの間であるか……となります。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+indexTrackに「-1」を指定すると、アニメーションオブジェクトそのものが再生状態にあるかを取得します。  
+  
+同種のプロパティに「（アニメーションオブジェクトとトラック制御にそれぞれ）StatusIsPlaying」がありますが、これらのプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
+
+***
+
+## <a name="Function-StatusGetPause">一時停止状態を取得
+### 関数（動的）  
+````
+bool StatusGetPause(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+true ... 一時停止状態  
+false ... エラー / 一時停止していない / 再生状態にない
+
+### 解説  
+再生トラックがアニメーションを再生かつ一時停止状態であるかを取得します。  
+  
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+indexTrackに「-1」を指定すると、「全ての再生しているトラックが一時停止状態」である場合にtrueを返します（この状態をアニメーション全体が一時停止状態だと解釈します。トランジション中であっても全ての再生状態のトラックが一時停止であればアニメーション全体が一時停止と解釈します）。  
+  
+同種のプロパティに「StatusIsPause」がありますが、これらのプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
+
+***
+
 ## <a name="Function-CountGetTrack">再生トラック数の取得
 ### 関数（動的）  
 ````
