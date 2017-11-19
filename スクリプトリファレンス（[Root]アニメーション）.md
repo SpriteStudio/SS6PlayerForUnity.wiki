@@ -174,7 +174,7 @@ flagSwitchは、「true時は一時停止」「false時は一時停止解除」�
 
 ***
 
-## <a name="Function-RateTimeSet">アニメーション再生の速度変更
+## <a name="Function-RateTimeSet">再生の速度変更
 ※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」になっています。  
 
 ### 関数（動的）  
