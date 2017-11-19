@@ -182,12 +182,12 @@ delegate void Function(
 原則、**本コールバックはアニメーションのパーツ更新処理の途中で発生しますので、再生状態に影響を与える処理を行わないでください**。  
 できるだけ簡素な処理（次のUpdateなどで処理をする内容を設定する）だけに留めてください。  
   
-本コールバック受領関数のuserDataについては、下記の内容を取得可能です。  
-- Number : ユーザーデータに格納されている数値をuintで取得（事前にIsNumberがtrueであることで存在を確認することを推奨します）
-- NumberInt : ユーザーデータに格納されている数値をintで取得（事前にIsNumberがtrueであることで存在を確認することを推奨します）
-- Rectangle : ユーザーデータに格納されている矩形情報をRectで取得（事前にIsRectangleがtrueであることで存在を確認することを推奨します）
-- Coordinate : ユーザーデータに格納されている座標情報をVector2で取得（事前にIsCoordinateがtrueであることで存在を確認することを推奨します）
-- Text : ユーザーデータに格納されているテキストをstringで取得（事前にIsTextがtrueであることで存在を確認することを推奨します）
+本コールバック受領関数のuserDataからは、下記の内容を取得可能です。  
+- userData.Number : ユーザーデータに格納されている数値をuintで取得（事前にIsNumberがtrueであることで存在を確認することを推奨します）
+- userData.NumberInt : ユーザーデータに格納されている数値をintで取得（事前にuserData.IsNumberがtrueであることで存在を確認することを推奨します）
+- userData.Rectangle : ユーザーデータに格納されている矩形情報をRectで取得（事前にuserData.IsRectangleがtrueであることで存在を確認することを推奨します）
+- userData.Coordinate : ユーザーデータに格納されている座標情報をVector2で取得（事前にuserData.IsCoordinateがtrueであることで存在を確認することを推奨します）
+- userData.Text : ユーザーデータに格納されているテキストをstringで取得（事前にuserData.IsTextがtrueであることで存在を確認することを推奨します）
 
 注意点として、userDataはアニメーションのマスタデータ内に保持しているユーザーデータの簡易（シャロー）コピーです。  
 そのため、特に「userData.Text」を書き換えると（string型が参照型であるため）、マスタデータを書き変えてしまうため、原則、userDataを書き換えることはしないようにしてください。  
