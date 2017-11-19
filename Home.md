@@ -14,10 +14,9 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
   
 [対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 
-- SS6PlayerForUnity Ver0.8.0
+- SS6PlayerForUnity Ver0.8.0 : [バージョン履歴詳細（Ver0.8.0～Ver1.0.0）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)
   - Unity 2017.1.0 以降   
   - SpriteStudio 6.0.0（メッシュ機能は未対応）  
-  - [バージョン履歴詳細（Ver0.8.0～Ver1.0.0）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)
 
 ## <a name="StartUp">初めての方
 ※準備中
