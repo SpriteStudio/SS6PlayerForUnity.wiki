@@ -40,9 +40,8 @@ int IDGetParts(string name)
 アニメーションのオブジェクト（シーン上の実体に限らず、その元になっているプレハブなど）が同一である限り、パーツ名とIDは静的に一対になっています（元のデータが再インポートなどで変わらない限り、名前に対応したパーツIDが変わることはありません）。  
 そのため、使用する頻度が高いパーツの場合、目的のパーツIDをキャッシュ（最初に取得して、その値を保持）しておくことを推奨します。  
   
-nameに「root」を指定すると、「Rootパーツ（SpriteStudio6のフレームコントロール上で一番上にある、全てのパーツの親になっているパーツ）」のパーツIDを答えます（RootパーツのIDは常に0です）。  
-  
 パーツIDは、「0 ～ CountGetParts-1」の値をとります。  
+※Rootパーツ（全てのパーツの親パーツで、SpriteStudio6上のフレームコントロールで一番上にあるパーツ）は常に0になります。
 
 ***
 
@@ -74,7 +73,7 @@ false ... 失敗（エラー）
   
 idPartsに「-1」を指定すると、「アニメーションオブジェクト自体に非表示状態を設定」します。  
 一見すると、「idPartsを0・flagInvolveChildrenをtrue」を指定した場合と同じように見えます（そして結果もほぼ同じになります）が、用途が明確に異なるので注意してください。  
-※「パーツIDが0」は「Rootパーツ」を意味し・全てのアニメーションパーツは「Rootパーツの子パーツ」なので、「idPartsを0・flagInvolveChildrenをtrue」は、すなわち「全てのパーツ」の意味に直結します。  
+※「パーツIDが0」は常に「Rootパーツ」で・全てのアニメーションパーツは「Rootパーツの子パーツ」なので、「idPartsを0・flagInvolveChildrenをtrue」は、すなわち「全てのパーツ」の指定になります。  
   
 idPartsを-1にした場合は、[インスペクタのHide Force](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC#IntialPlaySetting-HideForce)と同じもので、有効なidParts（0 ～ CountGetParts-1）での指定と別に働きます（優先度としては最上位なります）。  
 一方「idPartsを0・flagInvolveChildrenをtrue」は「全てのパーツに非表示状態を設定」します。  
