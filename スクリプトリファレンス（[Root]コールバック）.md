@@ -133,9 +133,51 @@ delegate void Function(
 通常のトラック再生終了時のコールバックでは、（[「再生終了検知」コールバック](#Variable-FunctionPlayEnd)のように）トランジションの終了を待つことは行いません。  
 ※トランジション中でも、そのトラックのアニメーションが再生停止した時点を取得することができます。  
   
-原則、本関コールバックはアニメーションの1処理サイクル分の処理が終了したタイミングで発生しますが、特に後続のトラックの再生終了コールバックやアニメーション再生終了コールバックなどの処理が残っていますので、特に他のトラック等に対する再生状態に影響を与える処理を行わないことを推奨します。  
+原則、本コールバックはアニメーションの1処理サイクル分の処理が終了したタイミングで発生しますが、特に後続のトラックの再生終了コールバックやアニメーション再生終了コールバックなどの処理が残っていますので、特に他のトラック等に対する再生状態に影響を与える処理を行わないことを推奨します。  
 できるだけ簡素な処理（次のUpdateなどで処理をする内容を設定する）だけに留めることを推奨します。  
 
 ***
 
+## <a name="Variable-FunctionUserData">ユーザーデータ検知
 
+### 変数（動的）  
+````
+Library_SpriteStudio6.CallBack.FunctionUserData FunctionUserData
+````
+
+### 定義関数型
+````
+delegate void Function(
+        Script_SpriteStudio6_Root scriptRoot,
+        string nameParts,
+        int indexParts,
+        int indexAnimation,
+        int frameDecode,
+        int frameKeyData,
+        ref Library_SpriteStudio6.Data.Animation.Attribute.UserData userData,
+        bool flagWayBack
+    )
+````
+
+### 定義関数引数  
+- scriptRoot : 呼出元のアニメーションオブジェクト
+- nameParts : 検知されたパーツ名
+- indexParts : 検知されたパーツID（namePartsのパーツID）
+- indexAnimation : 再生アニメーション番号
+- frameDecode : デコードした時の再生フレーム
+- frameKeyData : ユーザーデータが定義されているフレーム
+- userData : ユーザーデータ（簡易コピー）
+- flagWayBack : 往復再生時の往路・復路の種別
+
+### 定義関数返値  
+（なし）
+
+### 解説  
+パーツのユーザーデータを検知した時に発行されるコールバックの受領関数（デリゲート）を定義します。  
+  
+本コールバックは、MonoBehaviour.LateUpdateのタイミングで発生します。  
+本コールバックは、インスタンスアニメーション内のユーザーデータはコールバックしません（子アニメーションはユーザーデータの検知処理が行われません）。  
+アニメーション処理内のコールバックの詳細タイミングについては、[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9#Cycle)。  
+  
+原則、本関コールバックはアニメーションの1処理サイクル分の処理が終了したタイミングで発生しますが、特に後続のトラックの再生終了コールバックやアニメーション再生終了コールバックなどの処理が残っていますので、特に他のトラック等に対する再生状態に影響を与える処理を行わないことを推奨します。  
+できるだけ簡素な処理（次のUpdateなどで処理をする内容を設定する）だけに留めることを推奨します。  
