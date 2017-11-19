@@ -254,7 +254,6 @@ indexTrackに「-1」を設定すると、「全ての再生しているトラ�
 ***
 
 ## <a name="Function-RateTimeGet">再生の速度取得
-※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」になっています。  
 
 ### 関数（動的）  
 ````
