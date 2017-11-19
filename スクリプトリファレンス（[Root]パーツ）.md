@@ -42,12 +42,49 @@ int IDGetParts(string name)
   
 パーツIDは、「0 ～ CountGetParts-1」の値をとります。  
 
+***
+
+## <a name="Function-HideSet">パーツの強制非表示設定
+
+### 関数（動的）  
+````
+bool HideSet(
+        int idParts,
+        bool flagSwitch,
+        bool flagInvolveChildren=false
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- flagSwitch : 非表示状態
+- flagInvolveChildren : 子パーツへの設定の扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+パーツの強制的な非表示状態を設定します。  
+本関数で非表示を設定すると、アニメーションのデータの如何を問わず、パーツが非表示になります。  
+  
+パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
+  
+パーツIDに「-1」を指定すると、アニメーションオブジェクト自体を非表示に設定します。  
+一見すると、「idPartsを0・flagInvolveChildrenをtrue」に設定した場合と同じように見えますが（そして結果もほぼ同じになります）、用途が明確に異なるので注意してください。
+idPartsを-1にした場合は、[インスペクタのHide Force](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC#IntialPlaySetting-HideForce)と同じもので、有効なidParts（0 ～ CountGetParts-1）での指定と別に働きます（優先度としては最上位なります）。  
+そのため、idParts「idPartsを0・flagInvolveChildrenをtrue」とは設定後の再設定方法が異なります。  
+idPartsを「-1」に指定した場合は、表示状態に戻すには同様にidPartsに「-1」を設定して再設定を行う必要があります（同様に、「idPartsを0・flagInvolveChildrenをtrue」の場合は、「idPartsを0・flagInvolveChildrenをtrue」か「全てのパーツに対して」再設定を行う必要があります）。
+  
+flagInvolveChildrenに「true」に指定すると、idPartsが示すパーツの子パーツに対しても、flagSwitchを設定します。  
+
+flagSwitchは「trueで強制的に非表示」「falseでアニメーションデータでの指定に従う（表示）」動作になります。  
 
 ***
 
 ## <a name="Function-RootGetHighest">最親Rootの取得
 
-### 関数（静的）  
+### 関数（動的）  
 ````
 Script_SpriteStudio6_Root RootGetHighest()
 ````
@@ -88,4 +125,8 @@ gameObjectを起点とし子のGameObjectを走査して、最初に発見され
 gameObjectの直下（直子）にあるGameObject群までは「最初に発見された＝最も浅い階層にある」ということが保証されますが、孫以上の階層になった場合、「最初に発見された＝最も浅い階層にある」ということが保証されなくなります。  
   
 flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず、直子のGameObject群から走査を開始します。
+
+
+***
+
 
