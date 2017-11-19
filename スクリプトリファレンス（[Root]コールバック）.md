@@ -122,6 +122,7 @@ delegate void Function(
 トラックの再生が終了した時に発行されるコールバックの受領関数（デリゲート）を定義します。  
 [（トラック）トランジション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-TrackTransition)
 の終了時にもこの関数が呼び出されます。  
+nullを設定するとコールバックは発行されません。  
   
 本コールバックは、MonoBehaviour.LateUpdateのタイミングで発生します。  
 本コールバックは、インスタンスアニメーションであっても関数が定義してあれば発行されますが、インスタンスアニメーションは「常にトラックは0しか使用しない」仕様になっていますので、取得できるタイミングとしては「再生終了検知」のコールバックとほぼ差異がありません。  
@@ -174,6 +175,7 @@ delegate void Function(
 
 ### 解説  
 パーツのユーザーデータを検知した時に発行されるコールバックの受領関数（デリゲート）を定義します。  
+nullを設定するとコールバックは発行されません。  
   
 本コールバックは、MonoBehaviour.LateUpdateのタイミングで発生します。  
 本コールバックは、インスタンスアニメーション内のユーザーデータはコールバックしません（子アニメーションはユーザーデータの検知処理が行われません。子アニメーションの本コールバックを設定しても、検知処理自体がスキップされますので実効しません）。  
@@ -208,5 +210,93 @@ delegate void Function(
 - できる限り1つのパーツにまとめて配置する
 
 ことを推奨します（ユーザーデータが設置されているパーツが少ない程パフォーマンスの助けになる上、フレームスキップ時の優先性を気にしなくてすみます）。
+
+***
+
+## <a name="Variable-FunctionCollider">コライダ（進入・離脱・継続）接触検知
+※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter」「FunctionColliderOnTriggerExit」「FunctionColliderOnTriggerStay」になっています。  
+
+### 変数（動的）  
+````
+Library_SpriteStudio6.CallBack.FunctionCallBackCollider FunctionColliderEnter
+Library_SpriteStudio6.CallBack.FunctionCallBackCollider FunctionColliderExit
+Library_SpriteStudio6.CallBack.FunctionCallBackCollider FunctionColliderStay
+````
+
+### 定義関数型
+````
+delegate void Function(
+        Script_SpriteStudio6_Root instanceRoot,
+        string nameParts,
+        int idParts,
+        Collider collider,
+        Collider pair
+    )
+````
+
+### 定義関数引数  
+- scriptRoot : 呼出元のアニメーションオブジェクト
+- nameParts : 接触検知されたパーツ名
+- indexParts : 接触検知されたパーツID（namePartsのパーツID）
+- collider : namePartsが持っているコライダ
+- pair: 接触しているコライダ
+
+### 定義関数返値  
+（なし）
+
+### 解説  
+パーツに設定されているコライダへのコライダ接触を検知した時に発行されるコールバックの受領関数（デリゲート）を定義します。  
+- FunctionColliderEnter : 接触開始（進入）
+- FunctionColliderStay : 接触（継続）
+- FunctionColliderExit : 接触終了（離脱）
+になります。  
+nullを指定すると、コールバックを発生しません。  
+    
+本コールバックは、MonoBehaviour.OnTrigger～（コライダ接触処理）のタイミングで発生し、同関数のラッパです。  
+FunctionCollision～がコリジョン型の接触検知ですので、[インポータの「Collider」のオプション群](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)の設定と併用しながら、アプリケーションの都合で使い分けてください。
+
+***
+
+## <a name="Variable-FunctionCollision">コリジョン（進入・離脱・継続）接触検知
+※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter 」「FunctionCollisionOnTriggerExit」「FunctionCollisionOnTriggerStay」になっています。  
+
+### 変数（動的）  
+````
+Library_SpriteStudio6.CallBack.FunctionCallBackCollision FunctionCollisionEnter
+Library_SpriteStudio6.CallBack.FunctionCallBackCollision FunctionCollisionExit
+Library_SpriteStudio6.CallBack.FunctionCallBackCollision FunctionCollisionStay
+````
+
+### 定義関数型
+````
+delegate void Function(
+        Script_SpriteStudio6_Root instanceRoot,
+        string nameParts,
+        int idParts,
+        Collider collider,
+        Collision contacts
+    )
+````
+
+### 定義関数引数  
+- scriptRoot : 呼出元のアニメーションオブジェクト
+- nameParts : 接触検知されたパーツ名
+- indexParts : 接触検知されたパーツID（namePartsのパーツID）
+- collider : namePartsが持っているコライダ
+- contacts : 接触しているコリジョン
+
+### 定義関数返値  
+（なし）
+
+### 解説  
+パーツに設定されているコライダへのコリジョン接触を検知した時に発行されるコールバックの受領関数（デリゲート）を定義します。  
+- FunctionCollisionEnter : 接触開始（進入）
+- FunctionCollisionStay : 接触（継続）
+- FunctionCollisionExit : 接触終了（離脱）
+になります。  
+nullを指定すると、コールバックを発生しません。  
+    
+本コールバックは、MonoBehaviour.OnCollision～（コライダ接触処理）のタイミングで発生する、同関数群のラッパです。  
+FunctionCollider～がコライダ型の接触検知ですので、[インポータの「Collider」のオプション群](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)の設定と併用しながら、アプリケーションの都合で使い分けてください。
 
 
