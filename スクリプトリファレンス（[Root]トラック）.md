@@ -343,7 +343,7 @@ int PlayTimesGetRemain(int indexTrack)
 - indexTrack : トラック番号
 
 ### 返値  
-残りの再生（ループ）回数  
+残りの再生回数  
 0 ... 無限ループ（終らない）  
 -1 ... エラー
 
