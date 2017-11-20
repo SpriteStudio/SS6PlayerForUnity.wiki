@@ -32,6 +32,19 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 ## <a name="sample">サンプルプログラム
 [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。  
 
+## <a name="branch">各ブランチの違い
+解説中などでも何度か出てきますが、SS6PUは現在3つのブランチを持っています。
+- [masterブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/master/)  
+現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります。
+- [developブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/develop/)  
+現在の最新バージョンで、SS6PUのみのブランチです。  
+原則masterブランチよりもバージョンが新しく、機能追加やバグ修正が先行して行われているバージョンになります。  
+ただし、状況によってmasterブランチのものよりも安定性に欠ける場合があります。
+- [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/)  
+developブランチが適用されているサンプルコードを含むものです（SS6PU本体はdevelopブランチと同じバージョンが反映されていますので、違いはサンプルの有無となります）。
+
+状況に応じて、必要とするブランチを使い分けていただくことが可能です。
+
 ## ご注意・プレイヤーの制限
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
