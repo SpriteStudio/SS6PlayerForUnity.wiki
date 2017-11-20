@@ -249,6 +249,7 @@ delegate void Function(
 - FunctionColliderEnter : 接触開始（進入）
 - FunctionColliderStay : 接触（継続）
 - FunctionColliderExit : 接触終了（離脱）
+
 になります。  
 nullを指定すると、コールバックを発生しません。  
     
@@ -293,6 +294,7 @@ delegate void Function(
 - FunctionCollisionEnter : 接触開始（進入）
 - FunctionCollisionStay : 接触（継続）
 - FunctionCollisionExit : 接触終了（離脱）
+
 になります。  
 nullを指定すると、コールバックを発生しません。  
     
