@@ -36,7 +36,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 SS6PUは現在3つのブランチを持っています。
 
 - [masterブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/master/)  
-現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります。
+現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります（本Wikiの先頭に書かれているバージョンも、原則このバージョンです）。
 - [developブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/develop/)  
 現在の最新バージョンで、SS6PUのみのブランチです。  
 原則masterブランチよりもバージョンが新しく、機能追加やバグ修正が先行して行われているバージョンになります。  
