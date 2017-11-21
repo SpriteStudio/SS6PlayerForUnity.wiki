@@ -38,7 +38,7 @@ SS6PUは現在3つのブランチを持っています。
 - [masterブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/master/)  
 現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります（本Wikiの先頭に書かれているバージョンも、原則このバージョンです）。
 - [developブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/develop/)  
-現在の最新バージョンで、SS6PUのみのブランチです。  
+現在の最新バージョンで、SS6PU本体のみのものです。  
 原則masterブランチよりも新しく、機能追加やバグ修正が先行して行われているバージョンになります。  
 ただし、状況によってmasterブランチのものよりも安定性に欠ける場合があります。
 - [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/)  
