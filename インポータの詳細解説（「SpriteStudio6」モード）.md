@@ -47,7 +47,7 @@
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
 ### <a name="Group-PreCalculation-FixSprite">Fix Sprite
-チェックされていた場合、スプライトのデータを事前計算することで、プレーヤーのランタイムでの計算を行わないようにして、実行時の負荷を減らします。  
+チェックされていた場合、スプライトのデータを事前計算することで、プレーヤーの実行時の負荷を減らします。  
 ただし、チェック時には以下のようなデメリットが生じますので、目的にあわせて運用を判断してください。  
 - データが肥大する傾向にあります。
 - 動的セル変更・動的セルマップ変更の機能が使用できなくなります。
