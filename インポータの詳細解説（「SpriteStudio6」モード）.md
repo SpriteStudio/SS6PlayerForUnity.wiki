@@ -60,7 +60,8 @@
 - マテリアル書き換えによるテクスチャ変更の機能が（ほとんどの場合）期待通りの結果になりません。
 
 ## <a name="Group-Collider">「Collider」オプション
-このグループには、「あたり判定」データをインポートする時の設定を行うためのオプションがまとめられています。
+このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
+「当たり判定」を使用する際の注意点については、[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)。
 
 ![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
 
