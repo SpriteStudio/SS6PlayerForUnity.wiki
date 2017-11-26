@@ -61,13 +61,13 @@
 
 ## <a name="Group-Collider">「Collider」オプション
 このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
-「当たり判定」を使用する際の注意点については、[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)。
+「当たり判定」を使用する際の注意点については、[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)。  
 
 ![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
 
 ### <a name="Group-Collider-AttachCollider">Attach Collider
 チェックされていた場合、SpriteStudio6上でパーツにあたり判定を設定していた場合に、パーツに対応するGameObjectにコライダが付加されます。  
-チェックされていない場合、SpriteStudio6上での設定に関わらず、GameObjectにコライダがつきません。
+チェックされていない場合、SpriteStudio6上でのパーツの当たり判定設定に関わらず、GameObjectにコライダがつきません。
 
 ### <a name="Group-Collider-AttachRigidBody">Attach Rigid-Body
 チェックされていた場合、コライダにRigid-Bodyを設定します。  
