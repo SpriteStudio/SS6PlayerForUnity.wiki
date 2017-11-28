@@ -42,15 +42,13 @@
 
 ## <a name="Group-PreCalculation">「PreCalculation」オプション
 このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。  
-※このグループは、Ver.0.8.0では対応していません。Ver.1.0.0までに実装される予定ですので、少々お待ちください。
 
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
 ### <a name="Group-PreCalculation-FixSprite">Fix Sprite
-チェックされていた場合、スプライトのデータを事前計算することで、プレーヤーの実行時の負荷を減らします。  
-ただし、チェック時には以下のようなデメリットが生じますので、目的にあわせて運用を判断してください。  
-- データが肥大する傾向にあります。
-- 動的セル変更・動的セルマップ変更の機能が使用できなくなります。
+**※本オプションはVer0.9.0で廃止になりました。**  
+実装した結果、SS6PUではほとんど（SS5PUの「Calculate In Advance」オプションほど）恩恵を受けることができないことが判明したため、通常の処理を更に高速化するとともに・別の事前計算オプションを思索するほうが有益だと判断いたしました。  
+本オプションの実装を待たれていた方々におかれましては申し訳ありませんが、何卒ご理解の程お願い申し上げます。
 
 ### <a name="Group-PreCalculation-TrimTransparentPixels">Trim transparent-pixels
 チェックされていた場合、セルのデータを事前に検査して、透明ピクセルを部分をなるだけ含まないセルの大きさに変更することで、GPUのフィルレートを稼ぎます。  
