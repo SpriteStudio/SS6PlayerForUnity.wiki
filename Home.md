@@ -9,6 +9,9 @@
 
 本ソフトウェアは OPTPiX SpriteStudio 6 で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
+  
+Ver.0.8.xを御使用の方で、developブランチのVer.0.9.0（メッシュ実装版）に更新される方は、先に[こちらのバージョンアップ詳細をご覧ください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。  
+
 
 ## プレイヤーの対応バージョンについて  
   
