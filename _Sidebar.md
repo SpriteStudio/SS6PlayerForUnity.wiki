@@ -31,7 +31,7 @@
 - [再生フレームの検知について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
 
 ### ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.8.0.unitypackage?raw=true)
+- [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.9.0.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/develop.zip)
 - [過去のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/releases)
 
