@@ -34,6 +34,7 @@
 - [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.9.0.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/develop.zip)
 - [過去のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/releases)
+- [サンプルプロジェクト](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/sampledevelop.zip)
 
 ### お問い合わせ
 - [お問い合わせ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki#inquiry)
