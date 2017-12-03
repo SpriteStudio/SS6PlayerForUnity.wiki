@@ -30,7 +30,7 @@
 - [制御用プレハブの更新について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
 - [アニメーションのラベル名について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
 - [再生フレームの検知について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
-- [Unityコンバートモードの注意点について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-Native)
+- [Unityコンバートの注意点について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-Native)
 
 ### ダウンロード
 - [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v0.9.0.unitypackage?raw=true)
