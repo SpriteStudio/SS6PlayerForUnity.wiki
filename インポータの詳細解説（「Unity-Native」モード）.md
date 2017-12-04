@@ -66,7 +66,54 @@
 このグループには、データのバージョンチェックを行って対応していないデータの無効バージョンのチェックなどを行うかどうかのオプションがまとめられています。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-CheckingSSxxVersion)と同じ内容・機能になります。  
 
+## <a name="Group-Advanced"> 高度(Advanced)なオプション
+基本的に本オプション群はみだりに変更しないでください。  
+また、変更する際でもUnity及び本モードの動作仕様を十分に理解してから行うようにしてください（設定を間違えると誤動作などを起こす可能性があるオプション群です）。  
 
+![Importer-UnityNative-AdvancedOverview](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_Overview.jpg)
+
+- [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
+- [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
+- [「Preset Material」オプション](#Group-Advanced-PresetMaterial)
+
+### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
+各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-CheckingSSxxVersion)と同じ内容・機能になります（設定できる項目が違うだけです）。  
   
+現在設定されているモード以外のモードの設定は操作できません。
 
+![Importer-UnityNative-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_NamingAssets.jpg)
+
+#### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
+インポートしたSpriteStudio6のプロジェクト（sspj）のファイル名を追加します。
+
+#### <a name="Group-Advanced-NamingAssets-Texture">Texture
+テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
+#### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Sprite2D
+アニメーション（をSpriteに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
+
+#### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Particle
+エフェクト（をParticle-Systemに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。  
+現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。  
+現在、本モードはセルマップを変換した専用のデータファイルを持っていません（Textureに直接セル情報を定義しています）が、将来的に何か専用のデータファイルを作成する必要が出た時のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+アニメーションの静的データ（アニメーションクリップ）に付ける接頭句を指定します（空欄にすると何も付与しません）。
+
+#### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
+エフェクトの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。  
+現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
+アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
+現在、本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）が、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
+エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
+現在、本モードはエフェクトの変換には対応していません。  
+また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
 
