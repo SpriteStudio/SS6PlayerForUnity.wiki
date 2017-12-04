@@ -2,6 +2,7 @@
 - 通常パーツ: Sprite
 - マスクパーツ: Sprite-Mask
 - root/NULLパーツ: 通常のGameObject
+- アニメーションデータ: AnimationClip
 に変換されます。  
 「Convert To Unity-Native」モードには、下記のオプション群があります。
 
@@ -27,4 +28,18 @@
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 
 ![Importer-UnityNative-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Basic.jpg)
+
+### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
+[「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateControlPrefab)と同じ働きをします。  
+
+### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
+[「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateProjectFolder)と同じ働きをします。  
+
+### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
+[「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-InvisiblePartsToHide)と同じ働きをします。  
+
+### <a name="Group-Basic-Create-AssetHolder">Create Asset-Holder
+チェックされている場合、インポートしたアニメーション用プレハブのRootに位置するGameObjectに「同じssaeに入っていたアニメーションを変換したアニメーションクリップ」をテーブルにまとめて格納するスクリプトを付加します。  
+アニメーションクリップは原則「ac_(ssae名)_(アニメーション名)」の名前で格納されますが、アニメーションが多くなると判別が大変になるのと、対応したPrefabに割り当てないとアニメーションが正常に再生されないため、使用できるデータを一目できるようにするために設置されています。  
+原則、本オプションはチェックしておくことを推奨します。  
 
