@@ -3,6 +3,7 @@
 - マスクパーツ: Sprite-Mask
 - root/NULLパーツ: 通常のGameObject
 - アニメーションデータ: AnimationClip
+
 に変換されます。  
 「Convert To Unity-Native」モードには、下記のオプション群があります。
 
