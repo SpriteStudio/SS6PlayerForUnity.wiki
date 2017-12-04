@@ -189,7 +189,8 @@
 アニメーションを再生する方法として、大きく分けると下記のような形が考えられると思います。
 - Animatorコンポーネントを使用して・ステートマシンを構成して再生する。
 - Animatorコンポーネントと独自のスクリプトを組み合わせて再生する。
-- Animationコンポーネントで再生する（SS6PUの出力するAnimationClipはAnimationでは再生できないはずです）。
+- Animation（レガシー）コンポーネントで再生する  
+※ただし、SS6PUの出力するAnimationClipはAnimationでは再生できないはずです。
 - [「SimpleAnimation」](https://github.com/Unity-Technologies/SimpleAnimation)などのAnimator代替コンポーネントを使用して再生する。
 
 これらの派生まで含めると、制限も仕様も異なり、Animatorだけに限っても初期状態でステートマシン管理下にアニメーションクリップを配置してしまうのが得策とならない場合も多く存在します。  
