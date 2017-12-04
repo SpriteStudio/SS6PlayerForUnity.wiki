@@ -195,6 +195,7 @@
 ![InitialPlay-UnityNative-AddStep02](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step02.jpg)
 
 「Script_SpriteStudio6_HolderAssetUnityNative」は「アセットホルダ」という呼称をしていますが、「Unity-Nativeモードでインポートしたデータで、同じssae内に入っているアニメーションのアニメーションクリップをまとめて置いてある」コンポーネントになります（AnimationClipはそのデータが対応したGameObject構成でないと正常に動作しないため、解り易くするためにアセットホルダを設置してあります）。  
+余談: ウィンドウの幅が足りなくて、コンポーネント名が切れてしまっているのは、さらッと流して下さいますようお願いします。  
   
 そのアセットホルダの中の希望のアニメーションクリップをクリックすると、そのアニメーションクリップがプロジェクトウィンドウの中で点灯しますので、格納場所の発見が容易になります。  
 このアニメーションクリップをプレハブに割り当てることになります。  
