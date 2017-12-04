@@ -117,7 +117,7 @@
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
 本グループも[「Naming Assets」オプション](#Group-Advanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
 
-![Importer-UnityNative-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_NamingAssetFolders.jpg)
+![Importer-UnityNative-AdvancedNamingAssetFolders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_NamingAssetFolders.jpg)
 
 #### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
 テクスチャを格納するサブフォルダ名を指定します。
@@ -174,6 +174,19 @@
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
 「反転（Inverse）」に使用するマテリアルです。
+
+## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
+「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
+「インポートしたアニメーションクリップを割り当てる」作業になります。  
+
+![InitialPlay-UnityNative-AddStep01](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step01.jpg)
+
+![InitialPlay-UnityNative-AddStep02](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step02.jpg)
+
+![InitialPlay-UnityNative-AddStep03](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step03.jpg)
+
+![InitialPlay-UnityNative-AddStep04](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step04.jpg)
+
 
 ## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
 「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
