@@ -147,6 +147,6 @@
 ここにデフォルト以外のマテリアルを設定することによって、インポート時に独自のシェーダを割り当てることができます。  
 ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが持っているシェーダ（「Custom/SpriteStudio6/UnityNative/Sprite/～」）と機能・プロパティ名（及びその変数型と対数値の振る舞い）が互換している必要がありますので、作成時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示結果が正常でなくなる可能性が非常に高いです）。
 
-![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial.jpg)
+![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
 
 
