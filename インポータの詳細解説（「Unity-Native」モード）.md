@@ -175,6 +175,8 @@
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
 「反転（Inverse）」に使用するマテリアルです。
 
+***
+
 ## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
 「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 「インポートしたアニメーションクリップを割り当てる」作業になります。  
@@ -219,6 +221,7 @@
 
 ※制御用プレハブの役割と有無の差については、[こちらの解説を参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)。
 
+***
 
 ## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
 「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
