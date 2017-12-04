@@ -149,4 +149,26 @@
 
 ![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
 
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMix">[Unity-Native]Mix
+「ミックス」に使用するマテリアルです。
 
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeAdd">[Unity-Native]Add
+「加算（Add）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeSub">[Unity-Native]Sub
+「減算（Subtract）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMul">[Unity-Native]Mul
+「アルファ乗算（Multiple）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMulNA">[Unity-Native]MulNA
+「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeScr">[Unity-Native]Scr
+「スクリーン（Screen）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeExc">[Unity-Native]Exc
+「除外（Exclude）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
+「反転（Inverse）」に使用するマテリアルです。
