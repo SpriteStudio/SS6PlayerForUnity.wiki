@@ -29,6 +29,7 @@
 原則、[こちらに記載してある内容](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-Native)と同じです。
 
 には、基本的なインポート状態を設定するためのオプションがまとめられています。
+
 ## <a name="Group-Basic">「Basic」オプション
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 
@@ -48,4 +49,23 @@
 アニメーションクリップは原則「ac_(ssae名)_(アニメーション名)」の名前で格納されますが、アニメーションが多くなると判別が大変になります。  
 また、対応したPrefab（アニメーションクリップが前提としているGameObjectやコンポーネントの構成と同じ構成を持つPrefabなど）に割り当てないとアニメーションが正常に再生されないため、使用できるデータを一目できるようにするために設置されています。  
 原則、本オプションはチェックしておくことを推奨します。  
+
+## <a name="Group-Collider">「Collider」オプション「Caution」
+このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)と同じ内容・機能になります。  
+  
+ただし、現在、「Convert To Unity-Native」モードは「当たり判定」に対応していないため、本グループの設定群は効果しません。  
+将来にバージョンアップして「当たり判定」に対応した時のために本グループが設置されています。
+
+## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
+このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-OverwriteConfirm)と同じ内容・機能になります。  
+
+## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
+このグループには、データのバージョンチェックを行って対応していないデータの無効バージョンのチェックなどを行うかどうかのオプションがまとめられています。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-CheckingSSxxVersion)と同じ内容・機能になります。  
+
+
+  
+
 
