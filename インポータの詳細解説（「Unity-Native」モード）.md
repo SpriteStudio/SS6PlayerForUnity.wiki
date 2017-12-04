@@ -175,7 +175,7 @@
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
 「反転（Inverse）」に使用するマテリアルです。
 
-## <a name="Notes-ComponentAnimator">インポート直後にAnimatorコンポーネントを付加していない理由について
+## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
 「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
 そのため、再生するにはどのような形でかアニメーションクリップを再生するためのコンポーネントを付加する必要があります。  
 付加するGameObjectは
