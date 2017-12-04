@@ -220,6 +220,8 @@
 ここで何も表示されない場合は、[こちらの項目をチェックしてみてください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)。
 
 ※制御用プレハブの役割と有無の差については、[こちらの解説を参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)。
+  
+「Convert To Unity-Native」モードで、この追加手順が必要な理由については、[こちらを参照してください。](#Notes-ComponentAnimator)
 
 ***
 
