@@ -145,8 +145,55 @@
 アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
 それぞれの合成方式用に専用のシェーダを結びつけたマテリアルが設定されています（デフォルト状態のマテリアル群は「Assets/SpriteStudio6/Material/UnityNative/」の中にオリジナルが格納されています）。  
 ここにデフォルト以外のマテリアルを設定することによって、インポート時に独自のシェーダを割り当てることができます。  
-ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが持っているシェーダ（「Custom/SpriteStudio6/UnityNative/Sprite/～」）と機能・プロパティ名（及びその変数型と対数値の振る舞い）が互換している必要がありますので、作成時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示結果が正常でなくなる可能性が非常に高いです）。
+  
+ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが「Convert To Unity-Native」モード専用に持っているシェーダ（「Custom/SpriteStudio6/UnityNative/Sprite/～」）と機能・プロパティ名（及びその変数型と対数値の振る舞い）が互換である必要がありますので、独自で作成する時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示結果が正常に行われない可能性が非常に高くなります）。  
+※標準状態で割り当ててあるシェーダは、Unity標準の「Sprites/Default」シェーダと「SS6PUプレーヤー」のシェーダ（Custom/SpriteStudio6/SS6PU/Sprite/～）相当の仕様を併せ持っています。  
 
 ![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
 
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMix">[Unity-Native]Mix
+「ミックス」に使用するマテリアルです。
 
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeAdd">[Unity-Native]Add
+「加算（Add）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeSub">[Unity-Native]Sub
+「減算（Subtract）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMul">[Unity-Native]Mul
+「アルファ乗算（Multiple）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMulNA">[Unity-Native]MulNA
+「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeScr">[Unity-Native]Scr
+「スクリーン（Screen）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeExc">[Unity-Native]Exc
+「除外（Exclude）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
+「反転（Inverse）」に使用するマテリアルです。
+
+## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
+「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
+そのため、再生するにはどのような形でかアニメーションクリップを再生するためのコンポーネントを付加する必要があります。  
+  
+付加するGameObjectは（Animatorで再生する場合）
+- （「Create Control-Prefab」で制御用オブジェクトを作る設定の場合）制御用オブジェクトの直下にあるGameObject
+- （制御用オブジェクトがない場合）「PrefabSprite」フォルダのPrefabの最親GameObject
+
+になります。
+  
+インポート直後から当該GameObjectにAnimatorコンポーネントを付加していない理由については、「アニメーションクリップを再生する方法が多岐に渡るため、下手に付けてしまうとかえって不便になる」ためとなります。  
+アニメーションを再生する方法として、大きく分けると下記のような形が考えられると思います。
+- Animatorコンポーネント（Mecanim）を使用して・ステートマシンを構成して再生する。
+- Animatorコンポーネントと独自のスクリプトを組み合わせて再生する。
+- Animation（レガシー）コンポーネントで再生する。  
+※ただし、SS6PUの出力するAnimationClipはAnimationでは再生できないはずです。
+- [「SimpleAnimation」](https://github.com/Unity-Technologies/SimpleAnimation)などのAnimator代替コンポーネントを使用して再生する。
+
+これらの派生まで含めると、制限も仕様も異なり、Animatorだけに限っても初期状態でステートマシン管理下にアニメーションクリップを配置してしまうのが得策とならない場合も多く存在します。  
+そのため、アニメーションクリップの運用時点から、使用者の都合で制御していただくために、初期状態でアニメーションクリップをプレハブに割り当てておりません。  
+  
+何卒ご了承とご理解の程、お願い致します。
