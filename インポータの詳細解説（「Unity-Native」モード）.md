@@ -140,3 +140,13 @@
 エフェクト用マテリアルを格納するサブフォルダ名を指定します。  
 現在、本モードはエフェクトの変換には対応していません。  
 また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+
+### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション
+アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
+それぞれの合成方式用に専用のシェーダを結びつけたマテリアルが設定されています（デフォルト状態のマテリアル群は「Assets/SpriteStudio6/Material/UnityNative/」の中にオリジナルが格納されています）。  
+ここにデフォルト以外のマテリアルを設定することによって、インポート時に独自のシェーダを割り当てることができます。  
+ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが持っているシェーダ（「Custom/SpriteStudio6/UnityNative/Sprite/～」）と機能・プロパティ名（及びその変数型と対数値の振る舞い）が互換している必要がありますので、作成時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示結果が正常でなくなる可能性が非常に高いです）。
+
+![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial.jpg)
+
+
