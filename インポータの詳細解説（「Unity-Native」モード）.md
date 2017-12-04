@@ -174,3 +174,24 @@
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
 「反転（Inverse）」に使用するマテリアルです。
+
+## <a name="Notes-ComponentAnimator">インポート直後にAnimatorコンポーネントを付加していない理由について
+「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
+そのため、再生するにはどのような形でかアニメーションクリップを再生するためのコンポーネントを付加する必要があります。  
+付加するGameObjectは
+- （「Create Control-Prefab」で制御用オブジェクトを作る設定の場合）制御用オブジェクトの直下にあるGameObject
+- （制御用オブジェクトがない場合）「PrefabSprite」フォルダのPrefabの最親GameObject
+
+にAnimatorコンポーネント等を付加することになります。
+  
+最初からAnimatorコンポーネントが付いていない理由については、「アニメーションクリップを再生する方法が多岐に渡るため、下手に付けてしまうとかえって不便になる」ためとなります。  
+アニメーションを再生する方法として、大きく分けると下記のような形が考えられると思います。
+- Animatorコンポーネントを使用して・ステートマシンを構成して再生する。
+- Animatorコンポーネントと独自のスクリプトを組み合わせて再生する。
+- Animationコンポーネントで再生する（SS6PUの出力するAnimationClipはAnimationでは再生できないはずです）。
+- [「SimpleAnimation」](https://github.com/Unity-Technologies/SimpleAnimation)などのAnimator代替コンポーネントを使用して再生する。
+
+これらの派生まで含めると、制限も仕様も異なり・Animatorだけに限っても初期状態でステートマシン管理下にアニメーションクリップを配置してしまうのが吉でない場合も多く存在します。  
+そのため、アニメーションクリップの運用時点から、使用者の都合で制御していただくために、初期状態でアニメーションクリップをプレハブに割り当てておりません。  
+  
+何卒ご了承とご理解の程、お願い致します。
