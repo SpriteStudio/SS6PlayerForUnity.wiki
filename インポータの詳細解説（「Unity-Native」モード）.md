@@ -51,7 +51,7 @@
 また、対応したPrefab（アニメーションクリップが前提としているGameObjectやコンポーネントの構成と同じ構成を持つPrefabなど）に割り当てないとアニメーションが正常に再生されないため、使用できるデータを一目できるようにするために設置されています。  
 原則、本オプションはチェックしておくことを推奨します。  
 
-## <a name="Group-Collider">「Collider」オプション「Caution」
+## <a name="Group-Collider">「Collider」オプション
 このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)と同じ内容・機能になります。  
   
