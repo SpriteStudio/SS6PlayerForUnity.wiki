@@ -46,7 +46,7 @@
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-InvisiblePartsToHide)と同じ働きをします。  
 
 ### <a name="Group-Basic-Create-AssetHolder">Create Asset-Holder
-チェックされている場合、インポートしたアニメーション用プレハブのRootに位置するGameObjectに「同じssaeに入っていたアニメーションを変換したアニメーションクリップ」をテーブルにまとめて格納するスクリプトを付加します。  
+チェックされている場合、インポートしたアニメーション用プレハブのRootに位置するGameObjectに「同じssaeに入っていたアニメーションを変換したアニメーションクリップ」をテーブルにまとめて格納するスクリプトを付加します（これを「アセットホルダ」と呼称しています）。  
 アニメーションクリップは原則「ac_(ssae名)_(アニメーション名)」の名前で格納されますが、アニメーションが多くなると判別が大変になります。  
 また、対応したPrefab（アニメーションクリップが前提としているGameObjectやコンポーネントの構成と同じ構成を持つPrefabなど）に割り当てないとアニメーションが正常に再生されないため、使用できるデータを一目できるようにするために設置されています。  
 原則、本オプションはチェックしておくことを推奨します。  
