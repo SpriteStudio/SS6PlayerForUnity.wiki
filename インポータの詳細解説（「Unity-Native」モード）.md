@@ -181,7 +181,7 @@
 「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 「インポートしたアニメーションクリップを割り当てる」作業になります。  
   
-ここでは[「Create Control-Prefab」](Group-Basic-CreateControlPrefab)と[「Create Asset-Holder」](Group-Basic-Create-AssetHolder)を、双方ともチェックした状態を前提に解説します。
+ここでは[「Create Control-Prefab」](#Group-Basic-CreateControlPrefab)と[「Create Asset-Holder」](#Group-Basic-Create-AssetHolder)を、双方ともチェックした状態を前提に解説します。
 
 ### プレハブをシーンに設置する
 
