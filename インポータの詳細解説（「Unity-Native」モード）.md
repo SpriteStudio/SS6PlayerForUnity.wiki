@@ -90,10 +90,10 @@
 #### <a name="Group-Advanced-NamingAssets-Texture">Texture
 テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Sprite2D
+#### <a name="Group-Advanced-NamingAssets-PrefabSprite2D">Prefab-Sprite2D
 アニメーション（をSpriteに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Particle
+#### <a name="Group-Advanced-NamingAssets-PrefabParticle">Prefab-Particle
 エフェクト（をParticle-Systemに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。  
 現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
 
@@ -101,19 +101,42 @@
 セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。  
 現在、本モードはセルマップを変換した専用のデータファイルを持っていません（Textureに直接セル情報を定義しています）が、将来的に何か専用のデータファイルを作成する必要が出た時のために設置されています。
 
-#### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+#### <a name="Group-Advanced-NamingAssets-AnimationClip">Animation-Clip
 アニメーションの静的データ（アニメーションクリップ）に付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
-エフェクトの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。  
-現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
-
-#### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation
+#### <a name="Group-Advanced-NamingAssets-MaterialSprite2D">Material-Sprite2D
 アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
 現在、本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）が、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
 
-#### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect
+#### <a name="Group-Advanced-NamingAssets-MaterialParticle">Material-Particle
 エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
 現在、本モードはエフェクトの変換には対応していません。  
 また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
 
+### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
+各データ別の格納サブフォルダ名を変更することができるオプション群です。  
+本グループも[「Naming Assets」オプション](#Group-Advanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
+
+![Importer-UnityNative-AdvancedNamingAssetFOlders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_NamingAssetFolders.jpg)
+
+#### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+テクスチャを格納するサブフォルダ名を指定します。
+
+#### <a name="Group-Advanced-NamingAssetFolders-PrefabSprite2D">Prefab-Sprite2D
+アニメーション（をSpriteに変換した）プレハブを格納するサブフォルダ名を指定します。
+
+#### <a name="Group-Advanced-NamingAssetFolders-PrefabParticle">Prefab-Particle
+エフェクト（をParticle-Systemに変換した）プレハブを格納するサブフォルダ名を指定します。  
+現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssetFolders-AnimationClip">Animation-Clip
+アニメーションの静的データ（アニメーションクリップ）を格納するサブフォルダ名を指定します。
+
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialSprite2D">Material-Sprite2D
+アニメーション用マテリアルを格納するサブフォルダ名を指定します。  
+現在、本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）が、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialParticle">Material-Particle
+エフェクト用マテリアルを格納するサブフォルダ名を指定します。  
+現在、本モードはエフェクトの変換には対応していません。  
+また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
