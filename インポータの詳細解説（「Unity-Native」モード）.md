@@ -178,14 +178,46 @@
 ## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
 「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 「インポートしたアニメーションクリップを割り当てる」作業になります。  
+  
+ここでは[「Create Control-Prefab」](Group-Basic-CreateControlPrefab)と[「Create Asset-Holder」](Group-Basic-Create-AssetHolder)を、双方ともチェックした状態を前提に解説します。
+
+### プレハブをシーンに設置する
 
 ![InitialPlay-UnityNative-AddStep01](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step01.jpg)
 
+これは、直前までの作業と同じです（サンプルのssae名が「dash」から「jump」に変わっているのは見逃してください）。  
+制御用プレハブをシーンに置いた後、そのひとつ下（子）を開くと、rootパーツに相当するGameObjectがあり・そこに「Script_SpriteStudio6_HolderAssetUnityNative」というコンポーネントが付いているのが解ります（「Create Asset-Holder」をチェックしていない場合は、このコンポーネントはないので、次の対応するアニメーションクリップを探す作業は人力で行う必要があります）。  
+
+### アニメーションクリップを発見する
+
 ![InitialPlay-UnityNative-AddStep02](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step02.jpg)
+
+「Script_SpriteStudio6_HolderAssetUnityNative」は「アセットホルダ」という呼称をしていますが、「Unity-Nativeモードでインポートしたデータで、同じssae内に入っているアニメーションのアニメーションクリップをまとめて置いてある」コンポーネントになります（AnimationClipはそのデータが対応したGameObject構成でないと正常に動作しないため、解り易くするためにアセットホルダを設置してあります）。  
+  
+そのアセットホルダの中の希望のアニメーションクリップをクリックすると、そのアニメーションクリップがプロジェクトウィンドウの中で点灯しますので、格納場所の発見が容易になります。  
+このアニメーションクリップをプレハブに割り当てることになります。  
+  
+アニメーションクリップは、原則「ac_（ssaeファイル名）_（アニメーション名）」の名称になっています（もしアセットホルダを作らない設定だった場合には、「（インポート指定したフォルダ）/（sspj名）/DataAnimationClip」の中に格納されていますので、そこを捜索してください）。
+
+### アニメーションクリップをドラッグ＆ドロップする
 
 ![InitialPlay-UnityNative-AddStep03](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step03.jpg)
 
+一番簡単にUnity上で再生してみる方法としては、発見したアニメーションクリップをドラッグして、先程のアセットホルダが付いていたGameObjectにドロップすることです。  
+簡易的にAnimatorコンポーネントが付いて・アニメーションが設定されます。  
+  
+アセットホルダが付いているGameObject（rootパーツに相当）以外にドロップすると、アニメーションデータの中に記録されているGameObjectの関係性と、実際のGameObjectの関係とが狂ってしまうため、正常にアニメーションが再生できませんので、注意してください。
+
+### Animatorができたら完了です
+
 ![InitialPlay-UnityNative-AddStep04](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step04.jpg)
+
+ドロップすると、簡易的にAnimatorコンポーネントが付加されて、Projectウィンドウの中にそのAnimatorオブジェクトのデータが作成されたはずです。  
+この状態になったら、あとは再生ボタンを押せば、SceneやGameウィンドウでアニメーションが再生されます。  
+  
+ここで何も表示されない場合は、[こちらの項目をチェックしてみてください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)。
+
+※制御用プレハブの役割と有無の差については、[こちらの解説を参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)。
 
 
 ## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
