@@ -238,7 +238,8 @@ X/Yローカルスケールの格納形式を選択します。
 #### <a name="Group-Advanced-AttributePacking-RateOpacity">[Common]RateOpacity
 不透明度の格納形式を選択します。  
 このアトリビュートは、ローカル不透明度とマスク強度と格納領域を共有します。  
-※注意すべき点として、本項目に「CPE & Interpolate（変化点抽出+補間式）」を指定した場合、不透明度を格納する際には「Stadard CPE（変化点抽出」を適用します（「CPE & Interplate」は継承するアトリビュートには使用できないためのエラートラップ措置です。[詳細はこちらを参照してください](#Group-Advanced-AttributePackingKind)）。
+  
+※本項目に「CPE & Interpolate（変化点抽出+補間式）」を指定した場合、「不透明度」を格納する際には「Stadard CPE（変化点抽出）」が適用されます。[理由の詳細はこちらの解説を参照してください](#Group-Advanced-AttributePackingKind)。
 
 #### <a name="Group-Advanced-AttributePacking-PartsColor">[Common]PartsColor
 パーツカラーの格納形式を選択します。
