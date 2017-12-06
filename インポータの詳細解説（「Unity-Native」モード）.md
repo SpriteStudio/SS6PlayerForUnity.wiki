@@ -155,7 +155,7 @@
   
 標準状態で割り当ててあるシェーダは、  
 Unity標準の「Sprites/Default」シェーダ  
-SS6PUプレーヤー」のシェーダ（Custom/SpriteStudio6/SS6PU/Sprite/～）相当  
+「SS6PUプレーヤー」のシェーダ（Custom/SpriteStudio6/SS6PU/Sprite/～）相当  
 の仕様を併せ持っています。  
 
 ![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
