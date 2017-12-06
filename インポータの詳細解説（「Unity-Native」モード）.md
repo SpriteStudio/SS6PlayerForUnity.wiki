@@ -24,8 +24,8 @@
 「Convert To Unity-Native」モードには、（「SpriteStudio6」モードのように）「Tracking Assets（使用しているアセットを追跡して、フォルダなどが移動していても、格納場所を判定して上書する機能）」がありません（都合、パス名での追跡のみしか対応できないためです）。  
 つまり、インポートした状態から
 - [プロジェクトフォルダ作成の設定](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateProjectFolder)
-- [サブフォルダ構造](#Group-Advanced-NamingAssets)
-- [ファイル接頭設定](#Group-Advanced-NamingAssetFolders)
+- [ファイル接頭設定](#Group-Advanced-NamingAssets)
+- [サブフォルダ構造](#Group-Advanced-NamingAssetFolders)
 
 などを変更してしまった場合、その変更した後のアセットを追跡することができないため、再インポート時に設定されている内容を使用したパス名で新規にデータが作られてしまいます。  
 その点に、十分に注意してください。  
