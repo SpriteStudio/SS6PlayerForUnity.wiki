@@ -34,8 +34,6 @@
 本項目には、本モードを使用する上での注意点が記載されています。  
 原則、[こちらに記載してある内容](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-Native)と同じです。
 
-には、基本的なインポート状態を設定するためのオプションがまとめられています。
-
 ## <a name="Group-Basic">「Basic」オプション
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 
