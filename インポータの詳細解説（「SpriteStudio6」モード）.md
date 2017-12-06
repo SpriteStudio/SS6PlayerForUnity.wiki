@@ -220,82 +220,67 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedAttributePacking](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_AttributeDataPacking.jpg)
 
-#### <a name="Group-Advanced-AttributePacking-Status">[Common]Status
+#### <a name="Group-Advanced-AttributePacking-Status">Status
 非表示・左右上下反転・イメージ反転や描画チェイン情報の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Position">[Common]Position
+#### <a name="Group-Advanced-AttributePacking-PlainCell">Cell
+参照セルの格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-Position">Position
 X/Y/Z座標の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Rotation">[Common]Rotation
+#### <a name="Group-Advanced-AttributePacking-Rotation">Rotation
 X/Y/Z軸回転の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Scaling">[Common]Scaling
+#### <a name="Group-Advanced-AttributePacking-Scaling">Scaling
 X/Yスケールの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-ScalingLocal">[Common]ScalingLocal
+#### <a name="Group-Advanced-AttributePacking-ScalingLocal">ScalingLocal
 X/Yローカルスケールの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-RateOpacity">[Common]RateOpacity
+#### <a name="Group-Advanced-AttributePacking-RateOpacity">RateOpacity
 不透明度の格納形式を選択します。  
 このアトリビュートは、ローカル不透明度とマスク強度と格納領域を共有します。  
   
 ※本項目に「CPE & Interpolate（変化点抽出+補間式）」を指定した場合、「不透明度」を格納する際には「Stadard CPE（変化点抽出）」が適用されます（「ローカル不透明度」「マスク強度」は設定通りになります）。  
 [理由の詳細はこちらの解説を参照してください](#Group-Advanced-AttributePackingKind)。
 
-#### <a name="Group-Advanced-AttributePacking-PartsColor">[Common]PartsColor
+#### <a name="Group-Advanced-AttributePacking-PartsColor">PartsColor
 パーツカラーの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PositionAnchor">[Common]PositionAnchor
+#### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">VertexCorrection
+頂点変形の格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">OffsetPivot
+原点オフセットの格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-PositionAnchor">PositionAnchor
 X/Yアンカー座標の格納形式を選択します。  
 ※設定項目は存在しますが、SS6PUはアンカーには非対応なので設定しても意味はありません（将来での対応もしくは拡張用に予約してあります）。
 
-#### <a name="Group-Advanced-AttributePacking-RadiusCollision">[Common]RadiusCollision
+#### <a name="Group-Advanced-AttributePacking-PlainSizeForce">SizeForce
+X/Yサイズの格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">PositionTexture
+UV X/Y移動の格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">RotationTexture
+UV回転の格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">ScalingTexture
+UV X/Yスケールの格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-RadiusCollision">RadiusCollision
 当たり半径の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-UserData">[Common]UserData
+#### <a name="Group-Advanced-AttributePacking-UserData">UserData
 ユーザーデータの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Instance">[Common]Instance
+#### <a name="Group-Advanced-AttributePacking-Instance">Instance
 インスタンスの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Effect">[Common]Effect
+#### <a name="Group-Advanced-AttributePacking-Effect">Effect
 エフェクトの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainCell">[Plain]Cell
-（Fix Spriteがチェックされていない時の）参照セルの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainSizeForce">[Plain]SizeForce
-（Fix Spriteがチェックされていない時の）X/Yサイズの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">[Plain]VertexCorrection
-（Fix Spriteがチェックされていない時の）頂点変形の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">[Plain]OffsetPivot
-（Fix Spriteがチェックされていない時の）原点オフセットの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">[Plain]PositionTexture
-（Fix Spriteがチェックされていない時の）UV X/Y移動の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">[Plain]ScalingTexture
-（Fix Spriteがチェックされていない時の）UV X/Yスケールの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">[Plain]RotationTexture
-（Fix Spriteがチェックされていない時の）UV回転の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-FixIndexCellMap">[Fix]IndexCellMap
-（Fix Spriteがチェックされている時の）参照セルのセルマップ番号の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-FixCoordinate">[Fix]Coordinate
-（Fix Spriteがチェックされている時の）頂点座標の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-FixUV0">[Fix]UV0
-（Fix Spriteがチェックされている時の）UV情報の格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-FixSizeCollision">[Fix]SizeCollision
-（Fix Spriteがチェックされている時の）長方形コリジョンのサイズの格納形式を選択します。
-
-#### <a name="Group-Advanced-AttributePacking-FixPivotCollision">[Fix]PivotCollision
-（Fix Spriteがチェックされている時の）長方形コリジョンの原点情報の格納形式を選択します。
 
 ## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
 まず、これらの格納形式で注意すべき点としては、各形式が「全てのアトリビュートに対応しているわけではない」という点です。  
