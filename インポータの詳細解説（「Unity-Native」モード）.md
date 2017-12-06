@@ -81,7 +81,7 @@
 
 ### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
-[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-CheckingSSxxVersion)と同じ内容・機能になります（設定できる項目が違うだけです）。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Advanced-NamingAssets)と同じ内容・機能になります（設定できる項目が違うだけです）。  
   
 現在設定されているモード以外のモードの設定は操作できません。
 
@@ -118,6 +118,8 @@
 
 ### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
+[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Advanced-NamingAssetFolders)と同じ内容・機能になります（設定できる項目が違うだけです）。  
+  
 本グループも[「Naming Assets」オプション](#Group-Advanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
 
 ![Importer-UnityNative-AdvancedNamingAssetFolders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_NamingAssetFolders.jpg)
