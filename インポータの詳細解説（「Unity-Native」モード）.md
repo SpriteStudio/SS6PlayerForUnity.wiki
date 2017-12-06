@@ -236,7 +236,7 @@ Unity標準の「Sprites/Default」シェーダ
 ***
 
 ## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
-「Convert To Unity-Native」モードは、インポート直後にはアニメーションを再生するためのコンポーネントが付加されていません。  
+「Convert To Unity-Native」モードは、インポート直後にはアニメーション（クリップ）を再生するためのコンポーネントが付加されていません。  
 そのため、再生するにはどのような形でかアニメーションクリップを再生するためのコンポーネントを付加する必要があります。  
   
 付加するGameObjectは（Animatorで再生する場合）
