@@ -215,11 +215,11 @@ int IndexGetAnimation(int indexTrack)
 - indexTrack : トラック番号
 
 ### 返値  
-トラックで再生しているのアニメーション番号  
+トラックで再生しているアニメーション番号  
 -1 ... エラー
 
 ### 解説  
-指定トラックで再生しているのアニメーション番号を取得します。  
+指定トラックで再生しているアニメーション番号を取得します。  
 再生していないトラックに対して本関数を使用すると、最近の再生アニメーション番号を返します。  
   
 indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
