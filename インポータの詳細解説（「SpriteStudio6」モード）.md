@@ -45,7 +45,7 @@
 
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
-### <a name="Group-PreCalculation-FixSprite">Fix Sprite
+### <a name="Group-PreCalculation-FixSprite">~~Fix Sprite~~
 **※本オプションはVer0.9.0で廃止になりました。**  
 実装した結果、SS6PUではほとんど（SS5PUの「Calculate In Advance」オプションほど）恩恵を受けることができないことが判明したため、通常の処理を簡素にして（更に）高速化していくとともに・別の事前計算オプションを思索するほうが有益だと判断いたしました。  
 本オプションの実装を待たれていた方々におかれましては申し訳ありませんが、何卒ご理解の程お願い申し上げます。
