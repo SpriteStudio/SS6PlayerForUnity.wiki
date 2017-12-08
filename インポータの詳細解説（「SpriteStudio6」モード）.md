@@ -325,14 +325,12 @@ Standard CPEでのデータの増加を抑えるために「GoF's Flyweight patt
 「SS6PU Error: Convert (Data-Animation): Failure Packing Attribute ～」  
 のログが出ます。  
 その場合、本形式に割り当てられているアトリビュートの一部を他の形式にする必要が出てきます。  
-内部的に辞書は
+辞書の構成は下記になります（オーバーフロー時や、最適な設定組み合わせの参考にしてください）。
 - Int値
 - float/Vector2共通float値（通常のアトリビュート用）
 - Vector3（X/Y/Z座標・X/Y/Z軸回転）専用float値
 - 頂点変形座標専用float値
 - パーツカラー色成分専用Color値
-
-で構成されています（オーバーフロー時の再設定の参考にしてください）。  
   
 1データあたりの基本情報（辞書参照などの情報符号）がStandard CPEに比べ大きくなっています（タプルの各成分毎に分割されているため、Standard CPEにくらべ基礎情報数が増えているためです）が、増分を考慮しても、Standard CPEよりもデータが小さくなることは担保されています。  
 
