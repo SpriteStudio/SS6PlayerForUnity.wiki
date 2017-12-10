@@ -129,8 +129,7 @@ void AnimationStop(
 - flagEngageTransition : 停止時のトランジションの扱い
 
 ### 返値  
-true ... 成功  
-false ... 失敗（エラー）
+（なし）
 
 ### 解説  
 指定トラックのアニメーション再生を停止します。  
