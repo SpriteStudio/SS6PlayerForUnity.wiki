@@ -112,19 +112,21 @@ framePerSecondは再生時の基準FPSを設定できますが、常に省略し
 
 ## <a name="Function-AnimationStop">アニメーション再生の停止
 
+※本関数は、Ver.1.0.0から引数の内容が変更になっていますので、注意してください（下記解説はVer.1.0.0以降のものです）。
+
 ### 関数（動的）  
 ````
 void AnimationStop(
         int indexTrack,
         bool flagJumpEnd = false,
-        bool flagJumpEndSlave = false
+        bool flagEngageTransition = false
     )
 ````
 
 ### 引数  
 - indexTrack : トラック番号
 - flagJumpEnd : 停止後のマスタトラックフレームの扱い   
-- flagJumpEndSlave : 停止後のスレーブトラックフレームの扱い  
+- flagEngageTransition : 停止時のトランジションの扱い
 
 ### 返値  
 true ... 成功  
@@ -137,7 +139,16 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
   
 indexTrackに「-1」を設定すると、「全てのトラックのアニメーション再生を停止」します。  
   
-flagJumpEndとflagJumpEndSlaveの値は、それぞれ「true時はフレームを終端にジャンプさせる」「false時は停止時点フレームのまま」の動作となります。  
+flagJumpEndは、「true時はフレームを終端にジャンプさせる」「false時は停止時点フレームのまま」の動作となります（Ver.0.9.5までは、第3引数がスレーブをジャンプさせるかどうかの指定でしたが、仕様変更になりました）。  
+アニメーションが「インスタンス」アニメーションや「エフェクト」アニメーションを持っている場合、それらのフレーム状況も追従します。  
+  
+flagEngageTransitionは、「トランジションを行っていた場合に、トランジションを終了（キャンセルではありません）させるか」の指定で、true時はトランジションを終了させる」「false時はトランジションは続行する」の動作となります。  
+トランジションを終了させた場合、（通常時でのトランジションが満了した時と同様に）スレーブトラックの再生状態がマスタトラックに移動し、マスタトラックの内容が破棄されます。  
+ただし、スレーブトラックの再生フレームはトランジション終端にジャンプせず・本関数が実行されたフレームのまま、トランジションが終了することになります（この場合マスタトラックは、スレーブトラックの再生状態を引き継いで再生を続行します）。  
+※[TrackTransition関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-TrackTransition)のindexTrackSlaveに-1を与えた状態が「トランジションを無効にした停止（キャンセル）」で、本関数のflagEngageTransitionにtrueを与えた場合が「トランジションを満了した停止（スキップ）」となります。  
+  
+本値の指定でフレームを終端にジャンプさせた場合、その区間中にあるユーザーデータは検知されません（区間中のユーザーデータのコールバックは行われません）。  
+同様に、本関数でアニメーションを停止した場合、[トランジション終了とトラック再生完了のコールバック](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89#Variable-FunctionPlayEndTrack)および、[再生完了検知コールバック](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89#Variable-FunctionPlayEnd)は行われません。  
   
 本関数で再生を停止した場合、停止した状態から再度再生復帰することはできません（そのような停止の場合、原則としてAnimationPauseを使用してください）。
 
