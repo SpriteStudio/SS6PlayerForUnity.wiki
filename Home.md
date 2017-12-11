@@ -52,6 +52,13 @@ developブランチが適用されているサンプルコードを含むもの�
 ## ご注意・プレイヤーの制限
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
+### 使用可能なアトリビュートについて  
+使用できるアトリビュートについては以下の互換性一覧を確認し、アニメーションを作成してください。  
+[OPTPiX SpriteStudio 互換性の比較表 SS6P for Unity
+(Unity-Native)](
+https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
+使用できないアトリビュートについてはインポート時に警告を出して無視されます。  
+
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SS6PlayerForUnity/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
