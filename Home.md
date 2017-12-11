@@ -57,8 +57,8 @@ SpriteStudio上で使用できるアトリビュートだけ表示するには�
 プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
 - SS6PlayerForUnity
 - SS6PlayerForUnity(Unity-Native)
+ 
 使用できるアトリビュートの詳細は互換性一覧を確認してください。  
-  
 [OPTPiX SpriteStudio 互換性の比較表 SS6P for Unity
 (Unity-Native)](
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
