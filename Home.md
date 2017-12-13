@@ -64,8 +64,8 @@ SpriteStudio上で使用できるアトリビュートだけ表示するには�
 - SS6PlayerForUnity(Unity-Native)
  
 使用できるアトリビュートの詳細は互換性一覧を確認してください。  
-[OPTPiX SpriteStudio 互換性の比較表 SS6P for Unity
-(Unity-Native)](
+[OPTPiX SpriteStudio 互換性の比較表 SS6P for Unity、
+Unity-Native](
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 使用できないアトリビュートについてはインポート時に警告を出して無視されます。  
 
