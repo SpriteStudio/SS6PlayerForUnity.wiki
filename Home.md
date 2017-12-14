@@ -58,8 +58,12 @@ developブランチが適用されているサンプルコードを含むもの�
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
 ### 使用可能なアトリビュートについて  
-SpriteStudio上で使用できるアトリビュートだけ表示するには、リポジトリに含まれる「plugins」フォルダを「マイドキュメント\SpriteStudio」にコピーしてください。  
-プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
+SpriteStudio6上で使用できるアトリビュートだけ表示するには、  
+本リポジトリに含まれる「/Setting_SpriteStudio6」フォルダ内のファイル群を  
+「マイドキュメント/SpriteStudio/plugins/player_settings」にコピー  
+してください（「マイドキュメント/SpriteStudio」の下にサブディレクトリが存在していない場合、サブディレクトリを作成してください）。  
+  
+プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます（SpriteStudio6起動中だった場合、同設定の「更新」ボタンを押してください）。
 - SS6PlayerForUnity
 - SS6PlayerForUnity(Unity-Native)
  
