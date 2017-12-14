@@ -58,7 +58,7 @@ developブランチが適用されているサンプルコードを含むもの�
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
 ### 使用可能なアトリビュートについて  
-SpriteStudio6上で使用できるアトリビュートだけ表示するには、  
+SpriteStudio6上で、SS6Player for Unityで使用可能なアトリビュートだけ表示するには、  
 - 本リポジトリの「/Setting_SpriteStudio6/」フォルダ内のファイル群を
 - 「マイドキュメント/SpriteStudio/plugins/player_settings/」にコピー
 
@@ -67,8 +67,10 @@ SpriteStudio6上で使用できるアトリビュートだけ表示するには�
   
 プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。  
 ※SpriteStudio6起動中だった場合、ファイルのコピー後に設定ウィンドウにある「更新」ボタンを押してください。
-- SS6PlayerForUnity
-- SS6PlayerForUnity(Unity-Native)
+- 「SS6PlayerForUnity」  
+「SS6PU」モードでインポートする際の使用可能アトリビュート設定です。
+- 「SS6PlayerForUnity(Unity-Native)」  
+「Convert To Unity-Native」モードでインポートする際の使用可能アトリビュート設定です。
  
 使用できるアトリビュートの詳細は互換性一覧を確認してください。  
 [OPTPiX SpriteStudio 互換性の比較表 SS6P for Unity、
