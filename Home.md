@@ -59,8 +59,8 @@ developブランチが適用されているサンプルコードを含むもの�
 
 ### 使用可能なアトリビュートについて  
 SpriteStudio6上で、SS6Player for Unityで使用可能なアトリビュートだけ表示するには、  
-- 本リポジトリの「/Setting_SpriteStudio6/」フォルダ内のファイル群を
-- 「マイドキュメント/SpriteStudio/plugins/player_settings/」にコピー
+- 本リポジトリの「/plugins/」フォルダ内の「player_settings」フォルダを（フォルダごと）
+- 「マイドキュメント/SpriteStudio/plugins/」にコピー
 
 してください。  
 ※「マイドキュメント/SpriteStudio」の下にサブディレクトリが存在していない場合、サブディレクトリを作成してください。  
