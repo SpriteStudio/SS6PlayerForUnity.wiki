@@ -121,7 +121,7 @@ Script_SpriteStudio6_Root RootGet(
 null ... 失敗（エラー） / 発見できなかった
 
 ### 解説  
-gameObjectを起点とし子のGameObjectを走査して、最初に発見されたアニメーション制御（Script_SpriteStudio6_Root）を返します。  
+gameObjectを起点に子のGameObjectを走査して、最初に発見されたアニメーション制御（Script_SpriteStudio6_Root）を返します。  
   
 注意点としては、「最初に発見された」という点です。  
 子GameObject群の中に複数のScript_SpriteStudio6_Rootがあっても、走査アルゴリズム上で最初に見つかったScript_SpriteStudio6_Rootのみを返します。  
