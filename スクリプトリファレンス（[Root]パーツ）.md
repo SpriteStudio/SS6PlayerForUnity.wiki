@@ -126,7 +126,8 @@ gameObjectを起点に子のGameObjectを走査して、最初に発見された
 注意点としては、「最初に発見された」という点です。  
 子GameObject群の中に複数のScript_SpriteStudio6_Rootがあっても、走査アルゴリズム上で最初に見つかったScript_SpriteStudio6_Rootのみを返します。  
 また、gameObjectの直下（直子）にあるGameObject群までは「最初に発見された＝最も浅い階層にある」ということが保証されますが、孫以上の階層になった場合、「最初に発見された＝最も浅い階層にある」ということが保証されなくなります。  
-  
+※ただし、「インスタンス」アニメーションを含んだアニメーションについては、構造上、確実に「（インスタンスアニメーションの）親アニメーションが持つScript_SpriteStudio6_Root」を発見できます（「インスタンス」が持っているScript_SpriteStudio6_Rootを先に発見してきてしまうことはありません）。  
+    
 flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず、直子のGameObject群から走査を開始します。
 
 
