@@ -22,7 +22,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
   - Unity 2017.1.0 以降（「Nintendo Switch」環境はUnity5.6以降）   
   - SpriteStudio 6.0.0  
 
-- SS6PlayerForUnity Ver0.9.5 : [バージョン履歴詳細（Ver0.8.0～Ver1.0.0）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)
+- SS6PlayerForUnity Ver0.8.0～0.9.5 : [バージョン履歴詳細（Ver0.8.0～Ver1.0.0）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)
   - Unity 2017.1.0 以降（「Nintendo Switch」環境はUnity5.6以降）   
   - SpriteStudio 6.0.0  
 
