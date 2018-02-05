@@ -1,7 +1,8 @@
 インポータの「Convert To Unity-Native」は、SpriteStudio6のデータをUnityの基本機能で近似の結果を得られるように変換インポートするためのモードです。
-- 通常パーツ: Sprite
-- マスクパーツ: Sprite-Mask
-- root/NULLパーツ: 通常のGameObject
+- 通常パーツ: SpriteRenderer
+- マスクパーツ: SpriteMask
+- メッシュパーツ: SkinnedMeshRenderer / MeshRenderer
+- root/NULLパーツ/ボーン・ジョイントパーツ: 通常のGameObject
 - アニメーションデータ: AnimationClip
 
 に変換されます。  
