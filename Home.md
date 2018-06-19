@@ -14,6 +14,15 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 - Ver.0.9.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。（Ver.0.9.0更新履歴）  
 
 
+## （重要）Ver.1.0.23以前をご使用の方への注意点  
+SS6Player for UnityのVer.1.0.23以前をご使用の方におかれましては、できる限り早いタイミングでVer.1.0.26以降（現在最新はVer.1.0.30）に以降いただけますようお願いいたします。  
+その理由としまして、そう遠くない将来に（OPTPiX SpriteStudio 6の更新に対応して）SS6Player for UnityはVer.1.1.0に更新される予定です。  
+その際に、Ver.1.0.23以前で使用されている旧シェーダ群（Ver.1.0.26以降の統合化シェーダ以前のシェーダ）が削除されます。  
+そのため、**旧シェーダ群を使用したデータは表示できなくなります**。  
+※詳細は[こちら（Issue-36）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/36)を参照ください。  
+  
+特に開発中や運用中のプロジェクト等については、ご注意くださいますようお願い申し上げます。
+
 ## プレイヤーの対応バージョンについて  
   
 [対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
