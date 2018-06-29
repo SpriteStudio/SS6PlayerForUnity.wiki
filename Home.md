@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity　v1.0.35
+# SS6Player For Unity　v1.0.36
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -15,7 +15,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 
 
 ## （重要）Ver.1.0.23以前をご使用の方への注意点  
-SS6Player for UnityのVer.1.0.23以前をご使用の方におかれましては、できる限り早いタイミングでVer.1.0.26以降（現在最新はVer.1.0.35）に移行していただけますようお願いいたします。  
+SS6Player for UnityのVer.1.0.23以前をご使用の方におかれましては、できる限り早いタイミングでVer.1.0.26以降（現在最新はVer.1.0.36）に移行していただけますようお願いいたします。  
   
 その理由としまして、そう遠くない将来に（OPTPiX SpriteStudio 6の更新に対応して）SS6Player for UnityはVer.1.1.0に更新される予定です。  
   
