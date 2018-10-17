@@ -39,9 +39,9 @@ SS6Player for UnityのVer.1.0.23以前をご使用の方におかれましては
   - SpriteStudio 6.0.0  
 
 ## <a name="StartUp">初めての方
-- [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity/) <BR>(OPTPiXヘルプセンター)インポートして表示する方法を解説しています。
-- [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_continuous_play/) <BR>(OPTPiXヘルプセンター)連続で再生する方法を解説しています。
-- [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_chara_action/) <BR>(OPTPiXヘルプセンター)サンプルデータを組み込んで、アニメーション切り替えなど制御する方法を解説しています。
+- [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity/)
+- [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_continuous_play/) 
+- [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_chara_action/)
 
 ## <a name="Process-To-Import">データのインポート手順
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
