@@ -25,6 +25,10 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
   
 [対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 
+- SS6PlayerForUnity Ver1.1.x : [バージョン履歴詳細（Ver1.1.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)
+  - Unity 2017.1.3 以降
+  - SpriteStudio 6.2.0  
+
 - SS6PlayerForUnity Ver1.0.x : [バージョン履歴詳細（Ver1.0.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)
   - Unity 2017.1.0 以降（「Nintendo Switch」環境はUnity5.6以降）   
   - SpriteStudio 6.0.0  
