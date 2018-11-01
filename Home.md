@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity　v1.0.43
+# SS6Player For Unity　v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -10,20 +10,15 @@
 本ソフトウェアは OPTPiX SpriteStudio 6 で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
   
+- Ver.1.1.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)。（Ver.1.1.x更新履歴）  
 - Ver.1.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)。（Ver.1.0.x更新履歴）  
 - Ver.0.9.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。（Ver.0.9.0更新履歴）  
 
 
-## （重要）Ver.1.0.23以前をご使用の方への注意点  
-SS6Player for UnityのVer.1.0.23以前をご使用の方におかれましては、できる限り早いタイミングでVer.1.0.26以降（現在最新はVer.1.0.36）に移行していただけますようお願いいたします。  
+## （重要・更新）Ver.1.0.23以前をご使用の方への注意点  
+以前から本項にてアナウンスしておりました通り、SS6Player for Unity Ver.1.1.0のリリースをもちまして、Ver.1.0.23以前の旧シェーダ群を廃止・消去いたしました。
   
-その理由としまして、そう遠くない将来に（OPTPiX SpriteStudio 6の更新に対応して）SS6Player for UnityはVer.1.1.0に更新される予定です。  
-  
-その際に、Ver.1.0.23以前で使用されている旧シェーダ群（Ver.1.0.26以降の統合化シェーダ以前のシェーダ）が削除されます。  
-そのため、**旧シェーダ群を使用したデータは表示できなくなります**。  
-※詳細は[こちら（Issue-36）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/36)を参照ください。  
-  
-特に開発中や運用中のプロジェクト等については、ご注意くださいますようお願い申し上げます。
+特に開発中や運用中のプロジェクト等で、Ver.1.0.23以前から（Ver.1.0.26以降のバージョンを経由しないで直接）Ver.1.1.0への更新される際には、ご注意くださいますようお願い申し上げます。
 
 
 ## プレイヤーの対応バージョンについて  
