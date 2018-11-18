@@ -104,7 +104,7 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
   
 パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
   
-取得できる種類はSpriteStudio6で設定できる内容と同じで、現在は下記になります。
+取得できる種類はSpriteStudio6で設定できる内容と同じで、現在は下記になります（型はLibrary_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindFormです）。
 - NON : なし（カラーラベルが設定されていない）
 - RED : 赤
 - ORANGE : オレンジ
@@ -115,7 +115,7 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
 - GRAY : グレー
 - CUSTOM : カスタム
   
-また、SpriteStudio6上で、「カスタム色」設定でカスタム色と同じ成分を設定した（例えば「赤」）を設定した場合、本関数で取得される値は「（Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm.）CUSTOM」になります。  
+また、SpriteStudio6上で、「カスタム色」設定でカスタム色と同じ成分を設定した（例えば「赤」）を設定した場合、本関数で取得される値は「CUSTOM」になります。  
   
 設定された色の実際の色成分を取得したい場合、[ColorGetColorLabel関数]((#Function-ColorGetColorLabel))を使用してください。
 
