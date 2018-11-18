@@ -287,6 +287,8 @@ null ... 失敗（エラー）
 ### 解説  
 指定されたセルマップテーブルのシャローコピーを作成します。  
 ※セルマップテーブルと・そのテーブルに書かれているセルマップ群のみが別の実体を持ち、各セルマップの持つセル情報群は参照元のセルマップ群が参照しているセル情報と同じ参照先です。  
+  
+Library_SpriteStudio6.Utility.Cell.TableCopyMapShallow関数のエリアスです。  
 
 ***
 
@@ -310,6 +312,8 @@ null ... 失敗（エラー）
 ### 解説  
 指定されたセルマップテーブルのディープコピーを作成します。  
 ※元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+  
+Library_SpriteStudio6.Utility.Cell.TableCopyMapDeep関数のエリアスです。  
 
 ***
 
@@ -333,7 +337,9 @@ null ... 失敗（エラー）
 ### 解説  
 指定されたセルマップのシャローコピーを作成します。  
 ※セルマップのみが別の実体を持ち、セルマップが持っているセル情報群は参照元のセルマップが参照しているものと同じ参照先です。  
-
+  
+Library_SpriteStudio6.Utility.Cell.MapCopyShallow関数のエリアスです。  
+  
 ***
 
 ## <a name="Function-Cell-MapCopyDeep">セルマップの複製（完全）
@@ -356,6 +362,8 @@ null ... 失敗（エラー）
 ### 解説  
 指定されたセルマップのディープコピーを作成します。  
 ※セルマップが持っているセル情報群も全て別の実体を持ちます。
+  
+Library_SpriteStudio6.Utility.Cell.MapCopyDeep関数のエリアスです。  
 
 ***
 
@@ -412,6 +420,8 @@ cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリ
   
 3.は複数セルの複製で、入出力ともセルマップ内のセルになります。  
 cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリジン）から始まるセル群に、cellMapで指定されるセルマップのindexCell番目（0オリジン）から始まるセル群を、countCell個コピーします。  
+  
+いずれも、Library_SpriteStudio6.Utility.Cell.CopyShallow関数のエリアスです。  
 
 ***
 
@@ -462,5 +472,7 @@ false ... 失敗（エラー）
 ※複製先の持っている各情報は複製元とは異なる実体を参照しています。  
   
 それ以外については、[CopyShallow関数](#Function-Cell-CopyShallow)と同じです。  
+  
+いずれも、Library_SpriteStudio6.Utility.Cell.CopyDeep関数のエリアスです。  
 
 ***
