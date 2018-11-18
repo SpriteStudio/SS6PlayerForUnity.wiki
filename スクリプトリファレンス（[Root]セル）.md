@@ -177,7 +177,7 @@ null ... 失敗（エラー）
 
 ### 解説  
 アニメーションオブジェクトのセルマップテーブルをシャローコピーします。  
-※シャローコピーですので、セルマップテーブルのみが別の実体を持ち、作成されたセルマップテーブルの各配列の参照先は複製元のセルマップテーブルと同じ参照先です。  
+※セルマップテーブルと・そのテーブルに書かれているセルマップ群のみが別の実体を持ち、各セルマップの持つセル情報群は参照元のセルマップ群が参照しているセル情報と同じ参照先です。  
 アニメーションオブジェクトのセルマップテーブルのindexStart～indexEndの範囲を取り出したセルマップテーブルを作成します。  
   
 indexStartは省略時は0（セルマップテーブルの先頭）です。  
@@ -208,7 +208,7 @@ null ... 失敗（エラー）
 
 ### 解説  
 アニメーションオブジェクトのセルマップテーブルをディープコピーします。  
-※ディープコピーですので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+※ディープコピーなので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
 
 それ以外については、[TableCopyCellMapShallow関数](#Function-TableCopyCellMapShallow)と同じです。  
 
@@ -263,4 +263,145 @@ AnimationPlay関数などで再生しているアニメーションが変更さ�
 ただし、「メッシュセルに定義されている頂点や分割情報」や「パーツに設定されているウェイトなどの情報」（これらを総じて「メッシュバインド情報」と呼称します）は変更できません。  
 つまり、図柄が変わるだけになりますので注意してください（また、メッシュセルの場合、変更前後のセルの大きさが異なっている場合、変更前のセルの大きさが優先されますので、その点にも注意してください）。
 
+***
 
+## <a name="Function-Cell-TableCopyMapShallow">セルマップテーブルの複製（簡易）
+
+### 関数（静的）  
+````
+Class: Cell
+Library_SpriteStudio6.Data.CellMap[] TableCopyMapShallow(
+        Library_SpriteStudio6.Data.CellMap[] tableCellMap
+    )
+````
+
+### 引数  
+- tableCellMap : 複製元のセルマップテーブル
+
+### 返値  
+複製後のセルマップテーブル  
+null ... 失敗（エラー）
+
+### 解説  
+指定されたセルマップテーブルのシャローコピーを作成します。  
+※セルマップテーブルと・そのテーブルに書かれているセルマップ群のみが別の実体を持ち、各セルマップの持つセル情報群は参照元のセルマップ群が参照しているセル情報と同じ参照先です。  
+
+***
+
+## <a name="Function-Cell-TableCopyMapDeep">セルマップテーブルの複製（完全）
+
+### 関数（静的）  
+````
+Class: Cell
+Library_SpriteStudio6.Data.CellMap[] TableCopyMapDeep(
+        Library_SpriteStudio6.Data.CellMap[] tableCellMap
+    )
+````
+
+### 引数  
+- tableCellMap : 複製元のセルマップテーブル
+
+### 返値  
+複製後のセルマップテーブル  
+null ... 失敗（エラー）
+
+### 解説  
+指定されたセルマップテーブルのディープコピーを作成します。  
+※ディープコピーなので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+
+***
+
+## <a name="Function-Cell-MapCopyShallow">セルマップの複製（簡易）
+
+### 関数（静的）  
+````
+Class: Cell
+Library_SpriteStudio6.Data.CellMap MapCopyShallow(
+        Library_SpriteStudio6.Data.CellMap cellMap
+    )
+````
+
+### 引数  
+- cellMap : 複製元のセルマップ
+
+### 返値  
+複製後のセルマップ
+null ... 失敗（エラー）
+
+### 解説  
+指定されたセルマップのシャローコピーを作成します。  
+※セルマップのみが別の実体を持ち、セルマップが持っているセル情報群は参照元のセルマップが参照しているものと同じ参照先です。  
+
+***
+
+## <a name="Function-Cell-MapCopyDeep">セルマップの複製（完全）
+
+### 関数（静的）  
+````
+Class: Cell
+Library_SpriteStudio6.Data.CellMap MapCopyDeep(
+        Library_SpriteStudio6.Data.CellMap cellMap
+    )
+````
+
+### 引数  
+- cellMap : 複製元のセルマップ
+
+### 返値  
+複製後のセルマップ
+null ... 失敗（エラー）
+
+### 解説  
+指定されたセルマップのディープコピーを作成します。  
+※ディープコピーなので、セルマップが持っているセル情報群も全て別の実体を持ちます。
+
+***
+
+## <a name="Function-Cell-CopyShallow">セルの複製（簡易）
+
+### 関数（静的）  
+````
+Class: Cell
+bool CopyShallow(
+        ref Library_SpriteStudio6.Data.CellMap.Cell cellOutput,
+        ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+````
+
+### 引数  
+- cellOutput : 複製先のセルマップ
+- cell : 複製元のセルマップ
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+cellOutputにcellの内容をシャローコピーします。  
+※シャローコピーなので、cellOutputの持っている各情報はcellの各情報と同じ実体を参照しています。
+
+***
+## <a name="Function-Cell-CopyDeep">セルの複製（簡易）
+
+### 関数（静的）  
+````
+Class: Cell
+bool CopyDeep(
+        ref Library_SpriteStudio6.Data.CellMap.Cell cellOutput,
+        ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+````
+
+### 引数  
+- cellOutput : 複製先のセルマップ
+- cell : 複製元のセルマップ
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+cellOutputにcellの内容をディープコピーします。  
+※ディープコピーなので、cellOutputの持っている各情報はcellの各情報とは別の実体を参照しています。
+
+***
