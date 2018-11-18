@@ -208,7 +208,7 @@ null ... 失敗（エラー）
 
 ### 解説  
 アニメーションオブジェクトのセルマップテーブルをディープコピーします。  
-※ディープコピーなので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+※元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
 
 それ以外については、[TableCopyCellMapShallow関数](#Function-TableCopyCellMapShallow)と同じです。  
 
@@ -307,7 +307,7 @@ null ... 失敗（エラー）
 
 ### 解説  
 指定されたセルマップテーブルのディープコピーを作成します。  
-※ディープコピーなので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+※元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
 
 ***
 
@@ -353,7 +353,7 @@ null ... 失敗（エラー）
 
 ### 解説  
 指定されたセルマップのディープコピーを作成します。  
-※ディープコピーなので、セルマップが持っているセル情報群も全て別の実体を持ちます。
+※セルマップが持っているセル情報群も全て別の実体を持ちます。
 
 ***
 
@@ -362,46 +362,103 @@ null ... 失敗（エラー）
 ### 関数（静的）  
 ````
 Class: Cell
-bool CopyShallow(
+1. bool CopyShallow(
         ref Library_SpriteStudio6.Data.CellMap.Cell cellOutput,
         ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+2. bool CopyShallow(
+        Library_SpriteStudio6.Data.CellMap cellMapOutput,
+        int indexCellOutput,
+        ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+3. bool CopyShallow(
+        Library_SpriteStudio6.Data.CellMap cellMapOutput,
+        int indexCellOutput,
+        Library_SpriteStudio6.Data.CellMap cellMap,
+        int indexCell,
+        int countCell
     )
 ````
 
 ### 引数  
-- cellOutput : 複製先のセルマップ
-- cell : 複製元のセルマップ
+1.
+- cellOutput : 複製先のセル
+- cell : 複製元のセル
+2.
+- cellMapOutput : 複製先のセルマップ
+- indexCellOutput : 複製先のセル番号
+- cell : 複製元のセル
+3.
+- cellMapOutput : 複製先のセルマップ
+- indexCellOutput : 複製先の開始セル番号
+- cellMap : 複製元のセルマップ
+- indexCell : 複製元の開始セル番号
+- countCell : 複製元の開始セル番号
 
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
 
 ### 解説  
-cellOutputにcellの内容をシャローコピーします。  
-※シャローコピーなので、cellOutputの持っている各情報はcellの各情報と同じ実体を参照しています。
+複製元のセル情報を複製先にシャローコピーします。  
+※複製先の持っている各情報は複製元と同じ実体を参照しています。  
+  
+1.は単体セルの複製で、cellOutputにcellの内容を複製します。  
+  
+2.は単体セルの複製ですが、出力先がセルマップ内のセルになります。  
+cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリジン）のセルに、cellの内容を複製します。  
+  
+3.は複数セルの複製で、入出力ともセルマップ内のセルになります。  
+cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリジン）から始まるセル群に、cellMapで指定されるセルマップのindexCell番目（0オリジン）から始まるセル群を、countCell個コピーします。  
 
 ***
-## <a name="Function-Cell-CopyDeep">セルの複製（簡易）
+
+## <a name="Function-Cell-CopyDeep">セルの複製（完全）
 
 ### 関数（静的）  
 ````
 Class: Cell
-bool CopyDeep(
+1. bool CopyDeep(
         ref Library_SpriteStudio6.Data.CellMap.Cell cellOutput,
         ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+2. bool CopyDeep(
+        Library_SpriteStudio6.Data.CellMap cellMapOutput,
+        int indexCellOutput,
+        ref Library_SpriteStudio6.Data.CellMap.Cell cell
+    )
+3. bool CopyDeep(
+        Library_SpriteStudio6.Data.CellMap cellMapOutput,
+        int indexCellOutput,
+        Library_SpriteStudio6.Data.CellMap cellMap,
+        int indexCell,
+        int countCell
     )
 ````
 
 ### 引数  
-- cellOutput : 複製先のセルマップ
-- cell : 複製元のセルマップ
+1.
+- cellOutput : 複製先のセル
+- cell : 複製元のセル
+2.
+- cellMapOutput : 複製先のセルマップ
+- indexCellOutput : 複製先のセル番号
+- cell : 複製元のセル
+3.
+- cellMapOutput : 複製先のセルマップ
+- indexCellOutput : 複製先の開始セル番号
+- cellMap : 複製元のセルマップ
+- indexCell : 複製元の開始セル番号
+- countCell : 複製元の開始セル番号
 
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
 
 ### 解説  
-cellOutputにcellの内容をディープコピーします。  
-※ディープコピーなので、cellOutputの持っている各情報はcellの各情報とは別の実体を参照しています。
+複製元のセル情報を複製先にディープコピーします。  
+※複製先の持っている各情報は複製元とは異なる実体を参照しています。  
+  
+それ以外については、[CopyShallow関数](#Function-Cell-CopyShallow)と同じです。  
 
 ***
