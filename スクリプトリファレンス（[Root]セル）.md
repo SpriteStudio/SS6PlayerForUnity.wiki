@@ -118,7 +118,7 @@ Library_SpriteStudio6.Data.CellMap CellMapGet(
 - indexCellMap : セルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
-指定セルマップ情報への参照
+指定セルマップ情報への参照  
 null ... 失敗（エラー）
 
 ### 解説  
@@ -172,7 +172,7 @@ Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapShallow(
 - indexEnd : 複製を終了するセルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
-複製されたセルマップテーブル
+複製されたセルマップテーブル  
 null ... 失敗（エラー）
 
 ### 解説  
@@ -203,7 +203,7 @@ Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapDeep(
 - indexEnd : 複製を終了するセルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
-複製されたセルマップテーブル
+複製されたセルマップテーブル  
 null ... 失敗（エラー）
 
 ### 解説  
