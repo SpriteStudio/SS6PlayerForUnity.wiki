@@ -11,7 +11,7 @@ Library_SpriteStudio6.Data.CellMap[] TableGetCellMap(
 ````
 
 ### 引数  
-- flagInUse: 現在使用中のセルマップテーブルか？
+- flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
 セルマップテーブルへの参照
 null ... 失敗（エラー）
@@ -40,7 +40,7 @@ bool TableSetCellMap(
 ````
 
 ### 引数  
-- tableCellMap: 変更するセルマップテーブル  
+- tableCellMap : 変更するセルマップテーブル  
 null ... アニメーションデータで設定されている元テーブルに戻す
 ### 返値  
 true ... 成功  
@@ -70,7 +70,7 @@ int CountGetCellMap(
 ````
 
 ### 引数  
-- flagInUse: 現在使用中のセルマップテーブルか？
+- flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
 セルマップテーブルに内包されているセルマップ数
 -1 ... 失敗（エラー）
@@ -93,7 +93,7 @@ int IndexGetCellMap(
 
 ### 引数  
 - name : セルマップ名
-- flagInUse: 現在使用中のセルマップテーブルか？
+- flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
 指定セルマップ名のセルマップ番号  
 -1 ... 発見できず（エラー）
@@ -116,7 +116,7 @@ Library_SpriteStudio6.Data.CellMap CellMapGet(
 
 ### 引数  
 - indexCellMap : セルマップの番号
-- flagInUse: 現在使用中のセルマップテーブルか？
+- flagInUse : 現在使用中のセルマップテーブルか？
 ### 返値  
 指定セルマップ情報への参照
 null ... 失敗（エラー）
@@ -142,7 +142,7 @@ bool CellMapSet(
 
 ### 引数  
 - indexCellMap : セルマップの番号
-- cellMap: 変更後のセルマップ
+- cellMap : 変更後のセルマップ
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -155,6 +155,63 @@ indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使
   
 cellMapで指定される変更後のセルマップは、[TableSetCellMap関数](#Function-TableSetCellMap)のセルマップ情報と同様に、アニメーションデータから参照されるセル数・セルの格納順序などを最低限満たす必要があります。  
   
+***
+
+## <a name="Function-TableCopyCellMapShallow">セルマップテーブルの複製（簡易）
+### 関数（動的）  
+````
+Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapShallow(
+        int indexStart=0,
+        int indexEnd=-1,
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- indexStart : 複製を開始するセルマップの番号
+- indexEnd : 複製を終了するセルマップの番号
+- flagInUse : 現在使用中のセルマップテーブルか？
+### 返値  
+複製されたセルマップテーブル
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションオブジェクトのセルマップテーブルをシャローコピーします。  
+※シャローコピーですので、セルマップテーブルのみが別の実体を持ち、作成されたセルマップテーブルの各配列の参照先は複製元のセルマップテーブルと同じ参照先です。  
+アニメーションオブジェクトのセルマップテーブルのindexStart～indexEndの範囲を取り出したセルマップテーブルを作成します。  
+  
+indexStartは省略時は0（セルマップテーブルの先頭）です。  
+  
+indexEndに-1を指定するとセルマップの終端を意味し省略時は-1です。
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
+
+***
+
+## <a name="Function-TableCopyCellMapDeep">セルマップテーブルの複製（完全）
+### 関数（動的）  
+````
+Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapDeep(
+        int indexStart=0,
+        int indexEnd=-1,
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- indexStart : 複製を開始するセルマップの番号
+- indexEnd : 複製を終了するセルマップの番号
+- flagInUse : 現在使用中のセルマップテーブルか？
+### 返値  
+複製されたセルマップテーブル
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションオブジェクトのセルマップテーブルをディープコピーします。  
+※ディープコピーですので、元のセルマップテーブルが参照している先のセルマップやセル情報も別の実体が作成されます。  
+
+それ以外については、[TableCopyCellMapShallow関数](#Function-TableCopyCellMapShallow)と同じです。  
+
 ***
 
 ## <a name="Function-CellChangeParts">パーツの参照セルの変更
