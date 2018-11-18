@@ -167,6 +167,7 @@ null ... エラー / 自身が最親
 
 ### 関数（静的）  
 ````
+Class: Parts
 Script_SpriteStudio6_Root RootGet(
         GameObject gameObject,
         bool flagApplySelf=true
