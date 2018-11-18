@@ -140,6 +140,7 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 - [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
 - [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
 - [「Attribute data Packing」オプション](#Group-Advanced-AttributePacking)
+- [「Preset Material」オプション](#Group-Advanced-PresetMaterial)
 
 
 ### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
@@ -285,6 +286,25 @@ UV X/Yスケールの格納形式を選択します。
 #### <a name="Group-Advanced-AttributePacking-Deform">Deform
 デフォームの格納形式を選択します。  
 ※デフォルトの（初期設定から変更していない）状態では、本項目だけ「CPE＋Interpolate」になっています。これは、デフォームのデータが他のアトリビュートに比べて単位データが大きいために、データが容易に肥大化する可能性が高いので初期状態の圧縮方法を変えています。
+
+### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション
+アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
+それぞれの合成方式用に専用のシェーダを結びつけたマテリアルが設定されています（デフォルト状態のマテリアル群は「Assets/SpriteStudio6/Material/SS6PU/」の中にオリジナルが格納されています）。  
+ここにデフォルト以外のマテリアルを設定することによって、インポート時に独自のシェーダを割り当てることができます。  
+  
+ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが「SS6Player」モード専用に持っているシェーダ（「Custom/SpriteStudio6/SS6PU/～」）と機能・プロパティ名（及びその変数型と対値の振る舞い）が互換である必要がありますので、独自で作成する時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示が正常な結果にならない可能性が非常に高くなります）。  
+  
+「for parts Non-Masked」「for parts Masked」の2階層に分かれており、それぞれSpriteStudio6のパーツ設定で「マスク対象」のチェック状態用のマテリアルです（Non-Maskedが非チェック・Maskedがチェック状態）。
+  
+![Importer-UnityNative-PresetMaterial-NonMasked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_NonMasked.jpg)
+
+![Importer-UnityNative-PresetMaterial-Masked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_Masked.jpg)
+
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMix">[Unity-Native]Mix
+「ミックス」に使用するマテリアルです。
+
+
 
 ## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
 まず、これらの格納形式で注意すべき点としては、各形式が「全てのアトリビュートに対応しているわけではない」という点です。  
