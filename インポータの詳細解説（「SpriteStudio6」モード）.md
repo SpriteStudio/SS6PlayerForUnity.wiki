@@ -294,16 +294,50 @@ UV X/Yスケールの格納形式を選択します。
   
 ただし、代替となるマテリアルに割り当てるシェーダは、SS6PUが「SS6Player」モード専用に持っているシェーダ（「Custom/SpriteStudio6/SS6PU/～」）と機能・プロパティ名（及びその変数型と対値の振る舞い）が互換である必要がありますので、独自で作成する時にはその点に注意を払ってください（互換性がないシェーダを使用した場合、表示が正常な結果にならない可能性が非常に高くなります）。  
   
-「for parts Non-Masked」「for parts Masked」の2階層に分かれており、それぞれSpriteStudio6のパーツ設定で「マスク対象」のチェック状態用のマテリアルです（Non-Maskedが非チェック・Maskedがチェック状態）。
+ここで指定されたマテリアルは、実際のインポート時に複製され・テクスチャなどを割り当てられて、それぞれのアニメーション用のマテリアルとして生成されます。  
+  
+「for parts Non-Masked」「for parts Masked」の2階層に分かれており、それぞれSpriteStudio6のパーツ設定で「マスク対象」のチェック状態用のマテリアルです（Non-Maskedが非チェック・Maskedがチェック状態）。  
+※2つの階層下の設定項目は同じ構造になっています。  
   
 ![Importer-UnityNative-PresetMaterial-NonMasked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_NonMasked.jpg)
-
 ![Importer-UnityNative-PresetMaterial-Masked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_Masked.jpg)
 
+#### <a name="Group-Advanced-PresetMaterial-SS6PUMaskPreDraw">[Mask]Pre-Draw
+マスクパーツの描画前描画に使用するマテリアルです。  
+※「描画前描画」は、マスクを正常に効果させるために描画の前に行う特別な描画の工程のことをさします。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeMix">[Unity-Native]Mix
-「ミックス」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-SS6PUMaskDraw">[Mask]Draw
+マスクパーツの描画で使用するマテリアルです。  
 
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMix">[Sprite]Mix
+通常パーツの「ミックス」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteAdd">[Sprite]Add
+通常パーツの「加算（Add）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteSub">[Sprite]Sub
+通常パーツの「減算（Subtract）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMul">[Sprite]Mul
+通常パーツの「アルファ乗算（Multiple）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMulNA">[Sprite]MulNA
+通常パーツの「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteScr">[Sprite]Scr
+通常パーツの「スクリーン（Screen）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteExc">[Sprite]Exc
+通常パーツの「除外（Exclude）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteInv">[Sprite]Inv
+通常パーツの「反転（Inverse）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUEffectMix">[Effect]Mix
+エフェクトパーツの「ミックス」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-SS6PUEffectAdd">[Effect]Add
+エフェクトパーツの「加算（Add）」に使用するマテリアルです。
 
 
 ## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
