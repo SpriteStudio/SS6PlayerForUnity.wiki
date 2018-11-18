@@ -84,6 +84,67 @@ flagSwitchは「trueで強制的に非表示」「falseでアニメーション�
 
 ***
 
+## <a name="Function-FormGetColorLabel">パーツのカラーラベル種別の取得
+### 関数（動的）  
+````
+Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel(
+        int idParts
+    )
+````
+
+### 引数  
+- idParts : パーツID
+
+### 返値  
+パーツに設定されているカラーラベルの種別  
+-1 ... 失敗（エラー）
+
+### 解説  
+パーツに設定されているカラーラベルの種別を取得します。  
+  
+パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
+  
+取得できる種類はSpriteStudio6で設定できる内容と同じで、現在は下記になります。
+- NON : なし（カラーラベルが設定されていない）
+- RED : 赤
+- ORANGE : オレンジ
+- YELLOW : 黄
+- GREEN : 緑
+- BLUE : 青
+- VIOLET : ヴァイオレット
+- GRAY : グレー
+- CUSTOM : カスタム
+  
+また、SpriteStudio6上で、「カスタム色」設定でカスタム色と同じ成分を設定した（例えば「赤」）を設定した場合、本関数で取得される値は「（Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm.）CUSTOM」になります。  
+  
+設定された色の実際の色成分を取得したい場合、[ColorGetColorLabel関数]((#Function-ColorGetColorLabel))を使用してください。
+
+***
+
+## <a name="Function-ColorGetColorLabel">パーツのカラーラベル色の取得
+### 関数（動的）  
+````
+UnityEngine.Color ColorGetColorLabel(
+        int idParts
+    )
+````
+
+### 引数  
+- idParts : パーツID
+
+### 返値  
+パーツに設定されているカラーラベルの実際の色成分  
+RGBA全成分0.0f（完全透明） ... 失敗（エラー）
+
+### 解説  
+パーツに設定されているカラーラベルの実際の色成分を取得します。  
+  
+パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
+  
+SpriteStudio6で設定したパーツのカラーラベルの設定方法（標準カラー群・カスタム）に関わらず、実際の色を取得できます（主にカスタム色での設定時の色を取得する目的で使用します）。  
+
+***
+
 ## <a name="Function-RootGetHighest">最親Rootの取得
 
 ### 関数（動的）  
