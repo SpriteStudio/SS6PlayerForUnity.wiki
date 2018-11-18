@@ -277,10 +277,14 @@ UV X/Yスケールの格納形式を選択します。
 ユーザーデータの格納形式を選択します。
 
 #### <a name="Group-Advanced-AttributePacking-Instance">Instance
-インスタンスの格納形式を選択します。
+インスタンス（再生設定）の格納形式を選択します。
 
 #### <a name="Group-Advanced-AttributePacking-Effect">Effect
-エフェクトの格納形式を選択します。
+エフェクト（再生設定）の格納形式を選択します。
+
+#### <a name="Group-Advanced-AttributePacking-Deform">Deform
+デフォームの格納形式を選択します。  
+※デフォルトの（初期設定から変更していない）状態では、本項目だけ「CPE＋Interpolate」になっています。これは、デフォームのデータが他のアトリビュートに比べて単位データが大きいために、データが容易に肥大化する可能性が高いので初期状態の圧縮方法を変えています。
 
 ## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
 まず、これらの格納形式で注意すべき点としては、各形式が「全てのアトリビュートに対応しているわけではない」という点です。  
