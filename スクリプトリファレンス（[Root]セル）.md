@@ -25,7 +25,7 @@ flagInUseの設定は下記の仕様です。
 - true : 現在使用中のセルマップマップテーブルを取得します。  
 TableSetCellMap関数などを使用して変更した使用中のセルマップテーブルが対象です。
 
-※アニメーションオブジェクトが実体化してから、特段セルマップテーブルを変更していない場合は、trueとfalseでは同じセルマップテーブルへの参照を返します。
+※アニメーションオブジェクトが実体化してから、特段セルマップテーブルを変更していない場合でも、trueとfalseでは異なるセルマップテーブルへの参照を返します（アニメーションオブジェクトが実体化した際に、セルマップテーブルはシャローコピーされます）。  
   
 様々な都合上、TableCellMapメンバ変数をアプリケーションから直接取得することができますが（internalスコープになっています）、それは行わずに本関数を使用して取得するようにしてください。  
 
@@ -129,6 +129,32 @@ indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使
   
 flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
+***
+
+## <a name="Function-CellMapSet">セルマップの設定
+### 関数（動的）  
+````
+bool CellMapSet(
+        int indexCellMap,
+        Library_SpriteStudio6.Data.CellMap cellMap
+    )
+````
+
+### 引数  
+- indexCellMap : セルマップの番号
+- cellMap: 変更後のセルマップ
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+アニメーションオブジェクトが現在使用しているセルマップテーブル（セルマップ情報の配列）内の指定番号のセルマップ情報への参照を変更します。  
+本関数を使用して、アニメーションが持っている大元のセルマップ情報を変更することはできません（あくまで、そのアニメーションオブジェクト単体が持っているセルマップテーブルの内容だけを書き換えることができます）。  
+  
+indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使用して変更対象のセルマップ番号を取得してください。  
+  
+cellMapで指定される変更後のセルマップは、[TableSetCellMap関数](#Function-TableSetCellMap)のセルマップ情報と同様に、アニメーションデータから参照されるセル数・セルの格納順序などを最低限満たす必要があります。  
+  
 ***
 
 ## <a name="Function-CellChangeParts">パーツの参照セルの変更
