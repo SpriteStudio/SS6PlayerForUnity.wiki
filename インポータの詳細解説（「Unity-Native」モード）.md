@@ -163,7 +163,7 @@ Unity標準の「Sprites/Default」シェーダ
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchMix">[Sprite]Mix
 （バッチング許可用）「ミックス」に使用するマテリアルです。  
-※「バッチング許可用」は、頂点変形やパーツカラーなどの機能を使用していない通常パーツの描画に使用される（Unityの動的バッチングを許可した）マテリアルです。
+※「バッチング許可用」は、（頂点変形やパーツカラーなどの機能を使用していない）通常パーツの描画に使用される（Unityの動的バッチングを許可した）マテリアルです。
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchAdd">[Sprite]Add
 （バッチング許可用）「加算（Add）」に使用するマテリアルです。
@@ -188,7 +188,7 @@ Unity標準の「Sprites/Default」シェーダ
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchMix">[Sprite]Mix
 （バッチング禁止用）「ミックス」に使用するマテリアルです。  
-※「バッチング禁止用」は、頂点変形やパーツカラーなどの機能を使用しているためUnityの動的バッチングが行われると不都合が生じてしまうパーツの描画に使用されるマテリアルです。
+※「バッチング禁止用」は、（頂点変形やパーツカラーなどの機能を使用しているため）Unityの動的バッチングが行われると不都合が生じてしまうパーツの描画に使用されるマテリアルです（動的バッチングを禁止指定しています）。
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchAdd">[Sprite]Add
 （バッチング禁止用）「加算（Add）」に使用するマテリアルです。
