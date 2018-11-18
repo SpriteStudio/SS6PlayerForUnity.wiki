@@ -27,7 +27,7 @@ TableSetCellMap関数などを使用して変更した使用中のセルマッ�
 
 ※アニメーションオブジェクトが実体化してから、特段セルマップテーブルを変更していない場合は、trueとfalseでは同じセルマップテーブルへの参照を返します。
   
-様々な都合上、Script_SpriteStudio6_Root.TableCellMapをアプリケーションから直接取得することができますが（internalスコープになっています）、それは行わずに本関数を使用して取得するようにしてください。  
+様々な都合上、TableCellMapメンバ変数をアプリケーションから直接取得することができますが（internalスコープになっています）、それは行わずに本関数を使用して取得するようにしてください。  
 
 ***
 
@@ -57,7 +57,77 @@ false ... 失敗（エラー）
 セルマップと同様に、セルマップに格納されているセルについても、番号（インデックス）で管理されています。  
 そのため、各セルマップがアニメーションデータから参照されているセル番号を満たす数を保持していなかったり、セルの役割などの順序が変わっていたりする場合には、期待通りの結果を得られませんので注意してください。
 
-様々な都合上、Script_SpriteStudio6_Root.TableCellMapをアプリケーションから直接設定することができますが（internalスコープになっています）、それは行わずに本関数を使用して設定するようにしてください（アニメーションの再生が誤動作する場合があります）。  
+様々な都合上、TableCellMapメンバ変数をアプリケーションから直接設定することができますが（internalスコープになっています）、それは行わずに本関数を使用して設定するようにしてください（アニメーションの再生が誤動作する場合があります）。  
+
+***
+
+## <a name="Function-CountGetCellMap">セルマップ数の取得
+### 関数（動的）  
+````
+int CountGetCellMap(
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- flagInUse: 現在使用中のセルマップテーブルか？
+### 返値  
+セルマップテーブルに内包されているセルマップ数
+-1 ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているセルマップテーブル（セルマップ情報の配列）に内包されているセルマップ数（セルマップテーブルの配列長）を取得します。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
+
+***
+
+## <a name="Function-IndexGetCellMap">セルマップ番号の取得
+### 関数（動的）  
+````
+int IndexGetCellMap(
+        string name,
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- name : セルマップ名
+- flagInUse: 現在使用中のセルマップテーブルか？
+### 返値  
+指定セルマップ名のセルマップ番号  
+-1 ... 発見できず（エラー）
+
+### 解説  
+アニメーションに割り当たっているセルマップテーブル（セルマップ情報の配列）に内包されているセルマップから、指定の名称を持ったセルマップの番号（インデックス）を取得します。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
+
+***
+
+## <a name="Function-CellMapGet">セルマップの取得
+### 関数（動的）  
+````
+Library_SpriteStudio6.Data.CellMap CellMapGet(
+        int indexCellMap,
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- indexCellMap : セルマップの番号
+- flagInUse: 現在使用中のセルマップテーブルか？
+### 返値  
+指定セルマップ情報への参照
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているセルマップテーブル（セルマップ情報の配列）に内包されているセルマップから、指定番号のセルマップ情報への参照を取得します。  
+セルマップに含まれるセルの情報を取得するには、本関数で取得したセルマップ情報（Library_SpriteStudio6.Data.CellMapクラス）の関数などを使用します。  
+  
+indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使用して取得してください。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
 ***
 
