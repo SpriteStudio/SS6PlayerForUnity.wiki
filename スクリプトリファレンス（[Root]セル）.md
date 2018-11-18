@@ -325,7 +325,7 @@ Library_SpriteStudio6.Data.CellMap MapCopyShallow(
 - cellMap : 複製元のセルマップ
 
 ### 返値  
-複製後のセルマップ
+複製後のセルマップ  
 null ... 失敗（エラー）
 
 ### 解説  
@@ -348,7 +348,7 @@ Library_SpriteStudio6.Data.CellMap MapCopyDeep(
 - cellMap : 複製元のセルマップ
 
 ### 返値  
-複製後のセルマップ
+複製後のセルマップ  
 null ... 失敗（エラー）
 
 ### 解説  
