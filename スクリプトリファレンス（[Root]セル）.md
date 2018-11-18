@@ -15,11 +15,11 @@ bool CellChangeParts(
 
 ### 引数  
 - idParts : パーツID
-- indexCellMap : 変更後のセルが格納されているセルマップのインデックス
-- indexCell : 変更後のセルのセルマップ内インデックス
+- indexCellMap : 変更後のセルが格納されているセルマップ番号
+- indexCell : 変更後のセルのセルマップ内番号
 - ignoreAttribute : 変更したセルの有効期間  
     - NON : アニメーションデータでセル変更されるまで有効
-    - NOW_ANIMATION : 再生するアニメーションを変更するまで有効
+    - NOW_ANIMATION : 再生アニメーションを変更するまで有効
     - PERMANENT : アニメーションオブジェクト生存期間中有効
 ### 返値  
 true ... 成功  
@@ -32,8 +32,20 @@ false ... 失敗（エラー）
   
 パーツIDは、[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)で取得してください。  
   
+セルマップ番号は[IndexGetCellMap関数](#Function-IndexGetCellMap)などで取得してください。  
+セル番号は、取得したセルマップ番号から[CellMapGet関数](#Function-CellMapGet)で取得したセルマップ情報のIndexGetCell関数などを使用して取得してください。  
 
+ignoreAttributeで指定する変更したセルの有効期間は、アニメーションデータで設定されている「参照セル」のキーデータを「どのように無視するか」と言い換えることができます。
+- NON  
+再生中のアニメーションで次に参照セルのデータが出現した時に、本関数での設定はアニメーションデータの参照セルで上書きされます。  
+※MonoBehaviour.Updateのタイミングで本関数を使用した場合、SS6PUのアニメーションの更新処理はLateUpdateのタイミングで実行されるため、同じフレーム位置で本関数での変更とアニメーションでの更新が起こった場合、アニメーションデータの参照セルが優先されます。
+- NOW_ANIMATION  
+AnimationPlay関数などで再生しているアニメーションを変更するまで、本関数でのセルの変更設定が適用されます（アニメーションデータでの参照セルのキーデータを無視します）。  
+※「アニメーション合成」機能を使用している場合、パーツIDが参照しているアニメーションを再生しているトラックに新しいAnimationPlay関数が適用されるまでの間となります。
+- PERMANENT  
+AnimationPlay関数などで再生しているアニメーションが変更されても、本関数でのセルの変更設定が適用されます。
 
+また、本関数でセル変更を設定した後で再度本関数を使用した場合に、ignoreAttributeは後で実行された本関数の設定が適用されます（例えば、先にPERMANENTでセル変更を設定した後、いずれかのタイミングでNOW_ANIMATIONでセル変更を設定した場合、NOW_ANIMATIONの有効期間設定に変更されます）。
 
 ***
 
