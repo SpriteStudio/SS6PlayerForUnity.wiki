@@ -161,29 +161,79 @@ Unity標準の「Sprites/Default」シェーダ
 
 ![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeMix">[Unity-Native]Mix
-「ミックス」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchMix">[Sprite]Mix
+（バッチング許可用）「ミックス」に使用するマテリアルです。  
+※「バッチング許可用」は、頂点変形やパーツカラーなどの機能を使用していない通常パーツの描画に使用される（Unityの動的バッチングを許可した）マテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeAdd">[Unity-Native]Add
-「加算（Add）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchAdd">[Sprite]Add
+（バッチング許可用）「加算（Add）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeSub">[Unity-Native]Sub
-「減算（Subtract）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchSub">[Sprite]Sub
+（バッチング許可用）「減算（Subtract）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeMul">[Unity-Native]Mul
-「アルファ乗算（Multiple）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchMul">[Sprite]Mul
+（バッチング許可用）「アルファ乗算（Multiple）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeMulNA">[Unity-Native]MulNA
-「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchMulNA">[Sprite]MulNA
+（バッチング許可用）「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeScr">[Unity-Native]Scr
-「スクリーン（Screen）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchScr">[Sprite]Scr
+（バッチング許可用）「スクリーン（Screen）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeExc">[Unity-Native]Exc
-「除外（Exclude）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchExc">[Sprite]Exc
+（バッチング許可用）「除外（Exclude）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-UnityNativeInv">[Unity-Native]Inv
-「反転（Inverse）」に使用するマテリアルです。
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchInv">[Sprite]Inv
+（バッチング許可用）「反転（Inverse）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchMix">[Sprite]Mix
+（バッチング禁止用）「ミックス」に使用するマテリアルです。  
+※「バッチング禁止用」は、頂点変形やパーツカラーなどの機能を使用しているためUnityの動的バッチングが行われると不都合が生じてしまうパーツの描画に使用されるマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchAdd">[Sprite]Add
+（バッチング禁止用）「加算（Add）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchSub">[Sprite]Sub
+（バッチング禁止用）「減算（Subtract）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchMul">[Sprite]Mul
+（バッチング禁止用）「アルファ乗算（Multiple）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchMulNA">[Sprite]MulNA
+（バッチング禁止用）「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchScr">[Sprite]Scr
+（バッチング禁止用）「スクリーン（Screen）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchExc">[Sprite]Exc
+（バッチング禁止用）「除外（Exclude）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeNonBatchInv">[Sprite]Inv
+（バッチング禁止用）「反転（Inverse）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshMix">[Mesh]Mix
+メッシュパーツ用「ミックス」に使用するマテリアルです。  
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshAdd">[Mesh]Add
+メッシュパーツ用「加算（Add）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshSub">[Mesh]Sub
+メッシュパーツ用「減算（Subtract）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshMul">[Mesh]Mul
+メッシュパーツ用「アルファ乗算（Multiple）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshMulNA">[Mesh]MulNA
+メッシュパーツ用「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshScr">[Mesh]Scr
+メッシュパーツ用「スクリーン（Screen）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshExc">[Mesh]Exc
+メッシュパーツ用「除外（Exclude）」に使用するマテリアルです。
+
+#### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshInv">[Mesh]Inv
+メッシュパーツ用「反転（Inverse）」に使用するマテリアルです。
 
 ***
 
