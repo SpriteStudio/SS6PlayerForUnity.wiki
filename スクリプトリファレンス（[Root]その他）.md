@@ -21,6 +21,50 @@ false ... 初期化未了 / 初期化異常終了
 
 ***
 
+## <a name="Function-RefreshCancelTransform">Transformリフレッシュの抑止
+### 関数（動的）  
+````
+bool RefreshCancelTransform(
+        int idParts
+        bool flagPosition,
+        bool flagRotation,
+        bool flagScaling
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- flagPosition : Positionのリフレッシュの抑制状態
+- flagRotation : Rotationのリフレッシュの抑制状態
+- flagScaling : Scaleのリフレッシュの抑制状態
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+非常に特殊な役割の関数です。  
+アニメーション変更時に、指定パーツの持つGameObjectのTransformの再初期化の抑制を設定します。  
+  
+SS6PUには「SpriteStudio6のデータ上で、（再生するアニメーションデータ及びSetupアニメーションで）X/Y/Z座標・X/Y/Z軸回転・スケールX/Yのいずれも操作していないパーツは、そのパーツが対応しているGameObjectのTransformを操作しない」という、特殊仕様があります。  
+※正確には、各アトリビュートは下記のTransformの要素に対応しており、それぞれのアトリビュートを使用していない場合には対応するTransformの成分はSS6PUからは変更されない……となります。
+- X/Y/Z座標 : Transform.localPosition
+- X/Y/Z軸回転 : Transform.localEulerAngles
+- スケールX/Y : Transform.localScale
+
+※この特殊仕様は、特定のパーツをスクリプト（プログラム）から直接操作する……ということを実現するためにあります。  
+  
+ただし、アニメーションを変更した時には（再生の安定性を維持するために）各パーツのGameObjectの値がリフレッシュされます。  
+  
+アプリケーションの実装によっては、このリフレッシュが邪魔になる場合があります（例えば、アニメーションの変更を問わず、特定パーツのTransform.localScaleをスクリプトから制御したままにしたい場合など）。  
+そういう場合に、本関数を使用して、アニメーション変更時のTransformのリフレッシュを抑制します。  
+  
+flagPosition・flagRotation・flagScalingにはそれぞれ下記の指定を行います。
+- true : アニメーション変更時でも、値のリフレッシュを行わない（値を保持します）。
+- false : アニメーション変更時は、値のリフレッシュを行う。
+
+***
+
 ## <a name="Function-InstanceGet">インスタンスの取得
 ### 関数（動的）  
 ````
