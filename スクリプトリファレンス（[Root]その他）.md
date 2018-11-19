@@ -126,9 +126,6 @@ sourceで与えられたGameObject（Prefab）はinstantiate（複製か展開�
 - idParts : パーツID
 - nameAnimation : 設定するアニメーションの名前
 - ignoreAttribute : 変更したアニメーションの有効期間
-    - NON : インスタンス再生データでセル変更されるまで有効
-    - NOW_ANIMATION : 再生アニメーションを変更するまで有効
-    - PERMANENT : アニメーションオブジェクト生存期間中有効
 - flagStartImmediate : 即時にアニメーションを開始するか？
 - timesPlay : 再生回数
 - rateTime : 再生速度
@@ -142,9 +139,6 @@ sourceで与えられたGameObject（Prefab）はinstantiate（複製か展開�
 - idParts : パーツID
 - indexAnimation : 設定するアニメーションの番号
 - ignoreAttribute : 変更したアニメーションの有効期間
-    - NON : インスタンス再生データでセル変更されるまで有効
-    - NOW_ANIMATION : 再生アニメーションを変更するまで有効
-    - PERMANENT : アニメーションオブジェクト生存期間中有効
 - flagStartImmediate : 即時にアニメーションを開始するか？
 - timesPlay : 再生回数
 - rateTime : 再生速度
