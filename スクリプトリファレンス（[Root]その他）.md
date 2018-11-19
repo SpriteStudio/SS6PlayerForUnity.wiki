@@ -172,8 +172,10 @@ ignoreAttributeの仕様については、[CellChangeParts関数](https://github
 ※ただし、対象のアトリビュートが「参照セル」と「インスタンス」の違いがあることはご了承ください。  
     
 flagStartImmediateは下記の挙動をします。  
-- true : アニメーションを本関数実行直後から開始します。この指定の場合、SpriteStudio6上のインスタンスの指定で「独立動作」のチェックをした時と同じ動作になります。
-- false : アニメーションの再生開始は次に指定パーツの「インスタンス」キーデータが登場した時になります。
+- true : アニメーションを本関数実行直後から開始します。  
+この指定の場合、SpriteStudio6上のインスタンスの指定で「独立動作」のチェックをした時と同じ動作になります。
+- false : アニメーションの再生開始を待ちます。  
+この指定の場合、指定パーツの「インスタンス」キーデータが次に登場した時に指定アニメーションの再生を開始します。
 
 timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRangeEnd・frameRangeOffsetEndについては、[AnimationPlay関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-AnimationPlay)のものと同じ仕様です（いずれもSpriteStudio6の「インスタンス」アトリビュートで設定できる内容です）。  
 ただし、「同じトラックで直前に再生した時の設定のまま」という指定は存在しない（使用できない）ので注意してください。  
