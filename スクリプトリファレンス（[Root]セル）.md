@@ -474,5 +474,3 @@ false ... 失敗（エラー）
 それ以外については、[CopyShallow関数](#Function-Cell-CopyShallow)と同じです。  
   
 いずれも、Library_SpriteStudio6.Utility.Cell.CopyDeep関数のエリアスです。  
-
-***
