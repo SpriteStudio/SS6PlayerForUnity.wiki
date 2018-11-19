@@ -260,7 +260,7 @@ SpriteStudio6上で、下記のような場合に「アニメーションが厚�
 - 同じZ値に他のアニメーションや他アセットでの描画オブジェクトを設置した場合には、パーツなどの間にそれらのオブジェクトが挟み込まれる現象がでる場合があります。  
 ※Zファイトの一種とお考えください。
 
-本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/50)にも類似・追加解説がございます。
+本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/50)にも類似解説がございます。
 
 ***
 
