@@ -46,3 +46,135 @@ null ... インスタンスがない / 失敗（エラー）
 ※一応よくある誤指定なのでエラーではないとして記載してありますが……これは明確に指定ミスです。
 - 指定したパーツがインスタンスアニメーションの実体を持っていない  
 ※SpriteStudio6上で存在しないアニメーションをインスタンスとして呼び出していたり・Unity上で何らかの理由でインスタンスアニメーションオブジェクトを消去していたりしないかをチェックしてください。
+
+***
+
+## <a name="Function-InstanceChange">インスタンスの変更
+### 関数（動的）  
+````
+bool InstanceChange(
+        int idParts,
+        GameObject source
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- source : 生成元のアニメーションオブジェクト
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+動的インスタンス変更機能です。  
+指定したパーツの持つインスタンスアニメーションを、他のアニメーションオブジェクトに変更します。  
+  
+パーツIDは、[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)で取得してください。  
+指定したパーツがインスタンスパーツない場合、本関数はエラーを返します。  
+  
+sourceは大抵の場合Prefabなどになるはずで、必ずScript_SpriteStudio6_Rootを持っていること（SpriteStudio6で作成・SS6Playerモードでインポートされたアニメーションオブジェクトであること）が必須です。  
+sourceにnullを与えると、元のインスタンス（アニメーションオブジェクトのデータをインポートした時に持っているインスタンスアニメーション）に戻します（インスタンスを割り当てない状態にはできないので注意してください）。  
+sourceで与えられたGameObject（Prefab）はinstantiate（複製か展開）され、指定パーツの子アニメーションとして登録され・制御下に置かれます。  
+本関数実行以前に指定パーツの制御下にあったインスタンスアニメーションオブジェクトはDestroy（消去）されます。  
+  
+本関数を使用する上で、最低限、下記に注意する必要があります。  
+- 本関数は一時的マネージメモリの使用量・CPU付加の両面において高負荷です。  
+※「古いインスタンスアニメーションを消去」「新しいインスタンスアニメーションを作成」「親アニメーションのメッシュ合成用バッファを再構築する」（さらにUnityの処理内でシーンのGameObjectの再構築処理が入る）という処理が実行されるために、かなり負荷が高い処理です。
+- 新しく設定されたインスタンスアニメーションオブジェクトの内容によっては、期待した結果にならない場合があります。
+- 新しく設定されたインスタンスアニメーションオブジェクトの再生アニメーションは0に設定されます。
+- 新しく設定するインスタンスアニメーションがループ（循環）構造になっていないかに注意してください。  
+※SpriteStudio6上では設定できない「親アニメーションをインスタンスとして呼び出しているアニメーション」などを指定して、アニメーションの参照構造が無限ループなどに陥るような構造を指定した場合の結果は「不定」であり、大半の場合誤動作やハングアップなどを招きます。
+- 新しく設定されたインスタンスアニメーションと親のアニメーションとの間でフレームレート（FPS）が異なっている場合でも、親のアニメーションのフレームレートに強制的にあわせられます。
+- インスタンスパーツが持っているアニメーションデータの再生情報で正しく再生されるためには、新しく設定したアニメーションオブジェクトは元のインスタンスアニメーションと最低限互換の実装である必要があります（この場合の互換は「同じ数のアニメーションが、同じ順序で並んでいる」「アニメーションで指定している再生フレーム区間が正しく搭載されている」という意味です）。
+
+***
+
+## <a name="Function-AnimationChangeInstance">インスタンスの再生アニメーションの変更
+### 関数（動的）  
+````
+1. bool AnimationChangeInstance(
+        int idParts,
+        string nameAnimation,
+        Library_SpriteStudio6.KindIgnoreAttribute ignoreAttribute,
+        bool flagStartImmediate = false,
+        int timesPlay = 1,
+        float rateTime = 1.0f,
+        Library_SpriteStudio6.KindStylePlay style = Library_SpriteStudio6.KindStylePlay.NORMAL,
+        string labelRangeStart = null,
+        int frameRangeOffsetStart = 0,
+        string labelRangeEnd = null,
+        int frameRangeOffsetEnd = 0
+    )
+2. bool AnimationChangeInstance(
+        int idParts,
+        int indexAnimation,
+        Library_SpriteStudio6.KindIgnoreAttribute ignoreAttribute,
+        bool flagStartImmediate = false,
+        int timesPlay = 1,
+        float rateTime = 1.0f,
+        Library_SpriteStudio6.KindStylePlay style = Library_SpriteStudio6.KindStylePlay.NORMAL,
+        string labelRangeStart = null,
+        int frameRangeOffsetStart = 0,
+        string labelRangeEnd = null,
+        int frameRangeOffsetEnd = 0
+    )
+````
+
+### 引数  
+1.
+- idParts : パーツID
+- nameAnimation : 設定するアニメーションの名前
+- ignoreAttribute : 変更したアニメーションの有効期間
+    - NON : インスタンス再生データでセル変更されるまで有効
+    - NOW_ANIMATION : 再生アニメーションを変更するまで有効
+    - PERMANENT : アニメーションオブジェクト生存期間中有効
+- flagStartImmediate : 即時にアニメーションを開始するか？
+- timesPlay : 再生回数
+- rateTime : 再生速度
+- style : 再生スタイル
+- labelRangeStart : 再生区間先頭ラベル
+- frameRangeOffsetStart : 再生区間先頭オフセット
+- labelRangeEnd : 再生区間終端ラベル
+- frameRangeOffsetEnd : 再生区間終端オフセット
+
+2.
+- idParts : パーツID
+- indexAnimation : 設定するアニメーションの番号
+- ignoreAttribute : 変更したアニメーションの有効期間
+    - NON : インスタンス再生データでセル変更されるまで有効
+    - NOW_ANIMATION : 再生アニメーションを変更するまで有効
+    - PERMANENT : アニメーションオブジェクト生存期間中有効
+- flagStartImmediate : 即時にアニメーションを開始するか？
+- timesPlay : 再生回数
+- rateTime : 再生速度
+- style : 再生スタイル
+- labelRangeStart : 再生区間先頭ラベル
+- frameRangeOffsetStart : 再生区間先頭オフセット
+- labelRangeEnd : 再生区間終端ラベル
+- frameRangeOffsetEnd : 再生区間終端オフセット
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+インスタンスの動的アニメーション変更機能です。  
+指定したパーツの持つインスタンスアニメーションが再生しているアニメーションを変更します。  
+  
+パーツIDは、[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)で取得してください。  
+  
+1.と2.の違いは、アニメーションの指定が名前（文字列）であるかインデックス（番号）であるかの違いです。  
+インデックスで指定した方が少しだけ高速です（その場合、事前に新しいインスタンスアニメーションの[IndexGetAnimation関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-IndexGetAnimation)などでアニメーションのインデックスを取得しておいてください）。
+  
+ignoreAttributeの仕様については、[CellChangeParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%BB%E3%83%AB%EF%BC%89#Function-CellChangeParts#Function-CellChangeParts)の同名引数と同じです。  
+※ただし、対象のアトリビュートが「参照セル」と「インスタンス」の違いがあることはご了承ください。  
+    
+flagStartImmediateは下記の挙動をします。  
+- true : アニメーションを本関数実行直後から開始します。この指定の場合、SpriteStudio6上のインスタンスの指定で「独立動作」のチェックをした時と同じ動作になります。
+- false : アニメーションの再生開始は次に指定パーツの「インスタンス」キーデータが登場した時になります。
+
+timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRangeEnd・frameRangeOffsetEndについては、[AnimationPlay関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-AnimationPlay)のものと同じ仕様です（いずれもSpriteStudio6の「インスタンス」アトリビュートで設定できる内容です）。  
+ただし、「同じトラックで直前に再生した時の設定のまま」という指定は存在しない（使用できない）ので注意してください。  
+唯一の例外は、アニメーションの有効期間（ignoreAttribute）だけを変える場合で、その場合にはアニメーションの指定をなし（nameAnimation=nullかindexAnimation=-1の指定）にすることで可能になります。  
+
