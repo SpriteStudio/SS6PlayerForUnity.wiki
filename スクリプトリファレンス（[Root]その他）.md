@@ -276,6 +276,7 @@ Unityの上での描画順序指定
 ### 解説  
 SS6PUのアニメーションオブジェクトが持つMeshRenderer.sortingOrderに本値が設定されます。  
 デフォルト値は0です。  
+設定値の詳細な仕様などは、Unityのスクリプトマニュアルの「Renderer.sortingOrder」を参照ください。  
   
 主に、下記のような場合に使用します。  
 - （特にuGUIなどの）UnityのSprite等との描画優先度を制御したい場合。
