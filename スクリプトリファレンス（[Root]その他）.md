@@ -168,7 +168,7 @@ false ... 失敗（エラー）
 インデックスで指定した方が、文字列での検索を行わない分ほんの少しだけ高速です（その場合、事前に新しいインスタンスアニメーションの[IndexGetAnimation関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-IndexGetAnimation)などでアニメーションのインデックスを取得しておいてください）。  
 ※単体で使用する分には速度差はほとんどありませんが、同じ処理ループ中で行ったりする場合などに、あらかじめインデックスをキャッシュ（保持）しておくことで負荷を減らせます。  
   
-ignoreAttributeの仕様については、[CellChangeParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%BB%E3%83%AB%EF%BC%89#Function-CellChangeParts#Function-CellChangeParts)の同名引数と同じです。  
+ignoreAttributeの仕様については、[CellChangeParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%BB%E3%83%AB%EF%BC%89#Function-CellChangeParts)の同名引数と同じです。  
 ※ただし、対象のアトリビュートが「参照セル」と「インスタンス」の違いがあることはご了承ください。  
     
 flagStartImmediateは下記の挙動をします。  
