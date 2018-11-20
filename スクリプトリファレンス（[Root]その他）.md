@@ -217,7 +217,7 @@ flagStartImmediateは下記の挙動をします。
 
 timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRangeEnd・frameRangeOffsetEndについては、[AnimationPlay関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-AnimationPlay)のものと同じ仕様です（いずれもSpriteStudio6の「インスタンス」アトリビュートで設定できる内容です）。  
 ただし、「同じトラックで直前に再生した時の設定のまま」という指定は存在しない（使用できない）ので注意してください。  
-唯一の例外は、アニメーションの有効期間（ignoreAttribute）だけを変える場合で、その場合にはアニメーションの指定をなし（「nameAnimation=nullもしくはstring.Empty」か「indexAnimation=-1」）にすることで可能になります。  
+唯一の例外は、アニメーションの有効期間（ignoreAttribute）だけを変える場合で、その場合にはアニメーションの指定をなし（「nameAnimation=nullもしくは空文字列」か「indexAnimation=-1」）にすることで可能になります。  
 
 ***
 
