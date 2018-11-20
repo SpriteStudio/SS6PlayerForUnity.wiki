@@ -115,7 +115,7 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
 - GRAY : グレー（灰）
 - CUSTOM : カスタム（任意）
   
-また、SpriteStudio6上で、「カスタム色」設定でカスタム色と同じ成分を設定した（例えば「赤」）を設定した場合、本関数で取得される値は「CUSTOM」になります。  
+また、SpriteStudio6上で、「カスタム色」設定で定型色と同じ成分を設定した（例えば「レッド」のRGBと同じ値）を設定した場合、本関数で取得される値は「CUSTOM」になります。  
   
 設定された色の実際の色成分を取得したい場合、[ColorGetColorLabel関数]((#Function-ColorGetColorLabel))を使用してください。
 
