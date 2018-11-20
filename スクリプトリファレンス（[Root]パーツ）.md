@@ -106,14 +106,14 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
   
 取得できる種類はSpriteStudio6で設定できる内容と同じで、現在は下記になります（型はLibrary_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindFormです）。
 - NON : なし（カラーラベルが設定されていない）
-- RED : 赤
-- ORANGE : 橙
-- YELLOW : 黄
-- GREEN : 緑
-- BLUE : 青
-- VIOLET : スミレ
-- GRAY : グレー
-- CUSTOM : カスタム
+- RED : レッド（赤）
+- ORANGE : オレンジ（橙）
+- YELLOW : イエロー（黄）
+- GREEN : グリーン（緑）
+- BLUE : ブルー（青）
+- VIOLET : ヴァイオレット（菫）
+- GRAY : グレー（灰）
+- CUSTOM : カスタム（任意）
   
 また、SpriteStudio6上で、「カスタム色」設定でカスタム色と同じ成分を設定した（例えば「赤」）を設定した場合、本関数で取得される値は「CUSTOM」になります。  
   
