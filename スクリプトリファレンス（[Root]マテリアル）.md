@@ -105,4 +105,3 @@ false ... 失敗（エラー）
 - 配列を設定する際に、合成方法の並びがSS6PUの仕様に即している必要があります。
   
 ※最後の2つについては、原則、配列添字を[Material.IndexGetTable関数](#Function-Material-IndexGetTable)を使用していれば問題は起こりづらいはずです。
-
