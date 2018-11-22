@@ -199,3 +199,58 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 ※ただし、対象がセルマップテーブルではなくマテリアルテーブルです。  
   
 マテリアルテーブル長から直接算出も可能ですが、後に仕様変更の可能性もあるため、できるだけ直接算出は避けるようにしてください。  
+
+***
+
+## <a name="Function-TableSetMaterialInstance">マテリアルテーブルのテクスチャ数の取得
+### 関数（動的）  
+````
+bool TableSetMaterialInstance(
+        int idParts,
+        UnityEngine.Material[] tableMaterial,
+        bool flagInvolveChildInstance=true
+)
+````
+
+### 引数  
+- idParts : パーツID
+- tableMaterial : 設定するマテリアルテーブル
+- flagInvolveChildInstance : 子のインスタンスにも適用するか？
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定インスタンスパーツが制御しているインスタンスが現在使用しているマテリアルテーブルを変更します。  
+[TableSetMaterial関数](#Function-TableSetMaterial)のインスタンス専用関数です。  
+  
+tableMaterialはインスタンスが使用しているマテリアルテーブルの最低限互換である必要があります。  
+最低限互換という条件については、TableSetMaterial関数の解説を参照してください。  
+  
+flagInvolveChildInstanceはインスタンスの持つ子アニメーションにもマテリアルテーブルの変更を適用するかを指定します。  
+- true : インスタンスの持つ（エフェクトを除く）子アニメーション群にも適用します。
+- false : インスタンスのみで子アニメーションには適用しません。
+
+***
+
+## <a name="Function-TableSetMaterialEffect">マテリアルテーブルのテクスチャ数の取得
+### 関数（動的）  
+````
+bool TableSetMaterialEffect(
+        int idParts,
+        UnityEngine.Material[] tableMaterial
+)
+````
+
+### 引数  
+- idParts : パーツID
+- tableMaterial : 設定するマテリアルテーブル
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定エフェクトパーツが制御しているエフェクトが現在使用しているマテリアルテーブルを変更します。  
+※マテリアルテーブルの構成が、アニメーションとエフェクトとでは異なるので、注意してください。
+  
+tableMaterialはエフェクトが使用しているマテリアルテーブルの最低限互換である必要があります。  
