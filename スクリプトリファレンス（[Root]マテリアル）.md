@@ -203,13 +203,13 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 本関数を使用する際に、注意がひとつあります。  
 インポートしたSpriteStudio6のデータで1つのテクスチャを複数のセルマップで共有していた場合、インポータはそれを解釈して「テクスチャを共有しているマテリアル」の場合には同じマテリアルを割り当てますが、本関数はその「テクスチャの共有」を考慮しません。  
 例えば、SpriteStudio6のデータ上で「セルマップが5ファイル存在しているが・固有のテクスチャは4ファイルしかない（つまり5つのssceの内1つのssceはどれかとテクスチャを共有している）」場合に、本関数が返す値は「5」になります。  
-※ですので、本関数は厳密には「セルマップ数を返す」関数です。  
+※ですので、本関数は厳密には「セルマップ数を返す」関数です（後に関数名を変更する可能性がありますが、その場合でも移行期間を設けて本関数名を変更するようにするつもりです）。  
   
 マテリアルテーブル長から直接算出も可能ですが、後に仕様変更の可能性もあるため、できるだけ直接算出は避けるようにしてください。  
 
 ***
 
-## <a name="Function-TableSetMaterialInstance">マテリアルテーブルのテクスチャ数の取得
+## <a name="Function-TableSetMaterialInstance">インスタンスへのマテリアルテーブルの設定
 ### 関数（動的）  
 ````
 bool TableSetMaterialInstance(
@@ -240,7 +240,7 @@ flagInvolveChildInstanceはインスタンスの持つ子アニメーション�
 
 ***
 
-## <a name="Function-TableSetMaterialEffect">マテリアルテーブルのテクスチャ数の取得
+## <a name="Function-TableSetMaterialEffect">エフェクトへのマテリアルテーブルの設定
 ### 関数（動的）  
 ````
 bool TableSetMaterialEffect(
