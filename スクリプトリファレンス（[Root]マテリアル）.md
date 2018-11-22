@@ -175,3 +175,27 @@ null ... 失敗（エラー）
 マテリアルテーブルも設定されている各マテリアルも別の実体になりますが、マテリアルが参照しているテクスチャ群とシェーダの実体だけは元のマテリアルが参照しているものと同じ実体を参照しています。  
   
 それ以外については、[TableCopyMaterialShallow関数](#Function-TableCopyMaterialShallow)と同じです。  
+
+***
+
+## <a name="Function-CountGetTextureTableMaterial">マテリアルテーブルのテクスチャ数の取得
+### 関数（動的）  
+````
+int CountGetTextureTableMaterial(
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- flagInUse : 現在使用中のマテリアルテーブルか？
+### 返値  
+マテリアルテーブルに含まれているテクスチャ数  
+-1 ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているマテリアルテーブルに含まれているテクスチャ数を取得します。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。  
+※ただし、対象がセルマップテーブルではなくマテリアルテーブルです。  
+  
+マテリアルテーブル長から直接算出も可能ですが、後に仕様変更の可能性もあるため、できるだけ直接算出は避けるようにしてください。  
