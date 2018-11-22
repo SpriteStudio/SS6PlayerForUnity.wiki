@@ -11,7 +11,7 @@ bool StatustGetValid()
 ### 引数  
 
 ### 返値  
-true ... 初期化正常終了
+true ... 初期化正常終了  
 false ... 初期化未了 / 初期化異常終了
 
 ### 解説  
