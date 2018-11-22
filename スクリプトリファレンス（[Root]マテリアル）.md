@@ -105,3 +105,73 @@ false ... 失敗（エラー）
 - 配列を設定する際に、合成方法の並びがSS6PUの仕様に即している必要があります。
   
 ※最後の2つについては、原則、配列添字を[Material.IndexGetTable関数](#Function-Material-IndexGetTable)を使用していれば問題は起こりづらいはずです。
+
+***
+
+## <a name="Function-CountGetTableMaterial">マテリアルテーブルのマテリアル数の取得
+### 関数（動的）  
+````
+int CountGetTableMaterial(
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- flagInUse : 現在使用中のマテリアルテーブルか？
+### 返値  
+マテリアルテーブルのマテリアル数（配列長）  
+-1 ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているマテリアルテーブル（マテリアルの配列）の配列長を取得します。  
+主に、現在のマテリアルテーブルと互換のマテリアルテーブルを自力で作成したりする際の、マテリアルテーブルの配列長を取得する場合に使用します。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。  
+※ただし、対象がセルマップテーブルではなくマテリアルテーブルです。  
+  
+本関数で取得したマテリアルテーブルにマテリアルを設定する場合、原則、配列添字を[Material.IndexGetTable関数](#Function-Material-IndexGetTable)を使用するようにしてください。
+
+***
+
+## <a name="Function-TableCopyMaterialShallow">マテリアルテーブルの複製（簡易）
+### 関数（動的）  
+````
+UnityEngine.Material[] TableCopyMaterialDeep(
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- flagInUse : 現在使用中のマテリアルテーブルか？
+### 返値  
+複製されたマテリアルテーブルの参照  
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているマテリアルテーブル（マテリアルの配列）のシャローコピーを取得します。  
+マテリアルテーブル自体は別の実体になりますが、そこに設定されている各マテリアルは元のマテリアルテーブルと同じ実体を参照しています。  
+  
+flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。  
+※ただし、対象がセルマップテーブルではなくマテリアルテーブルです。  
+
+***
+
+## <a name="Function-TableCopyMaterialDeep">マテリアルテーブルの複製（完全）
+### 関数（動的）  
+````
+UnityEngine.Material[] TableCopyMaterialDeep(
+        bool flagInUse=true
+    )
+````
+
+### 引数  
+- flagInUse : 現在使用中のマテリアルテーブルか？
+### 返値  
+複製されたマテリアルテーブルの参照  
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているマテリアルテーブル（マテリアルの配列）のディープコピーを取得します。  
+マテリアルテーブルも設定されている各マテリアルも別の実体になりますが、マテリアルが参照しているテクスチャ群とシェーダの実体だけは元のマテリアルが参照しているものと同じ実体を参照しています。  
+  
+それ以外については、[TableCopyMaterialShallow関数](#Function-TableCopyMaterialShallow)と同じです。  
