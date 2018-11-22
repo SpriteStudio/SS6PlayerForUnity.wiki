@@ -57,10 +57,10 @@ UnityEngine.Material[] TableGetMaterial(
 - flagInUse : 現在使用中のマテリアルテーブルか？
 ### 返値  
 マテリアルテーブルの参照  
-null ... マテリアルが未割当 / 失敗（エラー）
+null ... マテリアルテーブルが未割当 / 失敗（エラー）
 
 ### 解説  
-アニメーションに割り当たっているセルマップテーブル（セルマップ情報の配列）を取得します。  
+アニメーションに割り当たっているマテリアルテーブル（マテリアルの配列）を取得します。  
 原則、アニメーション制御（Script_SpriteStudio6_Rootクラス）の実体が持つTableMaterial変数から直接取得することは避けて、本関数を使用してください。  
 ※SS5PUまではTableMaterialから直接取得するのが仕様でしたが、SS6PUからは直接取得は極力行わないで下さい（配列添字の処理などが面倒なこともあり、非推奨・消極的禁止とします）。  
   
@@ -69,3 +69,39 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
   
 本テーブルからマテリアルを取得する場合の配列添字は[Material.IndexGetTable関数](#Function-Material-IndexGetTable)を使用するようにしてください。  
 ※添字を直接単純な式で算出することは不可能ではないですが、後に仕様変更があった場合なども含め、直接算出に有益性がないため、極力そういった処理は避けるようにしてください。
+
+***
+
+## <a name="Function-TableSetMaterial">マテリアルテーブルの設定
+### 関数（動的）  
+````
+bool TableSetMaterial(
+        UnityEngine.Material[] tableMaterial
+    )
+````
+
+### 引数  
+- tableMaterial : 設定するマテリアルテーブル
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+アニメーションに使用するマテリアルテーブル（マテリアルの配列）を設定します。  
+アニメーション制御（Script_SpriteStudio6_Rootクラス）の実体が持つTableMaterial変数に直接設定しないでください。
+※SS5PUまではTableMaterialに直接設定するのが仕様でしたが、SS6PUからは行わないで下さい（SS6PUが誤動作する場合があります）。  
+  
+アニメーションの元データのマテリアルテーブル（[TableGetMaterial関数](#Function-TableGetMaterial)にfalseを与えた時に取得できるマテリアルテーブル）を変更することはできません。  
+あくまで「現在、描画に使用しているマテリアルテーブル」のみ設定可能です。  
+  
+また、本関数でインスタンスアニメーションなどの子アニメーションのマテリアルテーブルを変更することは、極力避けて・下記関数群を使用してください（本関数を使用した場合、用法によっては正常動作しない場合があります）。  
+- インスタンス用 : [TableMaterialChangeInstance関数](#Function-TableMaterialChangeInstance)
+- エフェクト用 : [TableMaterialChangeEffect関数](#Function-TableMaterialChangeEffect)
+
+与えられるマテリアルテーブルは、下記の条件（最低限互換である保障）が必要になります。  
+- 変更前（正常動作するマテリアルテーブル）のマテリアルテーブル以上の長さが必要です。
+- 変更前のマテリアルテーブルの対応セルマップ（テクスチャ）と同じ並びである必要があります。
+- 配列を設定する際に、合成方法の並びがSS6PUの仕様に即している必要があります。
+  
+※最後の2つについては、原則、配列添字を[Material.IndexGetTable関数](#Function-Material-IndexGetTable)を使用していれば問題は起こりづらいはずです。
+
