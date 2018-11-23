@@ -29,5 +29,48 @@ operationBlendには下記を設定可能です。
 - MUL : 乗算
 
 ※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（エラーになります）。
-
+  
 colorにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。
+
+***
+
+## <a name="Function-Lib-AdditionalColor-SetVertex">合成色の設定（各4頂点指定型）
+### 関数（動的）  
+````
+void SetVertex(
+        Library_SpriteStudio6.KindOperationBlend operationBlend,
+        Color32 colorLU,
+        Color32 colorRU,
+        Color32 colorRD,
+        Color32 colorLD
+    )
+````
+
+### 引数  
+- operationBlend : 指定合成方法
+- colorLU : 指定色 頂点:左上
+- colorRU : 指定色 頂点:右上
+- colorRD : 指定色 頂点:右下
+- colorLD : 指定色 頂点:左下
+
+### 返値  
+
+### 解説  
+動的カラーパラメータに頂点毎に色を設定します。  
+※頂点間は補間色になります。
+  
+「エフェクト」オブジェクトの動的パーツカラーで本関数を使用した場合、colorLUで指定した色の均一色指定になります（エフェクトのパーツには頂点毎のパーツカラー指定はできません）。  
+※ですので、エフェクトオブジェクトに対しては、本関数を使用しないのを推奨します。  
+  
+operationBlendには下記を設定可能です。  
+- NON : なし  
+動的パーツカラーの使用を一時的に停止して、アニメーションデータに従います。
+- MIX : ミックス
+- ADD : 加算
+- SUB : 減算
+- MUL : 乗算
+
+※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（エラーになります）。
+  
+colorLU・colorRU・colorRD・colorLDにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、各頂点に動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。  
+  
