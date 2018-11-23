@@ -216,7 +216,7 @@ bool TableSetMaterialInstance(
         int idParts,
         UnityEngine.Material[] tableMaterial,
         bool flagInvolveChildInstance=true
-)
+    )
 ````
 
 ### 引数  
@@ -246,7 +246,7 @@ flagInvolveChildInstanceはインスタンスの持つ子アニメーション�
 bool TableSetMaterialEffect(
         int idParts,
         UnityEngine.Material[] tableMaterial
-)
+    )
 ````
 
 ### 引数  
@@ -270,7 +270,7 @@ tableMaterialはエフェクトが使用しているマテリアルテーブル�
 Class: Material
 int CountGetTable(
         int countCellMap
-)
+    )
 ````
 
 ### 引数  
@@ -294,7 +294,7 @@ int IndexGetTable(
         int indexCellMap,
         Library_SpriteStudio6.KindOperationBlend operationBlend,
         Library_SpriteStudio6.KindMasking masking
-)
+    )
 ````
 
 ### 引数  
@@ -311,3 +311,28 @@ int IndexGetTable(
 自力でマテリアルテーブルを作成する時のマテリアルテーブルの配列添字を扱う時などに利用してください。  
   
 （取得するのが添字かマテリアルの違いはありますが）indexCellMap・operationBlend・maskingの仕様は[MaterialGet関数](#Function-MaterialGet)と同じです。
+
+***
+
+## <a name="Function-Material-CountGetTexture">マテリアルテーブルのテクスチャス数の取得
+### 関数（静的）  
+````
+Class: Material
+int CountGetTexture(
+        UnityEngine.Material[] tableMaterial
+    )
+````
+
+### 引数  
+- tableMaterial : セルマップ
+### 返値  
+マテリアルテーブルに含まれているテクスチャ数  
+-1 ... 失敗（エラー）
+
+### 解説  
+指定されたマテリアルテーブルに含むことができるテクスチャ数（セルマップ数）を取得します。  
+  
+本関数を使用する際に、注意がひとつあります。  
+本関数が返すのは、マテリアルテーブルに含むことができる「セルマップ数」であり厳密には「テクスチャ数」ではありません。  
+大半の場合、このセルマップ数とテクスチャ数は同義ですが、複数のセルマップ間でテクスチャを共有しようとした場合に、セルマップ数とテクスチャ数は異なってくることに注意してください。  
+
