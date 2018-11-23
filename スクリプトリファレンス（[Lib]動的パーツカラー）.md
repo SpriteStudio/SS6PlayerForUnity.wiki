@@ -73,4 +73,25 @@ operationBlendには下記を設定可能です。
 ※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（エラーになります）。
   
 colorLU・colorRU・colorRD・colorLDにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、各頂点に動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。  
+
+***
+
+## <a name="Variable-Lib-AdditionalColor-ColorClear">描画順強制指定
+### 変数（動的）  
+````
+Color32[] ColorClear
+````
+
+### 設定値  
+各合成種別毎の無効果色
+
+### 解説  
+動的パーツカラーの各合成種別毎（を無効果にする色です。  
   
+配列添字はLibrary_SpriteStudio6.KindOperationBlend型の合成種別（をintにキャストした値）で、下記の指定が可能です。  
+- MIX : ミックス
+- ADD : 加算
+- SUB : 減算
+- MUL : 乗算
+
+※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定しないで下さい（配列外参照例外が出ます）。  
