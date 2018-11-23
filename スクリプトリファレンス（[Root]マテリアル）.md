@@ -16,6 +16,7 @@ UnityEngine.Material MaterialGet(
 - indexCellMap : セルマップ番号
 - operationBlend : ブレンド種別
 - masking : マスキング種別
+
 ### 返値  
 対象マテリアルの参照  
 null ... マテリアルが未割当 / 失敗（エラー）
@@ -57,6 +58,7 @@ UnityEngine.Material[] TableGetMaterial(
 
 ### 引数  
 - flagInUse : 現在使用中のマテリアルテーブルか？
+
 ### 返値  
 マテリアルテーブルの参照  
 null ... マテリアルテーブルが未割当 / 失敗（エラー）
@@ -84,6 +86,7 @@ bool TableSetMaterial(
 
 ### 引数  
 - tableMaterial : 設定するマテリアルテーブル
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -120,6 +123,7 @@ int CountGetTableMaterial(
 
 ### 引数  
 - flagInUse : 現在使用中のマテリアルテーブルか？
+
 ### 返値  
 マテリアルテーブルのマテリアル数（配列長）  
 -1 ... 失敗（エラー）
@@ -145,6 +149,7 @@ UnityEngine.Material[] TableCopyMaterialDeep(
 
 ### 引数  
 - flagInUse : 現在使用中のマテリアルテーブルか？
+
 ### 返値  
 複製されたマテリアルテーブルの参照  
 null ... 失敗（エラー）
@@ -168,6 +173,7 @@ UnityEngine.Material[] TableCopyMaterialDeep(
 
 ### 引数  
 - flagInUse : 現在使用中のマテリアルテーブルか？
+
 ### 返値  
 複製されたマテリアルテーブルの参照  
 null ... 失敗（エラー）
@@ -190,6 +196,7 @@ int CountGetTextureTableMaterial(
 
 ### 引数  
 - flagInUse : 現在使用中のマテリアルテーブルか？
+
 ### 返値  
 マテリアルテーブルに含まれているテクスチャ数  
 -1 ... 失敗（エラー）
@@ -223,6 +230,7 @@ bool TableSetMaterialInstance(
 - idParts : パーツID
 - tableMaterial : 設定するマテリアルテーブル
 - flagInvolveChildInstance : 子のインスタンスにも適用するか？
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -252,6 +260,7 @@ bool TableSetMaterialEffect(
 ### 引数  
 - idParts : パーツID
 - tableMaterial : 設定するマテリアルテーブル
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -275,6 +284,7 @@ int CountGetTable(
 
 ### 引数  
 - countCellMap : セルマップ数
+
 ### 返値  
 マテリアルテーブルの配列長  
 -1 ... 失敗（エラー）
@@ -301,6 +311,7 @@ int IndexGetTable(
 - indexCellMap : セルマップ番号
 - operationBlend : ブレンド種別
 - masking : マスキング種別
+
 ### 返値  
 対象マテリアルのマテリアルテーブル上の配列添字  
 -1 ... 失敗（エラー）
@@ -325,6 +336,7 @@ int CountGetTexture(
 
 ### 引数  
 - tableMaterial : マテリアルテーブル
+
 ### 返値  
 マテリアルテーブルに含まれているテクスチャ数  
 -1 ... 失敗（エラー）
@@ -356,6 +368,7 @@ bool TextureSet(
 - indexCellMap : セルマップ番号
 - texture : テクスチャ
 - flagMaterialNew : マテリアルを新規作成するか？
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
