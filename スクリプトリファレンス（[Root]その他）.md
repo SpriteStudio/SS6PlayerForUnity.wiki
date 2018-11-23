@@ -287,3 +287,26 @@ SS6PUのアニメーションオブジェクトが持つMeshRenderer.sortingOrde
 ※ただし、アニメーションオブジェクトからの[各種コールバック](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89)の受領関数内での変更は推奨しません（動作が不安定になり、前後の処理フレームでの動作が不定になる場合があります）。  
   
 本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/54)にも類似・追加解説がございます。
+
+***
+
+## <a name="Function-AdditionalColorCreate">動的カラーパラメータ作成
+### 関数（動的）  
+````
+Library_SpriteStudio6.Control.AdditionalColor AdditionalColorCreate()
+````
+
+### 引数  
+
+### 返値  
+動的カラーパラメータの実体への参照
+null ... 失敗（エラー）
+
+### 解説  
+動的パーツカラーを制御するための、「動的カラーパラメータ」の実体を作成します。  
+動的パラーパラメータの実体は、動的カラー変更を使用する最初に作成し・動的カラー変更を行わなくなった時に（[AdditionalColorRelease関数](#Function-AdditionalColorRelease)で）実体を廃棄します。  
+※つまり、動的パーツカラーを使用している間は一度作成した実体を使い続けます。  
+  
+取得したLibrary_SpriteStudio6.Control.AdditionalColorクラスの機能を使って動的パーツカラーを制御します。  
+  
+動的パーツカラーを使用した場合、アニメーションオブジェクトの持つ全てのパーツに対して指定したパーツカラーがかかり・アニメーションデータ中に設定されているパーツカラーデータは（動的パーツカラーを「未使用」に設定しない限り）無視されます。  
