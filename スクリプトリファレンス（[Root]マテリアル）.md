@@ -274,7 +274,7 @@ int CountGetTable(
 ````
 
 ### 引数  
-- countCellMap: セルマップ数
+- countCellMap : セルマップ数
 ### 返値  
 マテリアルテーブルの配列長  
 -1 ... 失敗（エラー）
@@ -283,3 +283,31 @@ int CountGetTable(
 指定セルマップ数を格納するためのマテリアルテーブル長を取得します。  
   
 自力でマテリアルテーブルを作成する時のマテリアルテーブル長などに利用してください。  
+
+***
+
+## <a name="Function-Material-IndexGetTable">マテリアルテーブル内インデックスの取得
+### 関数（静的）  
+````
+Class: Material
+int IndexGetTable(
+        int indexCellMap,
+        Library_SpriteStudio6.KindOperationBlend operationBlend,
+        Library_SpriteStudio6.KindMasking masking
+)
+````
+
+### 引数  
+- indexCellMap : セルマップ番号
+- operationBlend : ブレンド種別
+- masking : マスキング種別
+### 返値  
+対象マテリアルのマテリアルテーブル上の配列添字  
+-1 ... 失敗（エラー）
+
+### 解説  
+指定セルマップ数を格納するためのマテリアルテーブル長を取得します。  
+  
+自力でマテリアルテーブルを作成する時のマテリアルテーブルの配列添字を扱う時などに利用してください。  
+  
+（取得するのが添字かマテリアルの違いはありますが）indexCellMap・operationBlend・maskingの仕様は[MaterialGet関数](#Function-MaterialGet)と同じです。
