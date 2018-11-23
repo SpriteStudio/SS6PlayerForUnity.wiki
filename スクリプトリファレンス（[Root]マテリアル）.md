@@ -324,7 +324,7 @@ int CountGetTexture(
 ````
 
 ### 引数  
-- tableMaterial : セルマップ
+- tableMaterial : マテリアルテーブル
 ### 返値  
 マテリアルテーブルに含まれているテクスチャ数  
 -1 ... 失敗（エラー）
@@ -336,3 +336,33 @@ int CountGetTexture(
 本関数が返すのは、マテリアルテーブルに含むことができる「セルマップ数」であり厳密には「テクスチャ数」ではありません。  
 大半の場合、このセルマップ数とテクスチャ数は同義ですが、複数のセルマップ間でテクスチャを共有しようとした場合に、セルマップ数とテクスチャ数は異なってくることに注意してください。  
 
+
+***
+
+## <a name="Function-Material-TextureSet">マテリアルテーブルにテクスチャを設定
+### 関数（静的）  
+````
+Class: Material
+bool TextureSet(
+        UnityEngine.Material[] tableMaterial,
+        int indexCellMap,
+        Texture2D texture,
+        bool flagMaterialNew
+    )
+````
+
+### 引数  
+- tableMaterial : マテリアルテーブル
+- indexCellMap : セルマップ番号
+- texture : テクスチャ
+- flagMaterialNew : マテリアルを新規作成するか？
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+マテリアルテーブルの指定されたセルマップ用にあるマテリアル群に指定されたテクスチャを割り当てます（各セルマップ用には各合成方法別のシェーダが割り当たったマテリアルが存在していますが、その全合成方法用のマテリアル全てに同じテクスチャを設定します）。  
+  
+flagMaterialNewの指定は下記の仕様です。
+- true : （適合した合成種別用のシェーダを設定した）マテリアルを新規で作成して指定テクスチャを設定します。
+- false : 現在設定されているマテリアルのテクスチャを指定テクスチャに変更します。
