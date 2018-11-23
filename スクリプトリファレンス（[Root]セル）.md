@@ -12,6 +12,7 @@ Library_SpriteStudio6.Data.CellMap[] TableGetCellMap(
 
 ### 引数  
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 セルマップテーブルへの参照  
 null ... 失敗（エラー）
@@ -42,6 +43,7 @@ bool TableSetCellMap(
 ### 引数  
 - tableCellMap : 変更するセルマップテーブル  
 null ... アニメーションデータで設定されている元テーブルに戻す
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -71,6 +73,7 @@ int CountGetCellMap(
 
 ### 引数  
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 セルマップテーブルに内包されているセルマップ数  
 -1 ... 失敗（エラー）
@@ -94,6 +97,7 @@ int IndexGetCellMap(
 ### 引数  
 - name : セルマップ名
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 指定セルマップ名のセルマップ番号  
 -1 ... 発見できず（エラー）
@@ -117,6 +121,7 @@ Library_SpriteStudio6.Data.CellMap CellMapGet(
 ### 引数  
 - indexCellMap : セルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 指定セルマップ情報への参照  
 null ... 失敗（エラー）
@@ -143,6 +148,7 @@ bool CellMapSet(
 ### 引数  
 - indexCellMap : セルマップの番号
 - cellMap : 変更後のセルマップ
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
@@ -171,6 +177,7 @@ Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapShallow(
 - indexStart : 複製を開始するセルマップの番号
 - indexEnd : 複製を終了するセルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 複製されたセルマップテーブル  
 null ... 失敗（エラー）
@@ -204,6 +211,7 @@ Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapDeep(
 - indexStart : 複製を開始するセルマップの番号
 - indexEnd : 複製を終了するセルマップの番号
 - flagInUse : 現在使用中のセルマップテーブルか？
+
 ### 返値  
 複製されたセルマップテーブル  
 null ... 失敗（エラー）
@@ -235,6 +243,7 @@ bool CellChangeParts(
     - NON : アニメーションデータでセル変更されるまで有効
     - NOW_ANIMATION : 再生アニメーションを変更するまで有効
     - PERMANENT : アニメーションオブジェクト生存期間中有効
+
 ### 返値  
 true ... 成功  
 false ... 失敗（エラー）
