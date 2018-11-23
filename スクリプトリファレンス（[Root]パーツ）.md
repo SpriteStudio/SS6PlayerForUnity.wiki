@@ -194,8 +194,3 @@ gameObjectを起点に子のGameObjectを走査して、最初に発見された
 ※「インスタンス」アニメーションを含んだアニメーションについては、構造上、確実に「（インスタンスアニメーションの）親アニメーションが持つScript_SpriteStudio6_Root」を発見できます（「インスタンス」が持っているScript_SpriteStudio6_Rootを先に発見してきてしまうことはありません）。  
   
 flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず、直子のGameObject群から走査を開始します。
-
-
-***
-
-
