@@ -28,7 +28,7 @@ operationBlendには下記を設定可能です。
 - SUB : 減算
 - MUL : 乗算
 
-※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（エラーになります）。
+※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（指定エラーとして無視されます）。
   
 colorにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。
 
@@ -70,7 +70,7 @@ operationBlendには下記を設定可能です。
 - SUB : 減算
 - MUL : 乗算
 
-※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（エラーになります）。
+※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定できません（指定エラーとして無視されます）。
   
 colorLU・colorRU・colorRD・colorLDにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、各頂点に動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。  
 
