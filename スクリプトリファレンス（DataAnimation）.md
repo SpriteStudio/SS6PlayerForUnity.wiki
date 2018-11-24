@@ -30,7 +30,7 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 各パーツ種別毎のパーツIDの配列（読取専用）
 
 ### 解説  
-このアニメーションデータに定義されている全てのパーツを、種類別でパーツIDのリストにしてあります。  
+このアニメーションデータに定義されている全てのパーツが、パーツ種類毎でパーツIDを列記してあります。  
 値はintで、下記の種別に分かれています（全てLibrary_SpriteStudio6.Data.Parts.Animation.Catalogクラスのメンバ変数です）。  
 
 - TableIDPartsNULL : NULLパーツのリストです。
