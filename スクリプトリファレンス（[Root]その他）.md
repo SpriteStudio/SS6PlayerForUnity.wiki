@@ -221,6 +221,25 @@ timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRa
 
 ***
 
+## <a name="Variable-DataAnimation">静的アニメーションデータ（Read-Only）
+### 変数（動的）  
+````
+Script_SpriteStudio6_DataAnimation DataAnimation
+````
+
+### 設定値  
+アニメーションオブジェクトのアニメーションデータのマスタ（Read-Only）
+
+### 解説  
+SS6PUのアニメーションオブジェクトがアニメーションを再生する上で参照しているアニメーションデータのマスタデータになります。  
+本変数は、絶対に変更しないでください（読取専用です）。  
+また、本変数の参照先である静的アニメーションデータは、SpriteStudio6上で「同じプロジェクトの同じアニメーション（ssae）」である複数のオブジェクト間で共有されていますので、変更しないで下さい。
+※他のアニメーションオブジェクトに影響が出る上、Script_SpriteStudio6_DataAnimationクラスはScriptableObjectの派生クラスですので、最悪プロジェクト全体に影響が波及します。  
+  
+本変数から取得した静的アニメーションデータは、Script_SpriteStudio6_DataAnimationの公開機能関数を使って、内部に格納されている情報を取得することができます。
+
+***
+
 ## <a name="Variable-FlagPlanarization">平面化描画指定
 ### 変数（動的）  
 ````
