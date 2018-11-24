@@ -72,3 +72,13 @@ TableAnimationの配列添字はアニメーションの番号（インデック
 - (int)CountFrameValid : アニメーションの有効フレーム数（SpriteStudio6上で再生区間として設定したフレーム数）です。
 - (int)DepthIK : SpriteStudio6上で設定していた、アニメーションの「パーツIKの影響リンク」の値です。
 - (KindModeSort)ModeSort : SpriteStudio6上で設定していた、「パーツソート」の設定値です。
+
+ラベル情報を取得する場合、各アニメーション情報が持っている下記関数を使用してください。  
+- CountGetLabel : ラベル数を取得します。  
+引数はありません。
+- IndexGetLabel : ラベルのインデックスを取得します。  
+引数はラベル名（文字列）です。
+- FrameGetLabel : ラベルに対応したフレーム番号です。
+引数はラベルのインデックスです。
+
+
