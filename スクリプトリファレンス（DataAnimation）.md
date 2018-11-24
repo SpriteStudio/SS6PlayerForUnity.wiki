@@ -2,3 +2,45 @@ SS6Player for Unity（以降「SS6PU」）の静的アニメーションデー�
 本クラスについては、公開機能以外は原則アプリケーションからアクセスしないでください（動作や今後の互換性などの一切の保障をいたしません）。
 
 ***
+
+## <a name="Variable-Version">バージョン情報（Read-Only）
+### 変数（動的）  
+````
+Script_SpriteStudio6_DataAnimation.KindVersion Version
+````
+
+### 設定値  
+アニメーションデータのバージョン（読取専用）
+
+### 解説  
+SS6PUの静的アニメーション情報のインポート時のデータバージョンです。  
+本バージョンコードは、SpriteStudio6及びそのデータのssaeのバージョンではなく、SS6PUの内部データバージョンです（SpriteStudio6側がバージョンが変わった場合でも必ずしもSS6PU側のバージョンが変更されるわけではなく・逆もまた真なりです）。  
+  
+本バージョンが、現在（Unityのプロジェクト中に格納されている）SS6PUで再生できるかどうかを判定するには、「KindVersion.SUPPORT_EARLIEST ≦ 本値 ≦ KindVersion.SUPPORT_LATEST」で判定することができますが、もし判定しなくてはならない場合（直値で判定しないで）VersionCheckRuntime関数がtrueを返すかで判定してください。  
+
+***
+
+## <a name="Variable-CatalogParts">パーツカタログ（Read-Only）
+### 変数（動的）  
+````
+Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
+````
+
+### 設定値  
+各パーツ種別毎のパーツIDの配列（読取専用）
+
+### 解説  
+このアニメーションデータに定義されている全てのパーツを、種類別でリストにしてあります。  
+値はintで、下記の種別に分かれています（全てLibrary_SpriteStudio6.Data.Parts.Animation.Catalogクラスのメンバ変数です）。  
+
+- TableIDPartsNULL : NULLパーツのリストです。
+- TableIDPartsNormal : 通常（スプライト）パーツのリストです。 
+- TableIDPartsInstance : 「インスタンス」パーツのリストです。
+- TableIDPartsEffect : 「エフェクト」パーツのリストです。
+- TableIDPartsMask : 「マスク」パーツのリストです。
+- TableIDPartsJoint : 「ジョイント」パーツのリストです。
+- TableIDPartsBone : 「ボーン」パーツのリストです。
+- TableIDPartsMoveNode : 「ムーブノード」パーツのリストです。
+- TableIDPartsConstraint : 「コンストレイント」パーツのリストです。
+- TableIDPartsBonePoint : 「ボーンポイント」パーツのリストです。
+- TableIDPartsMesh : メッシュパーツのリストです。
