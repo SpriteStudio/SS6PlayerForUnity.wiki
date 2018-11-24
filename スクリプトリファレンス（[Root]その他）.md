@@ -221,6 +221,55 @@ timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRa
 
 ***
 
+## <a name="Function-AdditionalColorCreate">動的カラーパラメータ作成
+### 関数（動的）  
+````
+Library_SpriteStudio6.Control.AdditionalColor AdditionalColorCreate()
+````
+
+### 引数  
+
+### 返値  
+動的カラーパラメータの実体への参照
+null ... 失敗（エラー）
+
+### 解説  
+動的パーツカラーを制御するための、「動的カラーパラメータ」の実体を作成します。  
+動的カラーパラメータの実体は、動的カラー変更を使用する最初に作成し・動的パーツカラー変更を行わなくなった時に（[AdditionalColorRelease関数](#Function-AdditionalColorRelease)で）実体を廃棄します。  
+※つまり、動的パーツカラーを使用している間は一度作成した実体を使い続けます。  
+  
+本関数で作成した動的パーツカラーは（Ver.1.1.0現在では）子アニメーション（インスタンス・エフェクト）には影響しません。  
+※本仕様はVer.1.1.0以降のできる限り早いタイミングで変更予定です（引数が追加になる予定です）。
+  
+取得した[Library_SpriteStudio6.Control.AdditionalColorクラス](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BLib%5D%E5%8B%95%E7%9A%84%E3%83%91%E3%83%BC%E3%83%84%E3%82%AB%E3%83%A9%E3%83%BC%EF%BC%89)の機能を使って動的パーツカラーを制御します。  
+  
+動的パーツカラーを使用した場合、アニメーションオブジェクトの持つ全てのパーツに対して指定したパーツカラーがかかり・アニメーションデータ中に設定されているパーツカラーデータは（動的パーツカラーを「未使用」に設定しない限り）無視されます。  
+  
+本関数は、すでに割り当たった動的カラーパラメータがある場合、実体の再生成を行いません（先着優先です）。  
+実体を再生成する場合、一度AdditionalColorReleaseで現在割り当たっている動的カラーパラメータの実体を削除してから本関数を使用してください。  
+
+***
+
+## <a name="Function-AdditionalColorRelease">動的カラーパラメータ解放
+### 関数（動的）  
+````
+void AdditionalColorRelease()
+````
+
+### 引数  
+
+### 返値  
+
+### 解説  
+[AdditionalColorCreate関数](#Function-AdditionalColorCreate)で作成した「動的カラーパラメータ」を廃棄します。  
+本関数を使用した時点で、動的パーツカラーの使用をやめてアニメーションデータの指定に従います。  
+  
+本関数はVer.1.1.0以降のできる限り早いタイミングで仕様変更予定です（引数が追加になる予定です）。
+  
+動的パーツカラーの使用が終わった時点で、本関数を使用して動的カラーパラメータを廃棄しないと、動的カラーパラメータがメモリリークする可能性が高いので注意してください。  
+
+***
+
 ## <a name="Variable-DataAnimation">静的アニメーションデータ（Read-Only）
 ### 変数（動的）  
 ````
@@ -234,9 +283,10 @@ Script_SpriteStudio6_DataAnimation DataAnimation
 SS6PUのアニメーションオブジェクトがアニメーションを再生する上で参照しているアニメーションデータのマスタデータになります。  
 本変数は、絶対に変更しないでください（読取専用です）。  
 また、本変数の参照先である静的アニメーションデータは、SpriteStudio6上で「同じプロジェクトの同じアニメーション（ssae）」である複数のオブジェクト間で共有されていますので、変更しないで下さい。
-※他のアニメーションオブジェクトに影響が出る上、Script_SpriteStudio6_DataAnimationクラスはScriptableObjectの派生クラスですので、最悪プロジェクト全体に影響が波及します。  
-  
+※他のアニメーションオブジェクトに影響が出る上、Script_SpriteStudio6_DataAnimationクラスはScriptableObjectの派生クラスですので、最悪プロジェクト全体に影響が波及しますので、アクセスには細心の注意を払ってください。  
+    
 本変数から取得した静的アニメーションデータは、Script_SpriteStudio6_DataAnimationの公開機能関数を使って、内部に格納されている情報を取得することができます。
+静的アニメーションデータに直接アクセスする機会は少ないと思われますが、所持している一部情報群にはアプリケーションを開発する上で有益なものがありますので、（Script_SpriteStudio6_DataAnimationクラスは）それに絞って機能公開しています。  
 
 ***
 
@@ -306,52 +356,3 @@ SS6PUのアニメーションオブジェクトが持つMeshRenderer.sortingOrde
 ※ただし、アニメーションオブジェクトからの[各種コールバック](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89)の受領関数内での変更は推奨しません（動作が不安定になり、前後の処理フレームでの動作が不定になる場合があります）。  
   
 本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/54)にも類似・追加解説がございます。
-
-***
-
-## <a name="Function-AdditionalColorCreate">動的カラーパラメータ作成
-### 関数（動的）  
-````
-Library_SpriteStudio6.Control.AdditionalColor AdditionalColorCreate()
-````
-
-### 引数  
-
-### 返値  
-動的カラーパラメータの実体への参照
-null ... 失敗（エラー）
-
-### 解説  
-動的パーツカラーを制御するための、「動的カラーパラメータ」の実体を作成します。  
-動的カラーパラメータの実体は、動的カラー変更を使用する最初に作成し・動的パーツカラー変更を行わなくなった時に（[AdditionalColorRelease関数](#Function-AdditionalColorRelease)で）実体を廃棄します。  
-※つまり、動的パーツカラーを使用している間は一度作成した実体を使い続けます。  
-  
-本関数で作成した動的パーツカラーは（Ver.1.1.0現在では）子アニメーション（インスタンス・エフェクト）には影響しません。  
-※本仕様はVer.1.1.0以降のできる限り早いタイミングで変更予定です（引数が追加になる予定です）。
-  
-取得した[Library_SpriteStudio6.Control.AdditionalColorクラス](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BLib%5D%E5%8B%95%E7%9A%84%E3%83%91%E3%83%BC%E3%83%84%E3%82%AB%E3%83%A9%E3%83%BC%EF%BC%89)の機能を使って動的パーツカラーを制御します。  
-  
-動的パーツカラーを使用した場合、アニメーションオブジェクトの持つ全てのパーツに対して指定したパーツカラーがかかり・アニメーションデータ中に設定されているパーツカラーデータは（動的パーツカラーを「未使用」に設定しない限り）無視されます。  
-  
-本関数は、すでに割り当たった動的カラーパラメータがある場合、実体の再生成を行いません（先着優先です）。  
-実体を再生成する場合、一度AdditionalColorReleaseで現在割り当たっている動的カラーパラメータの実体を削除してから本関数を使用してください。  
-
-***
-
-## <a name="Function-AdditionalColorRelease">動的カラーパラメータ解放
-### 関数（動的）  
-````
-void AdditionalColorRelease()
-````
-
-### 引数  
-
-### 返値  
-
-### 解説  
-[AdditionalColorCreate関数](#Function-AdditionalColorCreate)で作成した「動的カラーパラメータ」を廃棄します。  
-本関数を使用した時点で、動的パーツカラーの使用をやめてアニメーションデータの指定に従います。  
-  
-本関数はVer.1.1.0以降のできる限り早いタイミングで仕様変更予定です（引数が追加になる予定です）。
-  
-動的パーツカラーの使用が終わった時点で、本関数を使用して動的カラーパラメータを廃棄しないと、動的カラーパラメータがメモリリークする可能性が高いので注意してください。  
