@@ -44,3 +44,31 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 - TableIDPartsConstraint : 「コンストレイント」パーツのリストです。
 - TableIDPartsBonePoint : 「ボーンポイント」パーツのリストです。
 - TableIDPartsMesh : メッシュパーツのリストです。
+
+***
+
+## <a name="Variable-TableAnimation">アニメーション情報（Read-Only）
+### 変数（動的）  
+````
+Library_SpriteStudio6.Data.Animation[] TableAnimation
+````
+
+### 設定値  
+アニメーションの情報（読取専用）
+
+### 解説  
+静的アニメーションデータに含まれているアニメーションの情報です。  
+  
+TableAnimationの配列添字はアニメーションの番号（インデックス）で、[Script_SpriteStudio6_Rootの動的メンバIndexGetAnimation関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89#Function-IndexGetAnimation#Function-CountGetAnimation)で取得できるインデックスと同値です。  
+  
+下記のメンバ変数以外はアクセスしないでください。  
+  
+- (int)FramePerSecond : アニメーションのフレームレート（FPS）です。
+- (int)CountFrame : SpriteStudio6上でのアニメーションの全フレーム数（再生区間外も含みます）です。  
+- (int)SizeCanvasX : SpriteStudio6上でアニメーションの「基準枠内サイズの横」に指定されていた値です（アニメーションのAABBではありません）。
+- (int)SizeCanvasY : SpriteStudio6上でアニメーションの「基準枠内サイズの縦」に指定されていた値です（アニメーションのAABBではありません）。
+- (int)FrameValidStart : アニメーションの（全フレームに対する）有効フレームの先頭フレームです。
+- (int)FrameValidEnd : アニメーションの（全フレームに対する）有効フレームの終了フレームです。
+- (int)CountFrameValid : アニメーションの有効フレーム数（SpriteStudio6上で再生区間として設定したフレーム数）です。
+- (int)DepthIK : SpriteStudio6上で設定していた、アニメーションの「パーツIKの影響リンク」の値です。
+- (KindModeSort)ModeSort : SpriteStudio6上で設定していた、「パーツソート」の設定値です。
