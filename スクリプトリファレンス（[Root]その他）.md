@@ -286,7 +286,7 @@ SS6PUのアニメーションオブジェクトがアニメーションを再生
 本変数の参照先である静的アニメーションデータは、SpriteStudio6上で「同じプロジェクトの同じアニメーション（ssae）」である複数のオブジェクト間で共有されていますので、（参照先の）内容を変更することも行わないでください。  
 ※他のアニメーションオブジェクトに影響が出る上、Script_SpriteStudio6_DataAnimationクラスはScriptableObjectの派生クラスですので、最悪プロジェクト全体に影響が波及しますので、アクセスには細心の注意を払ってください。  
     
-本変数から取得した静的アニメーションデータは、Script_SpriteStudio6_DataAnimationの公開機能関数を使って、内部に格納されている情報を取得することができます。
+本変数から取得した静的アニメーションデータは、[Script_SpriteStudio6_DataAnimationクラスの公開機能関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88DataAnimation%EF%BC%89)を使って、内部に格納されている情報を取得することができます。
 静的アニメーションデータに直接アクセスする機会は少ないと思われますが、所持している一部情報群にはアプリケーションを開発する上で有益なものがありますので、（Script_SpriteStudio6_DataAnimationクラスは）それに絞って機能公開しています。  
 
 ***
