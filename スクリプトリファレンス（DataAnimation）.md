@@ -43,7 +43,7 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 - TableIDPartsMoveNode : 「ムーブノード」パーツのリストです。
 - TableIDPartsConstraint : 「コンストレイント」パーツのリストです。
 - TableIDPartsBonePoint : 「ボーンポイント」パーツのリストです。
-- TableIDPartsMesh : メッシュパーツのリストです。
+- TableIDPartsMesh : 「メッシュ」パーツのリストです。
 
 ※上記の「リスト」は「列記」の意味で使用されています。C#のジェネリックlistクラスの意味ではありませんので、混同しないようにお願いいたします（実装は静的配列になっています）。
 
