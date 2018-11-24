@@ -109,3 +109,4 @@ SS6PUでは、この情報をアニメーションオブジェクトが実体化
 1. 本変数が持つ「IsUserData」プロパティがtrueである場合、ユーザーデータを持っています。
 1. 「IsUserData」プロパティがtrueの場合に、UserDataメンバ変数が有効な内容となっており、通常のユーザーデータの内容を取得する時と同じ方法で各項目の内容を取得できます。
 
+本項目については[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/35)にも類似・追加説明があります。
