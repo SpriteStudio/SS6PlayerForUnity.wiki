@@ -10,7 +10,7 @@ SS6Player for Unity（以降「SS6PU」）の静的アニメーションデー�
 Script_SpriteStudio6_DataAnimation.KindVersion Version
 ````
 
-### 設定値  
+### 値  
 アニメーションデータのバージョン（読取専用）
 
 ### 解説  
@@ -27,7 +27,7 @@ SS6PUの静的アニメーション情報のインポート時のデータバー
 Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 ````
 
-### 設定値  
+### 値  
 各パーツ種別毎のパーツIDの配列（読取専用）
 
 ### 解説  
@@ -56,7 +56,7 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 Library_SpriteStudio6.Data.Animation[] TableAnimation
 ````
 
-### 設定値  
+### 値  
 アニメーションの情報（読取専用）
 
 ### 解説  
@@ -92,7 +92,7 @@ TableAnimationの配列添字はアニメーションの番号（インデック
 DataSetup[] TableAnimationPartsSetup
 ````
 
-### 設定値  
+### 値  
 セットアップアニメーション情報（読取専用）
 
 ### 解説  
