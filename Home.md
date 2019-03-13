@@ -121,8 +121,8 @@ Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
-  - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS6PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+  - ウェブテクノロジの専用メールアドレス `SpriteStudioTechSupport@webtech.co.jp` に添付して送付してください。  
+ - <a href="mailto:SpriteStudioTechSupport@webtech.co.jp?subject=[SS6PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
