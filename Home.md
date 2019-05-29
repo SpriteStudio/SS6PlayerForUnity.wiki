@@ -14,6 +14,10 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 - Ver.1.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)。（Ver.1.0.x更新履歴）  
 - Ver.0.9.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。（Ver.0.9.0更新履歴）  
 
+## （重要）Ver.1.1.9に更新される際の注意点  
+Ver.1.1.9から（Unity2018.3以降で対応した）新形式のプレハブ出力に対応しましたが、Unityの各バージョン間での注意点があります。  
+必ず[こちら](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/68)をお読みいただき、お手元のプロジェクト等への影響をご検討いただいてから更新などをご判断ください。
+
 
 ## （重要）Ver.1.0.xからVer.1.1.0へ更新される際の注意点  
 Ver.1.1.0はデフォーム機能の対応などの関係から、Ver.1.0.x系とはデータが異なっております。
