@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity　v1.1.9(b)
+# SS6Player For Unity　v1.1.19
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
