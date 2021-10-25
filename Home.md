@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity　v1.1.30
+# SS6Player For Unity　v1.1.32
 
 Copyright © CRI Middleware Co., Ltd.
 
