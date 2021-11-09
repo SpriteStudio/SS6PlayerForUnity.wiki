@@ -45,6 +45,10 @@ Ver.1.1.0はデフォーム機能の対応などの関係から、Ver.1.0.x系�
   
 [対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 
+- SS6PlayerForUnity Ver2.0 Beta 以降 : [バージョン履歴詳細（Ver2.0.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/81)
+  - Unity 2019.4 (LTS) 以降
+  - SpriteStudio 6.5 / 6.6.2  
+
 - SS6PlayerForUnity Ver1.1.19以降 : [バージョン履歴詳細（Ver1.1.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)
   - Unity 2017.3.0 以降
   - SpriteStudio 6.3.0  
