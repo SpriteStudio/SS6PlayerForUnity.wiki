@@ -18,7 +18,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 現在、developブランチとsampledevelopブランチで、Ver.2.0 β版をリリースしております。
 ※Ver.2.0は、Ver.1.1.xまでにインポートしたデータと互換性がありませんので、ご注意ください（データは再インポートが必要になります）。また、スクリプトなどについても一部互換性がなくなっております。  
 
-- Ver.2.0.xへ更新する際の注意点は こちらを参照してください（現在整備中）（Ver.2.0.x更新履歴）  
+- Ver.2.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/81)。（Ver.2.0.x更新履歴） 
 - Ver.1.1.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)。（Ver.1.1.x更新履歴）  
 - Ver.1.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)。（Ver.1.0.x更新履歴）  
 - Ver.0.9.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。（Ver.0.9.0更新履歴）  
