@@ -1,8 +1,8 @@
 =========================================================
 
-# SS6Player For Unity v2.0.0 : master
+# SS6Player For Unity v2.0.6 : master
 
-## SS6Player For Unity v2.0.5 : develop / sampledevelop
+## SS6Player For Unity v2.0.6 : develop / sampledevelop
 
 Copyright © CRI Middleware Co., Ltd.
 
