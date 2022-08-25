@@ -12,7 +12,7 @@
 
 - [「Caution」](#Group-Caution)
 - [「Basic」オプション](#Group-Basic)
-- [「Collider」オプション](#Group-Collider)
+- [「Collider」オプション](#Group-Collider)（Ver.2.1.4未満）
 - [「Overwrite Confirm」オプション](#Group-OverwriteConfirm)
 - [「Checking SSxx Version」オプション](#Group-CheckingSSxxVersion)
 - [ 高度(Advanced)なオプション](#Group-Advanced)
@@ -35,6 +35,8 @@
 本項目には、本モードを使用する上での注意点が記載されています。  
 原則、[こちらに記載してある内容](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-Native)と同じです。
 
+![Importer-UnityNative-Caution](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Caution.jpg)
+
 ## <a name="Group-Basic">「Basic」オプション
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 
@@ -43,11 +45,17 @@
 ### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateControlPrefab)と同じ働きをします。  
 
+### <a name="Group-Basic-UseScriptForControlPrefab">Use Script For "Control-Prefab" （Ver.2.1.0以降）
+[「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-UseScriptForControlPrefab)と同じ働きをします。  
+
 ### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateProjectFolder)と同じ働きをします。  
 
 ### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-InvisiblePartsToHide)と同じ働きをします。  
+
+### <a name="Group-Basic-SetTextureReadWriteEnable">Set Texture "Read/Write Enable"
+[「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-SetTextureReadWriteEnable)と同じ働きをします。  
 
 ### <a name="Group-Basic-Create-AssetHolder">Create Asset-Holder
 チェックされている場合、インポートしたアニメーション用プレハブのRootに位置するGameObjectに「同じssaeに入っていたアニメーションを変換したアニメーションクリップ」をテーブルにまとめて格納するスクリプトを付加します（これを「アセットホルダ」と呼称しています）。  
@@ -55,20 +63,28 @@
 また、対応したPrefab（アニメーションクリップが前提としているGameObjectやコンポーネントの構成と同じ構成を持つPrefabなど）に割り当てないとアニメーションが正常に再生されないため、使用できるデータを一目できるようにするために設置されています。  
 原則、本オプションはチェックしておくことを推奨します。  
 
-## <a name="Group-Collider">「Collider」オプション
+<br>
+
+## <a name="Group-Collider">「Collider」オプション （Ver.2.1.4未満）
 このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
-[「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)と同じ内容・機能になります。  
-  
-ただし、現在、「Convert To Unity-Native」モードは「当たり判定」に対応していないため、本グループの設定群は効果しません。  
-将来にバージョンアップして「当たり判定」に対応した時のために本グループが設置されています。
+ただし、（本グループは存在しているものの）Unity-Nativeモードが当たり判定に対応していないため、何を設定しても無効となります。  
+※Ver.2.1.4以降は本項目は削除されています。  
+
+<br>
 
 ## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
 このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-OverwriteConfirm)と同じ内容・機能になります。  
 
+ただし、「Prefab-Effect」「Data-Project」「Data-Effect」「Data-Sequence」については、本「Convert To Unity-Native」モードでは出力されていないため、該当項目の設定は効果しません。  
+
+<br>
+
 ## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
 このグループには、データのバージョンチェックを行って対応していないデータの無効バージョンのチェックなどを行うかどうかのオプションがまとめられています。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-CheckingSSxxVersion)と同じ内容・機能になります。  
+
+<br>
 
 ## <a name="Group-Advanced"> 高度(Advanced)なオプション
 基本的に本オプション群はみだりに変更しないでください。  
@@ -97,25 +113,33 @@
 #### <a name="Group-Advanced-NamingAssets-PrefabSprite2D">Prefab-Sprite2D
 アニメーション（をSpriteに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-PrefabParticle">Prefab-Particle
+#### <a name="Group-Advanced-NamingAssets-PrefabParticle">Prefab-Particle（Ver.2.1.4未満）
 エフェクト（をParticle-Systemに変換した）プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。  
-現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
+本モードはエフェクトの変換に対応していませんので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
 
-#### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+#### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap（Ver.2.1.4未満）
 セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。  
-現在、本モードはセルマップを変換した専用のデータファイルを持っていません（Textureに直接セル情報を定義しています）が、将来的に何か専用のデータファイルを作成する必要が出た時のために設置されています。
+本モードはセルマップのデータを生成しませんので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
 
 #### <a name="Group-Advanced-NamingAssets-AnimationClip">Animation-Clip
 アニメーションの静的データ（アニメーションクリップ）に付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-MaterialSprite2D">Material-Sprite2D
-アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
-現在、本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）が、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+#### <a name="Group-Advanced-NamingAssets-SkinnedMesh">Skinned-Mesh
+アニメーション（Sprite2D）のメッシュパーツを変換したスキンメッシュのデータに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-MaterialParticle">Material-Particle
-エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。
-現在、本モードはエフェクトの変換には対応していません。  
-また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+#### <a name="Group-Advanced-NamingAssets-MaterialSprite2D">Material-Sprite2D（Ver.2.1.4未満）
+アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。  
+本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）ので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
+
+#### <a name="Group-Advanced-NamingAssets-MaterialParticle">Material-Particle（Ver.2.1.4未満）
+エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。  
+本モードはエフェクト機能の変換に対応しておらず・マテリアルを専用に生成しませんので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
+
+<br>
 
 ### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
@@ -131,21 +155,25 @@
 #### <a name="Group-Advanced-NamingAssetFolders-PrefabSprite2D">Prefab-Sprite2D
 アニメーション（をSpriteに変換した）プレハブを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-PrefabParticle">Prefab-Particle
+#### <a name="Group-Advanced-NamingAssetFolders-PrefabParticle">Prefab-Particle（Ver.2.1.4未満）
 エフェクト（をParticle-Systemに変換した）プレハブを格納するサブフォルダ名を指定します。  
-現在、本モードはエフェクトをパーティクルに変換する機能には対応していませんが、将来的に対応する場合のために設置されています。
+本モードはエフェクトの変換に対応していませんので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
 
 #### <a name="Group-Advanced-NamingAssetFolders-AnimationClip">Animation-Clip
 アニメーションの静的データ（アニメーションクリップ）を格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-MaterialSprite2D">Material-Sprite2D
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialSprite2D">Material-Sprite2D（Ver.2.1.4未満）
 アニメーション用マテリアルを格納するサブフォルダ名を指定します。  
-現在、本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）が、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+本モードはマテリアルを専用に生成しません（SS6PUのフォルダ内に入っているターゲット合成用マテリアルを使用します）ので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
 
-#### <a name="Group-Advanced-NamingAssetFolders-MaterialParticle">Material-Particle
+#### <a name="Group-Advanced-NamingAssetFolders-MaterialParticle">Material-Particle（Ver.2.1.4未満）
 エフェクト用マテリアルを格納するサブフォルダ名を指定します。  
-現在、本モードはエフェクトの変換には対応していません。  
-また、マテリアルを専用に生成しませんが、将来的に何か専用のマテリアルを作成する必要が出た時のために設置されています。
+本モードはエフェクト機能の変換に対応しておらず・マテリアルを専用に生成しませんので、現実的には使用されていません。  
+※Ver.2.1.2までは将来拡張用の予備として予約設置していましたが、Ver.2.1.4以降では項目が削除されています。
+
+<br>
 
 ### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション
 アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
@@ -162,6 +190,11 @@ Unity標準の「Sprites/Default」シェーダ
 の仕様を併せ持っています。  
 
 ![Importer-UnityNative-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/Advanced_PresetMaterial.jpg)
+
+#### <a name="Group-Advanced-PresetMaterial-BaseFolder">Base Folder
+何かの都合で本項目の内容が失われたりした（下記の各マテリアルが「None」などになってしまった）時に、一斉にマテリアルを割り当てるための簡易復旧目的で設置してあります。  
+本項目に、Projectウィンドウの（プリセットのマテリアルが格納されている）フォルダをドラッグ＆ドロップすることで、その中に格納されているマテリアル名から復旧を行います。  
+※SS6PUの初期状態のマテリアル設定に戻したい場合は、SS6PUが格納されているフォルダ（普通であれば「SpriteStudio6」）の下の「Material/UnityNative」アセットフォルダをドロップしてください。
 
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeBatchMix">[Sprite]Mix
 （バッチング許可用）「ミックス」に使用するマテリアルです。  
@@ -237,56 +270,75 @@ Unity標準の「Sprites/Default」シェーダ
 #### <a name="Group-Advanced-PresetMaterial-UnityNativeMeshInv">[Mesh]Inv
 メッシュパーツ用「反転（Inverse）」に使用するマテリアルです。
 
-***
+<br>
+
+---
 
 ## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
 「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 「インポートしたアニメーションクリップを割り当てる」作業になります。  
-  
+「Convert To Unity-Native」モードで、この追加手順が必要な理由については、[こちらを参照してください。](#Notes-ComponentAnimator)
+
 ここでは[「Create Control-Prefab」](#Group-Basic-CreateControlPrefab)と[「Create Asset-Holder」](#Group-Basic-Create-AssetHolder)を、双方ともチェックした状態を前提に解説します。
+
+ここでは「ComipoProject.sspj」というSpriteStudioプロジェクトを「Convert To Unity-Native」モードでインポートした後として解説を進めます。  
+
+<br>
 
 ### プレハブをシーンに設置する
 
 ![InitialPlay-UnityNative-AddStep01](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step01.jpg)
 
-これは、直前までの作業と同じです（サンプルのssae名が「dash」から「jump」に変わっているのは見逃してください）。  
-制御用プレハブをシーンに置いた後、そのひとつ下（子）を開くと、rootパーツに相当するGameObjectがあり・そこに「Script_SpriteStudio6_HolderAssetUnityNative」というコンポーネントが付いているのが解ります（「Create Asset-Holder」をチェックしていない場合は、このコンポーネントはないので、次の対応するアニメーションクリップを探す作業は人力で行う必要があります）。  
+インポートしたデータ（プレハブ）をシーンに設置します。  
+
+1. 設置したい制御用プレハブ（jump_Control）をシーンに（ドラッグ＆ドロップして）設置します。
+2. シーン上の「jump_Control」を一段階開き、直下にある「jump」（これがSpriteStudio6上でのアニメーション「jump」のrootパーツに相当します）を選択します。
+3. （GameObject「jump」に）「Script_SpriteStudio6_HolderAssetUnityNative」というコンポーネントが付いているのが解るかと思います。  
+    ※インポータの設定で[「Create Asset-Holder」](#Group-Basic-Create-AssetHolder)をチェックしていない場合はこのコンポーネントは存在しないため、次の対応するアニメーションクリップを探す作業は人力で行う必要があります。  
+
+※制御用プレハブの役割と有無の差については、[こちらの解説を参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)。
+
+<br>
 
 ### アニメーションクリップを発見する
 
 ![InitialPlay-UnityNative-AddStep02](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step02.jpg)
 
-「Script_SpriteStudio6_HolderAssetUnityNative」は「アセットホルダ」という呼称をしていますが、「Unity-Nativeモードでインポートしたデータで、同じssae内に入っているアニメーションのアニメーションクリップをまとめて置いてある」コンポーネントになります（AnimationClipはそのデータが対応したGameObject構成でないと正常に動作しないため、解り易くするためにアセットホルダを設置してあります）。  
-余談: ウィンドウの幅が足りなくて、コンポーネント名が切れてしまっているのは、さらッと流して下さいますようお願いします。  
-  
+「Script_SpriteStudio6_HolderAssetUnityNative」は「アセットホルダ」という呼称をしていますが、「Unity-Nativeモードでインポートしたデータで、同じssae内に入っているアニメーションのアニメーションクリップをまとめて置いてある」コンポーネントになります（AnimationClipはそのデータが対応したGameObject構成でないと正常に動作しないため、関連したアニメーションクリップをここにまとめてあります）。  
+
+アニメーションクリップは、原則「ac_（ssaeファイル名）_（アニメーション名）」の名称になっています（もしアセットホルダを作らない設定だった場合には、「（インポート指定したフォルダ）/（sspj名）/DataAnimationClip」の中に格納されていますので、そこを捜索してください）。
+
 そのアセットホルダの中の希望のアニメーションクリップをクリックすると、そのアニメーションクリップがプロジェクトウィンドウの中で点灯しますので、格納場所の発見が容易になります。  
 このアニメーションクリップをプレハブに割り当てることになります。  
-  
-アニメーションクリップは、原則「ac_（ssaeファイル名）_（アニメーション名）」の名称になっています（もしアセットホルダを作らない設定だった場合には、「（インポート指定したフォルダ）/（sspj名）/DataAnimationClip」の中に格納されていますので、そこを捜索してください）。
+
+<br>
 
 ### アニメーションクリップをドラッグ＆ドロップする
 
 ![InitialPlay-UnityNative-AddStep03](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step03.jpg)
 
-一番簡単にUnity上で再生してみる方法としては、発見したアニメーションクリップをドラッグして、先程のアセットホルダが付いていたGameObjectにドロップすることです。  
-簡易的にAnimatorコンポーネントが付いて・アニメーションが設定されます。  
-  
+一番簡単にUnity上で再生してみるには、発見したアニメーションクリップをアセットホルダが付いていたGameObject（例の場合には「jump_Control」の子の「jump」）にドロップすることです。  
+簡易的にAnimatorコンポーネントが作成され・アニメーションが設定されます。  
+
 アセットホルダが付いているGameObject（rootパーツに相当）以外にドロップすると、アニメーションデータの中に記録されているGameObjectの関係性と、実際のGameObjectの関係とが狂ってしまうため、正常にアニメーションが再生できませんので、注意してください。
+
+<br>
 
 ### Animatorができたら完了です
 
 ![InitialPlay-UnityNative-AddStep04](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityNative/PlayAnimator_Step04.jpg)
 
-ドロップすると、簡易的にAnimatorコンポーネントが付加されて、Projectウィンドウの中にそのAnimatorオブジェクトのデータが作成されたはずです。  
-この状態になったら、あとは再生ボタンを押せば、SceneやGameウィンドウでアニメーションが再生されます。  
+アニメーションクリップをアニメーションオブジェクトにドロップすると、簡易的に作成されたAnimatorがProjectの中に追加されます。
+
+この状態になると、再生が可能な状態になって・Sceneビューウィンドウなどにアニメーションオブジェクトが表示された状態になるはずです。  
   
 ここで何も表示されない場合は、[こちらの項目をチェックしてみてください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)。
 
-※制御用プレハブの役割と有無の差については、[こちらの解説を参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)。
-  
-「Convert To Unity-Native」モードで、この追加手順が必要な理由については、[こちらを参照してください。](#Notes-ComponentAnimator)
+また、各パーツのセルが正常に出ないで・紫色のベタで表示されたりする場合には、インポート設定の[「Advanced Options: Preset Material」](#Group-Advanced-PresetMaterial)の内容がおかしい（設定が全てNoneになっていたりする）場合が多いです。  
 
-***
+<br>
+
+---
 
 ## <a name="Notes-ComponentAnimator">Animatorコンポーネントが付いていない理由について
 「Convert To Unity-Native」モードは、インポート直後にはアニメーション（クリップ）を再生するためのコンポーネントが付加されていません。  
