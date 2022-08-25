@@ -131,7 +131,7 @@ UIの描画時にブレンドに関係なく（「ミックス」「加算」共
 
 ## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
 「Convert To Unity-UI」モードでインポートしたデータは、再生するために追加の手順が必要です。  
-ここで解説しているのは、「[Canvasの追加設定](#After-Put-Animation-SetCanvas)」と「[UI.Buttonの機能を追加する](#After-Put-Animation-AddButton)」になります。  
+ここで解説しているのは、「[Canvasの追加設定](#After-Put-Animation-SetCanvas)」と「[UI.Buttonの機能を追加](#After-Put-Animation-AddButton)」になります。  
 
 <br>
 
