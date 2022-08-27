@@ -274,7 +274,7 @@ Unity標準の「Sprites/Default」シェーダ
 
 ---
 
-## <a name="After-Put-Animation">アニメーションをシーン配置後に必要な作業
+## <a name="After-Put-Animation">アニメーションのシーン配置後に必要な作業
 「Convert To Unity-Native」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 「インポートしたアニメーションクリップを割り当てる」作業になります。  
 「Convert To Unity-Native」モードで、この追加手順が必要な理由については、[こちらを参照してください。](#Notes-ComponentAnimator)
