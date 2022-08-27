@@ -20,7 +20,7 @@
 - [インスペクタ: アニメーション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)
 - [インスペクタ: エフェクト](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A8%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)
 - [インスペクタ: シーケンス](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)
-- インスペクタ: 複製描画
+- [インスペクタ: 複製描画](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E8%A4%87%E8%A3%BD%E6%8F%8F%E7%94%BB%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)
 - [インスペクタ: アセットホルダ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%9B%E3%83%AB%E3%83%80%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)
 
 ### リファレンス
