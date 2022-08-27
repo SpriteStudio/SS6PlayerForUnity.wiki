@@ -1,6 +1,7 @@
 （現在このページは編集中です。そのため内容の正確性などについては保証しません。本ページの解説としての参照は、もうしばらくお待ちください）。
 
-SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Player）」モード](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)でインポートしたデータを（Unityの）Timeline上で制御することができます（Ver.2.1.0以降）。  
+SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Player）」モード](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)でインポートしたデータを（Unityの）Timeline上で制御することができます。  
+本機能は、SS6PU Ver.2.1.0以降で有効です（Ver.2.1.0未満ではサポートされておりません）。  
 
 <br>
 
@@ -65,6 +66,8 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 3. Timelineウィンドウを開く  
     Unityの上部メニュー[Window]-[Sequencing]-[Timeline]を選択し、Timelineウィンドウを開きます。  
 
+<br>
+
 ### <a name="Timeline-SetTimeline-SetAnmationScene">シーンに操作対象のアニメーションを設置
 
 4. シーン上にTimelineで制御するアニメーションを設置  
@@ -97,7 +100,7 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 Timelineに設置したSS6Playerモードのオブジェクトに対して、もっと複雑な動作などを行わせる場合には下記の手段などで実現できます。  
 
 1. Timelineの「Animation Track」などを併用して座標などの動きを与える。
-2.  該当するアニメーションを制御するクラス（C#スクリプト）を作成して、「Playable Track」として動作させる（Playable Trackのための拡張を行う場合の概要は[こちらを参照してください](#Timeline-TrackPlayable)）。
+2.  該当するアニメーションを制御するクラス（C#スクリプト）を作成して、「Playable Track」として動作させる（「Playable Track」として扱うための拡張を行う場合の概要は[こちらを参照してください](#Timeline-TrackPlayable)）。
 3. 該当するアニメーションオブジェクトか、シーン上の他のGameObjectにC#スクリプトを付けて、アニメーションオブジェクトの各コンポーネントクラス（Script_SpriteStudio6_Root・RootEffect・Sequence・Replicate）にコールバックを設置して、そのコールバックを受けて制御を行う（コールバック機能の概要は[こちらを参照してください](#Timeline-Callback)）。
 
 ※上記1と2については、Timeline上で3Dモデルなどを操作する場合とほぼ近似の方法です。  
