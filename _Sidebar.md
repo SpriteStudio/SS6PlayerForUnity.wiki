@@ -2,7 +2,7 @@
 - [ライセンス](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/LICENSE)
 
 ### アップデート
-- [対応バージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
+- [対応SpriteStudio・Unityバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 - [更新履歴（最新版・develop）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/89)
 - [既知の不具合](https://github.com/SpriteStudio/SS6PlayerForUnity/issues?labels=bug&page=1&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SS6PlayerForUnity/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
