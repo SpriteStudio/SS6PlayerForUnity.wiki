@@ -136,8 +136,8 @@ UIの描画時にブレンドに関係なく（「ミックス」「加算」共
 <br>
 
 ### <a name="After-Put-Animation-SetCanvas">Canvasをシーンに設置・追加設定する
-
 「Convert To Unity-UI」モードでインポートしたアニメーション表示するためには、必ずシーン上に「Canvas」オブジェクトが設置されている必要があります。  
+※Unityの標準のUIオブジェクト群はシーンに設置した際にCanvasがなければ自動的にCamvasも追加してくれますが、SS6PUでインポートしたデータは現在Canvasの自動設置ができません。そのためにCanvasは別に手動で設置する必要があります。  
 
 1. Hierarchyウィンドウ上で、右クリックしてサブメニューから[UI]-[Canvas]を選択して、Canvasを設置します（同時にEventSystemも設置されます）。  
 2. 設置したシーン（Hierarchy）上のCanvasを選択して、インスペクタの「Additional Shader Channels」のプルダウンを開いて、下記の要素をチェック状態にします（この作業を行わないと、正常にデータが表示できません）。  
