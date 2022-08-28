@@ -15,7 +15,7 @@
 
 - [何も表示されない場合](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)  
 
-- アニメーション以外の再生
+- アニメーション以外の再生  
     - [シーケンスの再生](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#SetScene-Sequence)
     - [複製描画の再生](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#SetScene-Replicate)
     - [Timelineでの再生](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/Timeline%E6%A9%9F%E8%83%BD)
