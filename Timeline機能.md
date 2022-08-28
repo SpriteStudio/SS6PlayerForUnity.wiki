@@ -1,5 +1,3 @@
-（現在このページは編集中です。そのため内容の正確性などについては保証しません。本ページの解説としての参照は、もうしばらくお待ちください）。
-
 SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Player）」モード](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)でインポートしたデータを（Unityの）Timeline上で制御することができます。  
 本機能は、SS6PU Ver.2.1.0以降で有効です（Ver.2.1.0未満ではサポートされておりません）。  
 
@@ -12,7 +10,6 @@ SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Playe
 - [基本仕様](#Timeline-Basic)
 - [Timelineへの配置方法](#Timeline-SetTimeline)
 - [Timelineで制御するオブジェクトに複雑な動作をさせる場合](#Timeline-Complex)
-- [Playableトラックへの対応](#Timeline-TrackPlayable)
 - [コールバック機能](#Timeline-Callback)
 
 <br>
@@ -28,8 +25,7 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 
 いずれのオブジェクトも以下の共通仕様での対応となっています。  
 1. 「UnityEngine.Timeline.ITimeControl」クラスの継承クラスです。  
-    つまりそのままTimeline上に配置した場合「Controlトラック」に登録される形になります。  
-    Playableトラックへの対応などの指針などについては、[こちらを参照してください](#Timeline-TrackPlayable)。  
+    オブジェクトをそのままTimeline上に配置（ドロップ）した場合「Controlトラック」として登録されます。  
 
 2. いずれのオブジェクトも（それぞれのコンポーネントで）「タイムライン中で動作している間、オブジェクトからコールバックを行う」機能がついているため、（都度Playableトラック対応に拡張しなくても）動作中のオブジェクト自身への簡単な制御を行うことなどが可能です。
 
@@ -89,7 +85,8 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
     この後で、（Timeline上のクリップの）インスペクタやTimelineウィンドウ上で、このクリップの「位置」「長さ」などをご希望の形に調整してください。  
 
 この状態で、Unity上でシーンを実行すると、Timeline上でクリップの区間内でアニメーションが動作・表示されているかと思います。  
-これで、1つのアニメーションをTimeline上に設置して再生する作業の完了です。  
+
+これで、1つのアニメーションをTimeline上への設置作業の完了です。  
 
 <br>
 
@@ -100,7 +97,18 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 Timelineに設置したSS6Playerモードのオブジェクトに対して、もっと複雑な動作などを行わせる場合には下記の手段などで実現できます。  
 
 1. Timelineの「Animation Track」などを併用して座標などの動きを与える。
-2.  該当するアニメーションを制御するクラス（C#スクリプト）を作成して、「Playable Track」として動作させる（「Playable Track」として扱うための拡張を行う場合の概要は[こちらを参照してください](#Timeline-TrackPlayable)）。
+2.  該当するアニメーションを制御する（C#）スクリプトを作成して、「Playable Track」上で動作させる方法を採ることもできます。  
+    
+    「Playable Track」はスクリプト制御であるため、アプリケーション仕様や目的などで「どういう単位や管理方法での実装が都合が良いか」が大きく変わるため、現状はアプリケーション側で別途独自に実装を行う必要があります。  
+    
+    「Playable Track」に設置するクリップを作成するには、原則として下記の2クラスを作成する必要があります。  
+    - 「Playable Behaviour」（動作制御）  
+        [UnityEngine.Playables.PlayableBehaviour](https://docs.unity3d.com/ScriptReference/Playables.PlayableBehaviour.html)クラスを継承した、「実際にどのような動作をするか」を担当するクラスです。
+    - 「Playable Asset」（実体化）  
+        [UnityEngine.Playables.PlayableAsset](https://docs.unity3d.com/ja/2019.4/ScriptReference/Playables.PlayableAsset.html)クラスを継承した、（Tileline制御下で）適時「Playable Behaviourの作成（実体化）」を担当するクラスです。
+    
+    詳細な実装方法は、Unityのドキュメントなどを参照してください。  
+
 3. 該当するアニメーションオブジェクトか、シーン上の他のGameObjectにC#スクリプトを付けて、アニメーションオブジェクトの各コンポーネントクラス（Script_SpriteStudio6_Root・RootEffect・Sequence・Replicate）にコールバックを設置して、そのコールバックを受けて制御を行う（コールバック機能の概要は[こちらを参照してください](#Timeline-Callback)）。
 
 ※上記1と2については、Timeline上で3Dモデルなどを操作する場合とほぼ近似の方法です。  
@@ -109,18 +117,25 @@ Timelineに設置したSS6Playerモードのオブジェクトに対して、も
 
 ---
 
-## <a name="Timeline-TrackPlayable">Playableトラックへの対応
-Playableトラックなどへの対応については、アプリケーション仕様や都合などにその運用や実装が大きく右されるため、現状はアプリケーション側で別途独自に対応を行う必要があります。  
-※後に、それらをサートするヘルパーのクラス・関数ライブラリなどを実装する可能性はあります。  
-
-<br>
-
----
-
 ## <a name="Timeline-Callback">コールバック機能
+下記のオブジェクト（コンポーネント）は、共通して「Timeline上で動作している時に、コールバックを発生」する機能を持っています。  
 
+- 「アニメーション」オブジェクト（「Script_SpriteStudio6_Root」コンポーネント）
+- 「エフェクト」オブジェクト（「Script_SpriteStudio6_RootEffect」コンポーネント）
+- 「シーケンス」オブジェクト（「Script_SpriteStudio6_Sequence」コンポーネント）
+- 「複製描画」オブジェクト（「Script_SpriteStudio6_Replicate」コンポーネント）
 
+各クラスの「FunctionTimeline」に対応した型の関数（デリゲート関数）を定義することで、そのコールバックを受け取ることが可能です。  
 
+このコールバックを使って各オブジェクトの簡単な操作を行うことが可能です。  
+「Playable Track（制御スクリプト）」での操作と混用は推奨しませんが、用途や目的などによって使い分けるようにしてください。  
+※「個別のスクリプトで制御するまでもない」ような処理をこのコールバックで実装する……という境界線が分別の一例になると思われます。  
+
+コールバックの詳細仕様は下記のリンク先を参照してください（リンク先はスクリプトリファレンスです）。  
+- 「アニメーション」オブジェクト用
+- 「エフェクト」オブジェクト用
+- 「シーケンス」オブジェクト用
+- 「複製描画」オブジェクト用
 
 <br>
 
