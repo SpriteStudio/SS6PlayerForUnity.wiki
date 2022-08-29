@@ -61,6 +61,10 @@
 チェックされている場合に、SpriteStudio6の「シグナル」のアトリビュートを変換して所持します（非チェックの場合、「シグナル」の内容は一切無視します）。  
 ※「シグナル」はデータ的に重いのと、β機能としての実装のため、本オプションが設置されています。
 
+### <a name="Group-Basic-DeleteMaterialUnreferenced">Delete Material Unreferenced（Ver.2.0未満）
+チェックされている場合に、アニメーションデータから参照されていない生成マテリアルを削除します。  
+※本設定は、実行時にマテリアルを動的生成するVer.2.0以降では廃止されています。
+
 <br>
 
 ## <a name="Group-PreCalculation">「PreCalculation」オプション
