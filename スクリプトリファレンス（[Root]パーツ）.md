@@ -1,6 +1,8 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）のパーツ管理関係の機能群のスクリプトリファレンスです。
 
-***
+<br>
+
+---
 
 ## <a name="Function-CountGetParts">アニメーション番号の取得
 ### 関数（動的）  
@@ -17,7 +19,9 @@ int CountGetParts()
 ### 解説  
 アニメーションで使用されているパーツ数を取得します。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-IDGetParts">パーツIDの取得
 
@@ -42,7 +46,9 @@ int IDGetParts(string name)
   
 パーツIDは、「0 ～ CountGetParts-1」の値をとります。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-HideSet">パーツの強制非表示設定
 
@@ -82,7 +88,51 @@ flagInvolveChildrenに「true」に指定すると、idPartsが示すパーツ�
 
 flagSwitchは「trueで強制的に非表示」「falseでアニメーションデータでの指定に従う（表示）」動作になります。  
 
-***
+<br>
+
+---
+
+## <a name="Function-ColliderSetInterlockHide">パーツが持つ当たり判定の非表示同期設定 （Ver.2.0以降）
+
+### 関数（動的）  
+````
+bool ColliderSetInterlockHide(
+        int idParts,
+        bool flagSwitch,
+        bool flagInvolveChildren=false
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- flagSwitch : 同期状態
+- flagInvolveChildren : 子パーツへの設定の扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+パーツの非表示状態に当たり判定（コリジョン・コライダ）の有効・無効を同期させます。  
+  
+パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
+  
+idPartsに「-1」を指定すると、「アニメーションオブジェクト自体に同期状態を設定」します。  
+一見すると、「idPartsを0・flagInvolveChildrenをtrue」を指定した場合と同じように見えます（そして結果もほぼ同じになります）が、用途が明確に異なるので注意してください。  
+※「パーツIDが0」は常に「Rootパーツ」で・全てのアニメーションパーツは「Rootパーツの子パーツ」なので、「idPartsを0・flagInvolveChildrenをtrue」は、すなわち「全てのパーツ」の指定になります。  
+  
+idPartsを-1にした場合は、[インスペクタのHide Force](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC#IntialPlaySetting-ColliderInterlockHide)と同じもので、有効なidParts（0 ～ CountGetParts-1）での指定と別に働きます（優先度としては最上位なります）。  
+一方「idPartsを0・flagInvolveChildrenをtrue」は「全てのパーツに非表示状態を設定」します。  
+そのため、idPartsを「-1」に指定した設定を再設定するには（同様に）idPartsに「-1」を指定して再設定する必要があります（同様に、「idPartsを0・flagInvolveChildrenをtrue」の場合は、「idPartsを0・flagInvolveChildrenをtrue」か「（forループなどで）全てのパーツに対して」再設定を行う必要があります）。  
+  
+flagInvolveChildrenに「true」に指定すると、idPartsが示すパーツの子パーツに対しても、flagSwitchを設定します。  
+
+flagSwitchは、trueで「パーツの非表示状態なら当たり判定も無効」になり、falseで「非表示状態に関わらず常に有効」の動作になります。  
+また、ここでの「非表示」は「アニメーション等の結果の非表示」であり、「SpriteStudo6上でのパーツに設定された非表示の設定」ではありません。  
+
+<br>
+
+---
 
 ## <a name="Function-FormGetColorLabel">パーツのカラーラベル種別の取得
 ### 関数（動的）  
@@ -119,7 +169,9 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
   
 設定された色の実際の色成分を取得したい場合、[ColorGetColorLabel関数]((#Function-ColorGetColorLabel))を使用してください。
 
-***
+<br>
+
+---
 
 ## <a name="Function-ColorGetColorLabel">パーツのカラーラベル色の取得
 ### 関数（動的）  
@@ -146,7 +198,55 @@ SpriteStudio6で設定したパーツのカラーラベルの設定方法（標�
 SpriteStudio6ではカラーラベルの不透明度（A）成分を指定することはできませんが、本関数は色が設定されている場合に不透明度成分を常に1.0fとした色を返します。  
 ※つまり、実際に色が指定されているか（もしくはエラー）をチェックする場合、厳密にRGBA全ての要素が0.0fであることを見る必要はなく、不透明度成分が1.0f未満であれば、色が指定されていない（もしくはエラー）とみなすことができます。
 
-***
+<br>
+
+---
+
+## <a name="Function-FlipSetParts">パーツの反転状態の設定 （Ver.2.0以降）
+
+### 関数（動的）  
+````
+bool FlipSetParts(
+        int idParts,
+        bool flagFlipX,
+        bool flagFlipY,
+        bool flagFlipImageX,
+        bool flagFlipImageY,
+        bool flagInvolveChild=false
+    )
+````
+
+### 引数  
+- idParts : パーツID
+- flagFlipX : パーツ自体の横方向反転状態
+- flagFlipY : パーツ自体の縦方向反転状態
+- flagFlipImageX : パーツ内の画像の横方向反転状態
+- flagFlipImageY : パーツ内の画像の縦方向反転状態
+- flagInvolveChildren : 子パーツへの設定の扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+パーツ自体の反転・図柄の反転状態を設定します。  
+  
+パーツIDは、[IDGetParts関数](#Function-IDGetParts)を使用して取得してください。  
+  
+本関数にはidPartsに「-1」を指定することはできません（アニメーションオブジェクト自体への反転設定が存在しないためです）。  
+アニメーション全体に指定設定を影響させたい場合、「idPartsを0・flagInvolveChildrenをtrue」を指定してください。  
+  
+flagInvolveChildrenに「true」に指定すると、idPartsが示すパーツの子パーツに対しても、flagSwitchを設定します。  
+
+flagFlipXは、trueで「パーツ自体の横方向を反転させる（パーツのローカルスケールXを符号反転したのと同じ）」、falseで「パーツ自体の横方向を反転させない」状態に設定されます。  
+flagFlipYは、trueで「パーツ自体の縦方向を反転させる（パーツのローカルスケールYを符号反転したのと同じ）」、falseで「パーツ自体の縦方向を反転させない」状態に設定されます。  
+
+flagFlipImageXは、trueで「パーツの画像（図柄のマッピング状態）を横方向を反転させる（パーツのイメージ左右反転をチェックしたのと同じ）」、falseで「パーツの画像を横方向反転させない」状態に設定されます。  
+flagFlipImageYは、trueで「パーツの画像（図柄のマッピング状態）を縦方向を反転させる（パーツのイメージ上下反転をチェックしたのと同じ）」、falseで「パーツの画像を縦方向反転させない」状態に設定されます。  
+
+<br>
+
+---
 
 ## <a name="Function-RootGetHighest">最親Rootの取得
 
@@ -164,7 +264,9 @@ null ... エラー / 自身が最親
 ### 解説  
 自身を起点として、自身が他のアニメーションオブジェクトの子（インスタンスアニメーション）であった場合、制御している最上位のアニメーションオブジェクトを取得します。
 
-***
+<br>
+
+---
 
 ## <a name="Function-Parts-RootGet">アニメーション制御クラスの取得
 
@@ -194,3 +296,5 @@ gameObjectを起点に子のGameObjectを走査して、最初に発見された
 ※「インスタンス」アニメーションを含んだアニメーションについては、構造上、確実に「（インスタンスアニメーションの）親アニメーションが持つScript_SpriteStudio6_Root」を発見できます（「インスタンス」が持っているScript_SpriteStudio6_Rootを先に発見してきてしまうことはありません）。  
   
 flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず、直子のGameObject群から走査を開始します。
+
+<br>

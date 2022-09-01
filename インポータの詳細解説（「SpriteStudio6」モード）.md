@@ -23,11 +23,11 @@
 
 ### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
 チェックされている場合、「制御プレハブ」を作成します。  
-制御用プレハブの仕様は、SS6PUの「Ver.2.1.0以降」と「Ver.2.1.0未満」とで異なっていますので注意してください。  
+制御用プレハブの仕様は、SS6PUの「Ver.2.1以降」と「Ver.2.1未満」とで異なっていますので注意してください。  
 [「制御プレハブ」（の目的と役割）についてはこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)  
 
 ### <a name="Group-Basic-UseScriptForControlPrefab">Use Script For "Control-Prefab" （Ver.2.1.0以降）
-チェックされている場合、「制御プレハブ」を「Ver.2.1.0未満」の仕様で作成します（Ver.2.0.x系までのバージョンと同じ制御用プレハブを作成するための、後方互換用オプションです）。  
+チェックされている場合、「制御プレハブ」を「Ver.2.1未満」の仕様で作成します（Ver.2.0.x系までのバージョンと同じ制御用プレハブを作成するための、後方互換用オプションです）。  
 
 ### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
 チェックされている場合、指定されたインポート先のアセットフォルダの直下にインポートしたsspjファイルのボディ名のアセットフォルダを作成して、その下に全てのデータを（各サブフォルダを作成して）格納します。  
@@ -61,7 +61,7 @@
 チェックされている場合に、SpriteStudio6の「シグナル」のアトリビュートを変換して所持します（非チェックの場合、「シグナル」の内容は一切無視します）。  
 ※「シグナル」はデータ的に重いのと、β機能としての実装のため、本オプションが設置されています。
 
-### <a name="Group-Basic-DeleteMaterialUnreferenced">Delete Material Unreferenced（Ver.2.0未満）
+### <a name="Group-Basic-DeleteMaterialUnreferenced">Delete Material Unreferenced（Ver.1.x系）
 チェックされている場合に、アニメーションデータから参照されていない生成マテリアルを削除します。  
 ※本設定は、実行時にマテリアルを動的生成するVer.2.0以降では廃止されています。
 
@@ -188,8 +188,8 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 - [「Naming Assets」オプション](#Group-Advanced-NamingAssets)
 - [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
 - [「Attribute data Packing」オプション](#Group-Advanced-AttributePacking)
-- [「Preset Material」オプション](#Group-Advanced-PresetMaterial)（Ver.2.0.0未満）
-- [「Holder Asset」オプション](#Group-Advanced-HolderAsset)（Ver.2.0.0以降）
+- [「Preset Material」オプション](#Group-Advanced-PresetMaterial)（Ver.1.x系）
+- [「Holder Asset」オプション](#Group-Advanced-HolderAsset)（Ver.2.0以降）
 
 ### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
@@ -350,7 +350,7 @@ UV X/Yスケールの格納形式を選択します。
 デフォームの格納形式を選択します。  
 ※デフォルトの（初期設定から変更していない）状態では、本項目だけ「CPE＋Interpolate」になっています。これは、デフォームのデータが他のアトリビュートに比べて単位データが大きいために、データが容易に肥大化する可能性が高いので初期状態の圧縮方法を変えています。
 
-### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション（Ver.2.0.0未満）
+### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション（Ver.1.x系）
 アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
 本項目は、Ver.1.x系にしか存在しません（Ver.2.x系から描画に使用するマテリアルは、実行時に動的に作成されるために静的データとして保持していません）。  
 

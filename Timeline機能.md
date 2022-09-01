@@ -1,5 +1,5 @@
 SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Player）」モード](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC)でインポートしたデータを（Unityの）Timeline上で制御することができます。  
-本機能は、SS6PU Ver.2.1.0以降で有効です（Ver.2.1.0未満ではサポートされておりません）。  
+本機能は、SS6PU Ver.2.1.0以降で有効です（それ以前のバージョンではサポートされておりません）。  
 
 <br>
 

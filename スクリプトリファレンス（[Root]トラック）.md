@@ -1,6 +1,8 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）の再生トラック管理関係の機能群のスクリプトリファレンスです。
 
-***
+<br>
+
+---
 
 ## <a name="Function-StatusGetPlay">再生状態を取得
 ### 関数（動的）  
@@ -24,7 +26,9 @@ indexTrackに「-1」を指定すると、アニメーションオブジェク�
   
 同種のプロパティに「（アニメーションオブジェクトとトラック制御にそれぞれ）StatusIsPlaying」がありますが、これらのプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
 
-***
+<br>
+
+---
 
 ## <a name="Function-StatusGetPause">一時停止状態を取得
 ### 関数（動的）  
@@ -47,7 +51,9 @@ indexTrackに「-1」を指定すると、「全ての再生しているトラ�
   
 同種のプロパティに「（トラック制御の）StatusIsPause」がありますが、このプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
 
-***
+<br>
+
+---
 
 ## <a name="Function-CountGetTrack">再生トラック数の取得
 ### 関数（動的）  
@@ -65,7 +71,9 @@ int CountGetTrack()
 現在の再生トラック数を取得します。  
 アニメーションの再生管理は再生トラックで行われるため、再生トラック数は同時に再生管理できるアニメーションの最大数とほぼ同義になります。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-TrackReboot">再生トラック数の変更
 
@@ -97,7 +105,9 @@ countに0以下の値を与えないでください（明確にトラック数�
 また、トラックが増減する時は必ず「トラック及びそれに関連する情報群のワークエリアの再取得と状態以降の処理が発生する」ため、頻繁にトラック数の増減を行うことは推奨しません（そのような運用の有用性は非常に乏しいといわざるを得ず、デメリットのみが現出することになるはずです）。  
 原則、「初期設置時などに必要十分なトラック数を確保する」ことを推奨します。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-TrackConnectParts">再生トラックをパーツに接続
 
@@ -134,7 +144,9 @@ flagChildPartsは、「true時はidPartsの子パーツにもindexTrackを設定
 他のアニメーションから呼び出されているインスタンスアニメーション（子アニメーション）への設定を行った場合の正常動作は保証しません（仕様範囲外の運用です。親アニメーションのインスタンス「パーツ」までが正常動作保証範囲です）。  
 無理をすればインスタンスアニメーションの各パーツへの設定を行うことは可能（許容するという意味ではなく、「（関数群を組み合わせれば）不可能ではない」という意味）ですが、インスタンスアニメーションは「親アニメーションから制御される」前提のものですので、その制御から外れたインスタンスアニメーションのパーツ群がどのような振る舞いをするかについては「不定」が仕様です（また、親のアニメーションからの制御も子アニメーションが複数トラックで親パーツ以外からも制御されることは仕様範疇にしていません）。
 
-***
+<br>
+
+---
 
 ## <a name="Function-TrackTransition">トラックトランジション開始
 
@@ -203,9 +215,11 @@ flagCancelPauseAfterTransitionは、大半の場合スレーブ側が一時停�
 また、他のアニメーションから呼び出されているインスタンスアニメーション（子アニメーション）そのものは、トランジションの対象となりません（親のインスタンス「パーツ」までが正常動作保証範囲です）。  
 通常の手段ではトランジションを子アニメーションに適用することはできませんが、そのような運用をした場合の動作は「不定」が仕様です（仕様外動作となります）。
 
-***
+<br>
 
-## <a name="Function-IndexGetAnimation">トラックで再生中のアニメーション番号の取得
+---
+
+## <a name="Function-IndexGetAnimation">トラックで再生中のアニメーション番号の取得 （Ver.2.0以降）
 
 ### 関数（動的）  
 ````
@@ -225,7 +239,9 @@ int IndexGetAnimation(int indexTrack)
   
 indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-IndexGetTrack">パーツに接続されているトラック番号の取得
 
@@ -246,7 +262,9 @@ int IndexGetTrack(int idParts)
   
 idPartsは[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%91%E3%83%BC%E3%83%84%EF%BC%89#Function-IDGetParts)を使用して取得してください。
 
-***
+<br>
+
+---
 
 ## <a name="Function-IndexGetTrackSlave">スレーブトラック番号の取得
 
@@ -268,7 +286,9 @@ indexTrackは「0 ～ CountGetTrack-1」の値である必要があります（0
   
 ただし、スレーブ側のトラックを指定して、マスタ側のトラック番号を取得することはできませんので、注意してください。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-RateTimeSet">再生の速度変更
 ※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」になっています。  
@@ -310,7 +330,9 @@ indexTrackに「-1」を設定すると、「全ての再生しているトラ�
   
 似た機能ではあるので、アプリケーションの実装を考慮して・設計と実装が混乱しないように留意してください。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-RateTimeGet">再生の速度取得
 
@@ -332,7 +354,9 @@ float.NaN ... エラー
   
 indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-PlayTimesGetRemain">残り再生（ループ）回数の取得
 
@@ -355,3 +379,124 @@ int PlayTimesGetRemain(int indexTrack)
 1が「現在の再生区間」を指しますので、「残りのループ回数」は「本関数-1」になります。  
   
 indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+<br>
+
+---
+
+## <a name="Function-RangeGetCursor">再生しているアニメーションのトラックカーソル最大値を取得 （Ver.2.0以降）
+
+### 関数（動的）  
+````
+float RangeGetCursor(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+トラックカーソル最大値（1.0で1秒）  
+float.NaN ... エラー
+
+### 解説  
+指定トラックで再生しているアニメーションのトラックカーソルの最大値（1ループ分の再生秒数）を取得します。  
+
+「トラックカーソル」は、現在トラックで再生しているアニメーションの秒数での現在位置を指します。  
+アニメーションが往復再生させている場合、この範囲は（往路と復路の）2倍になります。  
+
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+<br>
+
+---
+
+## <a name="Function-CursorGet">再生しているアニメーションのトラックカーソルを取得 （Ver.2.0以降）
+
+### 関数（動的）  
+````
+float CursorGet(int indexTrack)
+````
+
+### 引数  
+- indexTrack : トラック番号
+
+### 返値  
+トラックカーソル（1.0で1秒）  
+float.NaN ... エラー
+
+### 解説  
+指定トラックで再生しているアニメーションのトラックカーソル（現在再生位置の秒数）を取得します。  
+
+「トラックカーソル」は、現在トラックで再生しているアニメーションの秒数での現在位置を指します。  
+アニメーションが往復再生させている場合、往路と復路とでは値が異なることに注意してください。  
+
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+<br>
+
+---
+
+## <a name="Function-CursorSet">再生しているアニメーションのトラックカーソルを設定 （Ver.2.0以降）
+
+### 関数（動的）  
+````
+bool CursorSet(
+        int indexTrack,
+        float cursor
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- cursor : トラックカーソル
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+指定トラックで再生しているアニメーションのトラックカーソル（現在再生位置の秒数）を設定します（つまり、再生位置を変更します）。  
+
+「トラックカーソル」は、現在トラックで再生しているアニメーションの秒数での現在位置を指します。  
+アニメーションが往復再生させている場合、往路と復路とでは値が異なることに注意してください。  
+
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+cursorは、「0～RangeGetCursor(indexTrack)」の範囲をとり・1.0を1秒とした値になります。  
+
+<br>
+
+---
+
+## <a name="Function-CursorSnapFrame">トラックカーソルをフレームにスナップ （Ver.2.0以降）
+
+### 関数（動的）  
+````
+float CursorSnapFrame(
+        int indexTrack,
+        float cursor
+    )
+````
+
+### 引数  
+- indexTrack : トラック番号
+- cursor : スナップ前のトラックカーソル値
+
+### 返値  
+フレーム位置にスナップされたトラックカーソル値
+float.NaN ... エラー
+
+### 解説  
+指定トラックで再生しているアニメーションのフレーム位置に与えられたトラックカーソルをスナップさせた値を取得します（正方向再生時はfloorで・逆方向再生時はceilでスナップさせます）。  
+スナップする際のFPS値は再生しているアニメーションデータで定義されている値になります。  
+
+
+「トラックカーソル」は、現在トラックで再生しているアニメーションの秒数での現在位置を指します。  
+アニメーションが往復再生させている場合、往路と復路とでは値が異なることに注意してください。  
+
+indexTrackは、0オリジンのトラック番号で、現状の最大数は[CountGetTrack関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%89#Function-CountGetTrack)で取得可能です（ですので、トラック番号は「0 ～ CountGetTrack-1」の値をとります）。  
+
+cursorは、「0～RangeGetCursor(indexTrack)」の範囲をとり・1.0を1秒とした値になります。  
+
+<br>
+
