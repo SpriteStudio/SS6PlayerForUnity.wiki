@@ -347,13 +347,13 @@ delegate bool FunctionTimeline(
 このコールバックを使用して、アニメーションオブジェクト自体の制御なども行うことが可能です（ただし、あまり込み入った処理を行うことや・Playable Trackクリップとの混用については推奨しかねます。スクリプトからの複雑な制御を行う場合には、Playable Trackを使用した方がTimelineのワークフローに適していると思われます）。
 
 situationによって呼び出された状況を把握することができます。
-- Library_SpriteStudio6.KindSituationTimeline.START
+- Library_SpriteStudio6.KindSituationTimeline.START  
     Timeline上で制御が始まった時に発生します。  
     この時のtimeElapsedとtimeLocalはfloat.NaNです。
-- Library_SpriteStudio6.KindSituationTimeline.END
+- Library_SpriteStudio6.KindSituationTimeline.END  
     Timeline上で制御が終了する時に発生します。  
     この時のtimeElapsedとtimeLocalはfloat.NaNです。
-- Library_SpriteStudio6.KindSituationTimeline.UPDATE
+- Library_SpriteStudio6.KindSituationTimeline.UPDATE  
     Timeline上で制御されている最中に毎処理ループで発生します。  
 
 <br>
