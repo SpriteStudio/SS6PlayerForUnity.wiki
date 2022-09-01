@@ -1,6 +1,8 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）のアニメーション管理関係の機能群のスクリプトリファレンスです。
 
-***
+<br>
+
+---
 
 ## <a name="Function-CountGetAnimation">アニメーション数の取得
 ### 関数（動的）  
@@ -17,7 +19,9 @@ int CountGetAnimation()
 ### 解説  
 所有しているアニメーション数を取得します。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-IndexGetAnimation">アニメーション番号の取得
 
@@ -42,7 +46,9 @@ int IndexGetAnimation(string name)
   
 アニメーション番号は、「0 ～ CountGetAnimation-1」の値をとります。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-AnimationPlay">アニメーション再生の開始
 
@@ -108,7 +114,9 @@ framePerSecondは再生時の基準FPSを設定できますが、常に省略し
   
 本関数は再生できないようなパラメータを与えられた場合（アニメーション番号が不正など）にエラーを返します。
 
-***
+<br>
+
+---
 
 ## <a name="Function-AnimationStop">アニメーション再生の停止
 
@@ -152,7 +160,9 @@ flagEngageTransitionは、「トランジションを行っていた場合に、
   
 本関数で再生を停止した場合、停止した状態から再度再生復帰することはできません（そのような停止の場合、原則としてAnimationPauseを使用してください）。
 
-***
+<br>
+
+---
 
 ## <a name="Function-AnimationPause">アニメーション再生の一時停止
 
@@ -182,4 +192,6 @@ indexTrackに「-1」を設定すると、「全てのトラックのアニメ�
 その際の返値は「全ての（再生中）トラックへの設定に成功」した時にtrueを返します。  
   
 flagSwitchは、「true時は一時停止」「false時は一時停止解除」の動作となります。  
+
+<br>
 
