@@ -103,12 +103,12 @@ UnityEngine.Material FunctionMaterialSetUp(
 ````
 
 - 引数  
-    - material : 新規作成されたマテリアル
+    - material : 新規作成されたマテリアル  
     - operationBlend : 描画時のブレンド種別（実値がLibrary_SpriteStudio6.KindOperationBlend型か
-Library_SpriteStudio6.KindOperationBlendEffect型の場合があるので、intにキャストされています）
-    - masking : マスキングの種別
-    - flagZWrite : Zバッファへの書き込みを行うかのフラグです（trueで書き込みを行う）
-）
+Library_SpriteStudio6.KindOperationBlendEffect型の場合があるので、intにキャストされています）  
+    - masking : マスキングの種別  
+    - flagZWrite : Zバッファへの書き込みを行うかのフラグです（trueで書き込みを行う）  
+
 - 返値  
     設定が終了したマテリアルへの参照（通常は引数のmaterialを返します）  
     null : 処理が失敗した  
@@ -259,6 +259,8 @@ SS6PUが持っているエフェクト描画用（のマテリアルに割り当
 
 <br>
 
+---
+
 ## <a name="Function-ShaderSetStandardStencil">ステンシル用標準シェーダの設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
@@ -287,6 +289,57 @@ SS6PUが持っているステンシル描画用（のマテリアルに割り当
 ShaderSetStandardAnimation関数やShaderSetStandardEffect関数に存在した「functionMaterialSetUp（マテリアルの新規作成時に呼び出される関数）」がない理由については、本関数（ステンシル描画用）の同delegate関数は「アニメーション用（ShaderSetStandardAnimation関数）」で先行して設定されたものを流用します（そのため、ShaderSetStandardAnimationと併用する場合、本関数の前にShaderSetStandardAnimation関数を呼び出して・マテリアルの特別設定の関数を既設定しておく必要があります）。  
 
 その他基本的な仕様は、[ShaderSetStandardAnimation関数](#Function-ShaderSetStandardAnimation)と同じです。  
+
+<br>
+
+---
+
+## <a name="Function-CacheBootUpMaterial">アニメーション専用マテリアルキャッシュの作成 （Ver.2.0以降）
+### 関数（動的）  
+````
+bool CacheBootUpMaterial(bool flagInvolveChildren=true)
+````
+
+### 引数  
+- flagInvolveChildren : 子パーツへの設定の扱い
+
+### 返値  
+true ... 成功  
+false ... 失敗（エラー）
+
+### 解説  
+再生しているアニメーションオブジェクトに局所（ローカル）マテリアルキャッシュを作成します。  
+通常、マテリアルキャッシュは大域（プロジェクトデータ毎）に存在していますが、本関数を使用して単独のマテリアルキャッシュを作成することで、（マテリアルの変更などを）アニメーションオブジェクトの中だけで共有される範囲として扱うことが可能です。  
+本関数で設置した局所マテリアルキャッシュが不要になった場合は、[CacheShutDownMaterial関数](#Function-CacheShutDownMaterial)関数を使用して解放してください。  
+
+flagInvolveChildrenは、trueを指定した場合マテリアルキャッシュを子アニメーション（アニメーションの中から呼び出している別アニメーションやエフェクトなど）でも共有する設定を行います。  
+falseの場合、子アニメーション群は既に設定されているマテリアルキャッシュ（大半は大域のマテリアルキャッシュです）を使用したままになります。  
+
+このマテリアルキャッシュで管理されるリソースとしては下記が存在します。  
+- 描画のために作成されたマテリアル群
+- アニメーション用・エフェクト用・ステンシル用の標準シェーダ
+- 使用するセルマップ用テクスチャ
+
+基本的にこれらの内、「標準シェーダ」と「使用するセルマップ用テクスチャ」について、（ローカルのマテリアルキャッシュが作成されていても）内容の変更が行われていない場合には大域マテリアルキャッシュが使用され、変更されている場合には局所マテリアルキャッシュが使用されます。  
+セルマップテクスチャの変更については、[TextureSetCellMap関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%BB%E3%83%AB%EF%BC%89#Function-TextureSetCellMap)を参照してください。  
+
+<br>
+
+---
+
+## <a name="Function-CacheShutDownMaterial">アニメーション専用マテリアルキャッシュの解放 （Ver.2.0以降）
+### 関数（動的）  
+````
+void CacheShutDownMaterial()
+````
+
+### 引数  
+
+### 返値  
+
+### 解説  
+現在割り当たっている局所マテリアルキャッシュを解放します。  
+[CacheBootUpMaterial関数](#Function-CacheBootUpMaterial)を使用して設置した局所マテリアルキャッシュは、必ず本関数を使用して解放してください。  
 
 <br>
 
