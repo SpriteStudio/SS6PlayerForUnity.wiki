@@ -1,6 +1,55 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）のセル・セルマップ管理関係の機能群のスクリプトリファレンスです。
 
-***
+SS6PUの「Ver.1.x系」と「Ver.2.0以降」とでは、マテリアルの管理仕様が根本的に変わっています。  
+そのため、本項目で解説される関数についても「前提」が変わっているものがありますので、注意してください。  
+- Ver.1.x系  
+    インポート時に静的データとして（使用する）マテリアルを生成し、それをテーブル（TableMaterial）の形で運用しています。  
+    そのため、特にセルマップに対応するテクスチャを変更する場合、TableMaterialに設定されているマテリアル群のテクスチャを直接変更するなどの方法で実装する前提にありました。  
+- Ver.2.0以降  
+    インポート時にはマテリアルを作成せず、実行時に使用しているマテリアルを作成し・SS6PUの内部にある「マテリアルキャッシュ」に貯蔵して・全アニメーションオブジェクトで共用します。  
+    そのため、セルマップに対応するテクスチャとマテリアルとの直結性がかなり薄れ、局所（ローカル）マテリアルキャッシュと[TextureSetCellMap関数](#Function-TextureSetCellMap)を併用するような前提に仕様が変わっています。  
+
+この差異については、細かいですが大きな前提の変更になっているので、注意していただけますようお願いいたします。  
+
+<br>
+
+---
+## <a name="Function-TextureSetCellMap">セルマップに対応したテクスチャの変更 （Ver.2.0以降）
+### 関数（動的）  
+````
+UnityEngine.Texture TextureSetCellMap(
+        int indexCellMap,
+        UnityEngine.Texture texture,
+        bool flagReplaceMaterialCache
+    )
+````
+
+### 引数  
+- indexCellMap : 変更するセルマップ番号
+- texture : 設定するテクスチャ
+- flagReplaceMaterialCache : 既存のキャッシュの内容も置き換えるか？
+
+### 返値  
+変更前に設定されていたテクスチャ  
+null ... 失敗（エラー）
+
+### 解説  
+アニメーションに割り当たっているセルマップに対応するテクスチャを変更します。  
+本関数を使用するためには、事前に[CacheBootUpMaterial関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%EF%BC%89#CacheBootUpMaterial)を使用して、再生アニメーション用の局所（ローカル）マテリアルキャッシュを作成してください。  
+局所マテリアルキャッシュが作成されていない場合、本関数はエラーを返します。  
+また、大域（プロジェクトデータ全域）のセルマップ対応テクスチャを変更することはできません。  
+
+indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使用して取得してください。  
+
+textureは、変更する（変更後の）テクスチャになります。  
+nullを指定すると、変更されていたテクスチャを元の状態（大域マテリアルキャッシュに定義されているものを使用する）に戻します。  
+
+flagReplaceMaterialCacheは、trueを設定すると「現在マテリアルキャッシュに既存している標準シェーダを使用しているマテリアル」のシェーダを全て置き換えます（ただし対象のキャッシュ範囲は局所マテリアルキャッシュの中に限られます）。  
+falseを設定すると「既存のマテリアルキャッシュ内のマテリアルはそのままで、本関数以降で新規作成される標準シェーダを使用したマテリアル」に対して設定したシェーダを使用します。  
+
+<br>
+
+---
 
 ## <a name="Function-TableGetCellMap">セルマップテーブルの取得
 ### 関数（動的）  
@@ -30,7 +79,9 @@ TableSetCellMap関数などを使用して変更した使用中のセルマッ�
   
 様々な都合上、TableCellMapメンバ変数をアプリケーションから直接取得することができますが（internalスコープになっています）、それは行わずに本関数を使用して取得するようにしてください。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-TableSetCellMap">セルマップテーブルの設定
 ### 関数（動的）  
@@ -61,7 +112,9 @@ false ... 失敗（エラー）
 
 様々な都合上、TableCellMapメンバ変数をアプリケーションから直接設定することができますが（internalスコープになっています）、それは行わずに本関数を使用して設定するようにしてください（アニメーションの再生が誤動作する場合があります）。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-CountGetCellMap">セルマップ数の取得
 ### 関数（動的）  
@@ -83,7 +136,9 @@ int CountGetCellMap(
   
 flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
-***
+<br>
+
+---
 
 ## <a name="Function-IndexGetCellMap">セルマップ番号の取得
 ### 関数（動的）  
@@ -107,7 +162,9 @@ int IndexGetCellMap(
   
 flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
-***
+<br>
+
+---
 
 ## <a name="Function-CellMapGet">セルマップの取得
 ### 関数（動的）  
@@ -129,12 +186,14 @@ null ... 失敗（エラー）
 ### 解説  
 アニメーションに割り当たっているセルマップテーブル（セルマップ情報の配列）に内包されているセルマップから、指定番号のセルマップ情報への参照を取得します。  
 セルマップに含まれるセルの情報を取得するには、本関数で取得したセルマップ情報（Library_SpriteStudio6.Data.CellMapクラス）の関数などを使用します。  
-  
+
 indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使用して取得してください。  
-  
+
 flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
-***
+<br>
+
+---
 
 ## <a name="Function-CellMapSet">セルマップの設定
 ### 関数（動的）  
@@ -161,7 +220,9 @@ indexCellMapは、[IndexGetCellMap関数](#Function-IndexGetCellMap)などを使
   
 cellMapで指定される変更後のセルマップは、[TableSetCellMap関数](#Function-TableSetCellMap)のセルマップ情報と同様に、アニメーションデータから参照されるセル数・セルの格納順序などを最低限満たす必要があります。  
   
-***
+<br>
+
+---
 
 ## <a name="Function-TableCopyCellMapShallow">セルマップテーブルの複製（簡易）
 ### 関数（動的）  
@@ -195,7 +256,9 @@ indexEndに-1を指定するとセルマップの終端を意味し省略時は-
   
 flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagInUseと同じ仕様です。
 
-***
+<br>
+
+---
 
 ## <a name="Function-TableCopyCellMapDeep">セルマップテーブルの複製（完全）
 ### 関数（動的）  
@@ -222,7 +285,9 @@ null ... 失敗（エラー）
 
 それ以外については、[TableCopyCellMapShallow関数](#Function-TableCopyCellMapShallow)と同じです。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-CellChangeParts">パーツの参照セルの変更
 ### 関数（動的）  
@@ -274,7 +339,9 @@ AnimationPlay関数などで再生しているアニメーションが変更さ�
 ただし、「メッシュセルに定義されている頂点や分割情報」や「パーツに設定されているウェイトなどの情報」（これらを総じて「メッシュバインド情報」と呼称します）は変更されず・古いメッシュセルの値を引き継ぎます。  
 つまり、図柄が変わるだけになりますので注意してください（変更前後のセルの大きさが異なっている場合には変更前のセルの大きさが優先される他・デフォーム機能などのメッシュセルの頂点に依存するデータも本関数では変更できません）。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-TableCopyMapShallow">セルマップテーブルの複製（簡易）
 
@@ -299,7 +366,9 @@ null ... 失敗（エラー）
   
 Library_SpriteStudio6.Utility.Cell.TableCopyMapShallow関数のエリアスです。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-TableCopyMapDeep">セルマップテーブルの複製（完全）
 
@@ -324,7 +393,9 @@ null ... 失敗（エラー）
   
 Library_SpriteStudio6.Utility.Cell.TableCopyMapDeep関数のエリアスです。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-MapCopyShallow">セルマップの複製（簡易）
 
@@ -349,7 +420,9 @@ null ... 失敗（エラー）
   
 Library_SpriteStudio6.Utility.Cell.MapCopyShallow関数のエリアスです。  
   
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-MapCopyDeep">セルマップの複製（完全）
 
@@ -374,7 +447,9 @@ null ... 失敗（エラー）
   
 Library_SpriteStudio6.Utility.Cell.MapCopyDeep関数のエリアスです。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-CopyShallow">セルの複製（簡易）
 
@@ -432,7 +507,9 @@ cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリ
   
 いずれも、Library_SpriteStudio6.Utility.Cell.CopyShallow関数のエリアスです。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-Cell-CopyDeep">セルの複製（完全）
 
