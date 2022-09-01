@@ -1,4 +1,4 @@
-SS6Player for Unity（以降「SS6PU」）のシーケンス制御用クラス（Script_SpriteStudio6_Root）のアニメーション管理関係の機能群のスクリプトリファレンスです。  
+SS6Player for Unity（以降「SS6PU」）のシーケンス制御用クラス（Script_SpriteStudio6_Sequence）のアニメーション管理関係の機能群のスクリプトリファレンスです。  
 シーケンス制御はVer.1.x系では実装されておりません（Ver.2.0以降）。  
 
 <br>
