@@ -1,6 +1,8 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）の様々なタイミングで受け取ることができるコールバック関係の機能群のスクリプトリファレンスです。  
 
-***
+<br>
+
+---
 
 ## <a name="Property-FunctionTimeElapse">時間経過管理関数定義
 
@@ -35,8 +37,9 @@ nullに設定すると、初期状態に戻し・その場合の経過時間は�
 本定義関数が返す値はトラックだけではなく、アニメーションオブジェクト全体の経過時間管理に使われますので、再生速度の影響を受けない時間経過（例えばトランジションの時間管理）に対しても影響を及ぼします。  
 そのため、主な用途としては、特殊なポーズ状態を作ることやデバグ機能などの時間管理などに使用することができます。  
 
+<br>
 
-***
+---
 
 ## <a name="Variable-FunctionPlayEnd">再生終了検知
 
@@ -85,7 +88,9 @@ nullを設定するとコールバックは発行されません。
 呼出元が制御用オブジェクトを持っている（objectControlがnullでない）場合、制御用オブジェクトも含んで消去します。  
 ただし、インスタンスアニメーション（親を持つアニメーション）の本コールバック受領関数がfalseを返した場合は無視されます（インスタンスオブジェクトのみを勝手にDestroyすると様々な問題が起こりますので、それを抑止するためです）。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-FunctionPlayEndTrack">トラック再生終了検知
 
@@ -137,7 +142,9 @@ nullを設定するとコールバックは発行されません。
 原則、本コールバックはアニメーションの1処理サイクル分の処理が終了したタイミングで発生しますが、特に後続のトラックの再生終了コールバックやアニメーション再生終了コールバックなどの処理が残っていますので、特に他のトラック等に対する再生状態に影響を与える処理を行わないことを推奨します。  
 できるだけ簡素な処理（次のUpdateなどで処理をする内容を設定する）だけに留めることを推奨します。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-FunctionUserData">ユーザーデータ検知
 
@@ -211,7 +218,9 @@ nullを設定するとコールバックは発行されません。
 
 ことを推奨します（ユーザーデータが設置されているパーツが少ない程パフォーマンスの助けになる上、フレームスキップ時の優先性を気にしなくてすみます）。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-FunctionCollider">コライダ（進入・離脱・継続）接触検知
 ※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter」「FunctionColliderOnTriggerExit」「FunctionColliderOnTriggerStay」になっています。  
@@ -256,7 +265,9 @@ nullを指定すると、コールバックを発生しません。
 本コールバックは、MonoBehaviour.OnTrigger～（コライダ接触処理）のタイミングで発生し、同関数のラッパです。  
 FunctionCollision～がコリジョン型の接触検知ですので、[インポータの「Collider」のオプション群](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)の設定と併用しながら、アプリケーションの都合で使い分けてください。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-FunctionCollision">コリジョン（進入・離脱・継続）接触検知
 ※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter 」「FunctionCollisionOnTriggerExit」「FunctionCollisionOnTriggerStay」になっています。  
@@ -301,4 +312,49 @@ nullを指定すると、コールバックを発生しません。
 本コールバックは、MonoBehaviour.OnCollision～（コライダ接触処理）のタイミングで発生する、同関数群のラッパです。  
 FunctionCollider～がコライダ型の接触検知ですので、[インポータの「Collider」のオプション群](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Collider)の設定と併用しながら、アプリケーションの都合で使い分けてください。
 
+<br>
+
+---
+
+## <a name="Variable-FunctionTimeline">Timeline制御コールバック
+
+### 変数（動的）  
+````
+Library_SpriteStudio6.CallBack.FunctionTimeline FunctionTimeline
+````
+
+### 定義関数型
+````
+delegate bool FunctionTimeline(
+        Script_SpriteStudio6_Root scriptRoot,
+        KindSituationTimeline situation,
+        float timeElapsed,
+        double timeLocal
+    )
+````
+
+### 定義関数引数  
+- scriptRoot : 呼出元のアニメーションオブジェクト
+- situation : 呼び出されたシチュエーション
+- timeElapsed : 前回呼出からの経過時間（1.0が1秒）
+- timeLocal : タイムライン上で経過した時間（1.0が1秒・開始を0.0とした時の絶対経過時間）
+
+### 定義関数返値  
+（なし）
+
+### 解説  
+アニメーションオブジェクトがTimeline上で制御されている最中に、発生するコールバックの受領関数（デリゲート）を定義します。  
+このコールバックを使用して、アニメーションオブジェクト自体の制御なども行うことが可能です（ただし、あまり込み入った処理を行うことや・Playable Trackクリップとの混用については推奨しかねます。スクリプトからの複雑な制御を行う場合には、Playable Trackを使用した方がTimelineのワークフローに適していると思われます）。
+
+situationによって呼び出された状況を把握することができます。
+- Library_SpriteStudio6.KindSituationTimeline.START
+    Timeline上で制御が始まった時に発生します。  
+    この時のtimeElapsedとtimeLocalはfloat.NaNです。
+- Library_SpriteStudio6.KindSituationTimeline.END
+    Timeline上で制御が終了する時に発生します。  
+    この時のtimeElapsedとtimeLocalはfloat.NaNです。
+- Library_SpriteStudio6.KindSituationTimeline.UPDATE
+    Timeline上で制御されている最中に毎処理ループで発生します。  
+
+<br>
 
