@@ -1,8 +1,10 @@
 SS6Player for Unity（以降「SS6PU」）のアニメーション制御用クラス（Script_SpriteStudio6_Root）の専属の部位を持たない機能群のスクリプトリファレンスです。
 
-***
+<br>
 
-## <a name="Function-StatustGetValid">初期化完了状態を取得
+---
+
+## <a name="Property-StatustGetValid">初期化完了状態を取得
 ### 関数（動的）  
 ````
 bool StatustGetValid()
@@ -19,7 +21,30 @@ false ... 初期化未了 / 初期化異常終了
   
 同種のプロパティに「StatusIsValid」がありますが、このプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
 
-***
+<br>
+
+---
+
+## <a name="Property-StatustGetValid">初期化完了状態を取得
+### 関数（動的）  
+````
+bool StatustGetValid()
+````
+
+### 引数  
+
+### 返値  
+true ... 初期化正常終了  
+false ... 初期化未了 / 初期化異常終了
+
+### 解説  
+アニメーションオブジェクトが「Start」関数の処理を正常に終了しているかを取得します。  
+  
+同種のプロパティに「StatusIsValid」がありますが、このプロパティは使用しないでください（内部処理用なので、仕様が予告なく変更されることがあります）。
+
+<br>
+
+---
 
 ## <a name="Function-RefreshCancelTransform">Transformリフレッシュの抑止
 ### 関数（動的）  
@@ -63,7 +88,9 @@ flagPosition・flagRotation・flagScalingにはそれぞれ下記の指定を行
 - true : アニメーション変更時でも、値のリフレッシュを行わない（値を保持します）。
 - false : アニメーション変更時は、値のリフレッシュを行う。
 
-***
+<br>
+
+---
 
 ## <a name="Function-InstanceGet">インスタンスの取得
 ### 関数（動的）  
@@ -91,7 +118,9 @@ null ... インスタンスがない / 失敗（エラー）
 - 指定したパーツがインスタンスアニメーションの実体を持っていない。  
 ※SpriteStudio6上で存在しないアニメーションをインスタンスとして呼び出していたり・Unity上で何らかの理由でインスタンスアニメーションオブジェクトを消去していたりしないかをチェックしてください。
 
-***
+<br>
+
+---
 
 ## <a name="Function-InstanceChange">インスタンスの変更
 ### 関数（動的）  
@@ -132,7 +161,9 @@ sourceで与えられたGameObject（Prefab）はinstantiate（複製か展開�
 - 新しく設定されたインスタンスアニメーションと親のアニメーションとの間でフレームレート（FPS）が異なっている場合でも、親のアニメーションのフレームレートに強制的にあわせられます。
 - インスタンスパーツが持っているアニメーションデータの再生情報で正しく再生されるためには、新しく設定したアニメーションオブジェクトは元のインスタンスアニメーションと最低限互換の実装である必要があります（この場合の互換は「同じ数のアニメーションが、同じ順序で並んでいる」「アニメーションで指定している再生フレーム区間が正しく搭載されている」という意味です）。
 
-***
+<br>
+
+---
 
 ## <a name="Function-AnimationChangeInstance">インスタンスの再生アニメーションの変更
 ### 関数（動的）  
@@ -219,7 +250,9 @@ timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRa
 ただし、「同じトラックで直前に再生した時の設定のまま」という指定は存在しない（使用できない）ので注意してください。  
 唯一の例外は、アニメーションの有効期間（ignoreAttribute）だけを変える場合で、その場合にはアニメーションの指定をなし（「nameAnimation=nullもしくは空文字列」か「indexAnimation=-1」）にすることで可能になります。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-AdditionalColorCreate">動的カラーパラメータ作成
 ### 関数（動的）  
@@ -248,7 +281,9 @@ null ... 失敗（エラー）
 本関数は、すでに割り当たった動的カラーパラメータがある場合、実体の再生成を行いません（先着優先です）。  
 実体を再生成する場合、一度AdditionalColorReleaseで現在割り当たっている動的カラーパラメータの実体を削除してから本関数を使用してください。  
 
-***
+<br>
+
+---
 
 ## <a name="Function-AdditionalColorRelease">動的カラーパラメータ解放
 ### 関数（動的）  
@@ -268,7 +303,9 @@ void AdditionalColorRelease()
   
 動的パーツカラーの使用が終わった時点で、本関数を使用して動的カラーパラメータを廃棄しないと、動的カラーパラメータがメモリリークする可能性が高いので注意してください。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-DataAnimation">静的アニメーションデータ（Read-Only）
 ### 変数（動的）  
@@ -289,7 +326,9 @@ SS6PUのアニメーションオブジェクトがアニメーションを再生
 本変数から取得した静的アニメーションデータは、[Script_SpriteStudio6_DataAnimationクラスの公開機能関数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88DataAnimation%EF%BC%89)を使って、内部に格納されている情報を取得することができます。
 静的アニメーションデータに直接アクセスする機会は少ないと思われますが、所持している一部情報群にはアプリケーションを開発する上で有益なものがありますので、（Script_SpriteStudio6_DataAnimationクラスは）それに絞って機能公開しています。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-FlagPlanarization">平面化描画指定
 ### 変数（動的）  
@@ -332,7 +371,9 @@ SpriteStudio6上で、下記のような場合に「アニメーションが厚�
 
 本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/50)にも類似解説がございます。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-OrderInLayer">描画順強制指定
 ### 変数（動的）  
@@ -357,3 +398,6 @@ SS6PUのアニメーションオブジェクトが持つMeshRenderer.sortingOrde
 ※ただし、アニメーションオブジェクトからの[各種コールバック](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%EF%BC%89)の受領関数内での変更は推奨しません（動作が不安定になり、前後の処理フレームでの動作が不定になる場合があります）。  
   
 本件は、[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/54)にも類似・追加解説がございます。
+
+<br>
+

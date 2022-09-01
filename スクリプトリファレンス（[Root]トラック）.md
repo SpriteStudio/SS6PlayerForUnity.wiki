@@ -4,7 +4,7 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-## <a name="Function-StatusGetPlay">再生状態を取得
+## <a name="Property-StatusGetPlay">再生状態を取得
 ### 関数（動的）  
 ````
 bool StatusGetPlay(int indexTrack)
@@ -30,7 +30,7 @@ indexTrackに「-1」を指定すると、アニメーションオブジェク�
 
 ---
 
-## <a name="Function-StatusGetPause">一時停止状態を取得
+## <a name="Property-StatusGetPause">一時停止状態を取得
 ### 関数（動的）  
 ````
 bool StatusGetPause(int indexTrack)
