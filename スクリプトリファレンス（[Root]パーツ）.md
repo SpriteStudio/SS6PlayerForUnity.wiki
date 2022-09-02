@@ -24,7 +24,6 @@ int CountGetParts()
 ---
 
 ## <a name="Function-IDGetParts">パーツIDの取得
-
 ### 関数（動的）  
 ````
 int IDGetParts(string name)
@@ -51,7 +50,6 @@ int IDGetParts(string name)
 ---
 
 ## <a name="Function-HideSet">パーツの強制非表示設定
-
 ### 関数（動的）  
 ````
 bool HideSet(
@@ -93,7 +91,6 @@ flagSwitchは「trueで強制的に非表示」「falseでアニメーション�
 ---
 
 ## <a name="Function-ColliderSetInterlockHide">パーツが持つ当たり判定の非表示同期設定 （Ver.2.0以降）
-
 ### 関数（動的）  
 ````
 bool ColliderSetInterlockHide(
@@ -203,7 +200,6 @@ SpriteStudio6ではカラーラベルの不透明度（A）成分を指定する
 ---
 
 ## <a name="Function-FlipSetParts">パーツの反転状態の設定 （Ver.2.0以降）
-
 ### 関数（動的）  
 ````
 bool FlipSetParts(
@@ -249,7 +245,6 @@ flagFlipImageYは、trueで「パーツの画像（図柄のマッピング状�
 ---
 
 ## <a name="Function-RootGetHighest">最親Rootの取得
-
 ### 関数（動的）  
 ````
 Script_SpriteStudio6_Root RootGetHighest()
@@ -269,7 +264,6 @@ null ... エラー / 自身が最親
 ---
 
 ## <a name="Function-Parts-RootGet">アニメーション制御クラスの取得
-
 ### 関数（静的）  
 ````
 Class: Parts

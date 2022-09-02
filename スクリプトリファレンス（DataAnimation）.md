@@ -2,7 +2,9 @@ SS6Player for Unity（以降「SS6PU」）の静的アニメーションデー�
   
 本クラスについては、下記に記載してある公開機能以外は原則アプリケーションからアクセスしないでください（動作や今後の互換性などの一切の保障をいたしません）。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-Version">バージョン情報（Read-Only）
 ### 変数（動的）  
@@ -19,7 +21,9 @@ SS6PUの静的アニメーション情報のインポート時のデータバー
   
 本バージョンが、現在（Unityのプロジェクト中に格納されている）SS6PUで再生できるかどうかを判定するには、「KindVersion.SUPPORT_EARLIEST ≦ 本値 ≦ KindVersion.SUPPORT_LATEST」で判定することができますが、もし判定しなくてはならない場合（直値で判定しないで）VersionCheckRuntime関数がtrueを返すかで判定してください。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-CatalogParts">パーツカタログ（Read-Only）
 ### 変数（動的）  
@@ -48,7 +52,9 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 
 ※上記の「リスト」は「列記」の意味で使用されています。C#のジェネリックlistクラスの意味ではありませんので、混同しないようにお願いいたします（実装は静的配列になっています）。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-TableAnimation">アニメーション情報（Read-Only）
 ### 変数（動的）  
@@ -84,7 +90,9 @@ TableAnimationの配列添字はアニメーションの番号（インデック
 - FrameGetLabel : ラベルに対応したフレーム番号です。
 引数はラベルのインデックスです。
 
-***
+<br>
+
+---
 
 ## <a name="Variable-TableAnimationPartsSetup">セットアップアニメーション情報（Read-Only）
 ### 変数（動的）  
@@ -113,3 +121,6 @@ SS6PUでは、この情報をアニメーションオブジェクトが実体化
 1. 「IsUserData」プロパティがtrueの場合に、UserDataメンバ変数が有効な内容となっており、通常のユーザーデータの内容を取得する時と同じ方法で各項目の内容を取得できます。
 
 本項目については[こちら（Issue内）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/35)にも詳細・追加説明があります。
+
+<br>
+

@@ -1,6 +1,8 @@
 SS6Player for Unity（以降「SS6PU」）のライブラリ部（Library_SpriteStudio6）内の動的パーツカラー制御機能群のスクリプトリファレンスです。
 
-***
+<br>
+
+---
 
 ## <a name="Function-Lib-AdditionalColor-SetOverall">合成色の設定（均一色指定型）
 ### 関数（動的）  
@@ -32,7 +34,9 @@ operationBlendには下記を設定可能です。
   
 colorにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。
 
-***
+<br>
+
+---
 
 ## <a name="Function-Lib-AdditionalColor-SetVertex">合成色の設定（各4頂点指定型）
 ### 関数（動的）  
@@ -74,7 +78,9 @@ operationBlendには下記を設定可能です。
   
 colorLU・colorRU・colorRD・colorLDにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]を与えると、各頂点に動的パーツカラーを一切かけない（何も影響させない・アニメーションデータも無視する）状態にすることができます。  
 
-***
+<br>
+
+---
 
 ## <a name="Variable-Lib-AdditionalColor-ColorClear">描画順強制指定
 ### 変数（動的）  
@@ -95,3 +101,6 @@ Color32[] ColorClear
 - MUL : 乗算
 
 ※「MASK_PRE」「MASK」「MUL_NA」「SCR」「EXC」「INV」は設定しないで下さい（配列外参照例外が出ます）。  
+
+<br>
+

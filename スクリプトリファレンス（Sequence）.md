@@ -1,4 +1,4 @@
-SS6Player for Unity（以降「SS6PU」）のシーケンス制御用クラス（Script_SpriteStudio6_Sequence）のアニメーション管理関係の機能群のスクリプトリファレンスです。  
+SS6Player for Unity（以降「SS6PU」）のシーケンス制御用クラス（Script_SpriteStudio6_Sequence）の機能群のスクリプトリファレンスです。  
 シーケンス制御はVer.1.x系では実装されておりません（Ver.2.0以降）。  
 
 <br>
@@ -50,7 +50,6 @@ int CountGetPack()
 ---
 
 ## <a name="Function-IndexGetPack">シーケンスパック番号の取得
-
 ### 関数（動的）  
 ````
 int IndexGetPack(string name)
@@ -79,7 +78,6 @@ nameはシーケンスパックの名前で、通常は（インポートしたs
 ---
 
 ## <a name="Function-PackSet">シーケンスパックの設定
-
 ### 関数（動的）  
 ````
 bool PackSet(int index)
@@ -103,7 +101,6 @@ false ... 失敗（エラー）
 ---
 
 ## <a name="Function-PackSetNoUse">シーケンスパックの未使用化
-
 ### 関数（動的）  
 ````
 bool PackSetNoUse()
@@ -125,7 +122,6 @@ false ... 失敗（エラー）
 ---
 
 ## <a name="Function-CountGetSequence">シーケンス数の取得
-
 ### 関数（動的）  
 ````
 int CountGetSequence()
@@ -146,7 +142,6 @@ int CountGetSequence()
 ---
 
 ## <a name="Function-IndexGetSequence">シーケンス番号の取得
-
 ### 関数（動的）  
 ````
 int IndexGetSequence(string name)
@@ -174,7 +169,6 @@ nameはシーケンスの名前で、通常は（インポートしたsspjの中
 ---
 
 ## <a name="Function-SequenceSet">シーケンスの設定
-
 ### 関数（動的）  
 インデックス指定版
 ````
@@ -213,7 +207,6 @@ false ... 失敗（エラー）
 ---
 
 ## <a name="Function-CountGetStep">ステップ数の取得
-
 ### 関数（動的）  
 ````
 public int CountGetStep()
@@ -233,7 +226,6 @@ public int CountGetStep()
 ---
 
 ## <a name="Function-Play">シーケンスの再生
-
 ### 関数（動的）  
 ````
 bool Play(
@@ -265,7 +257,6 @@ float.NaNを与えた場合、同じシーケンスオブジェクトで前回�
 ---
 
 ## <a name="Function-Stop">シーケンスの再生停止
-
 ### 関数（動的）  
 ````
 void Stop(
@@ -297,7 +288,6 @@ falseで現在のフレーム位置で停止します。
 ---
 
 ## <a name="Function-PauseSet">シーケンスの再生の一時停止設定
-
 ### 関数（動的）  
 ````
 bool PauseSet(bool flagSwitch)
@@ -320,7 +310,6 @@ flagSwitchは、trueで一時停止・falseで一時停止解除（再生再開�
 ---
 
 ## <a name="Function-StepSet">ステップの強制設定
-
 ### 関数（動的）  
 ````
 bool StepSet(int step)
@@ -344,7 +333,6 @@ stepは、移動するステップ番号を指定します。
 ---
 
 ## <a name="Function-CursorSet">再生カーソルの移動
-
 ### 関数（動的）  
 ````
 bool CursorSet(
@@ -379,7 +367,6 @@ trueの設定は、その処理時間の軽減（と使用メモリの軽減）�
 # <a name="Function-CommandsCallBack">コールバック
 
 ## <a name="Property-FunctionTimeElapse">時間経過管理関数定義
-
 ### プロパティ（動的）  
 ````
 Library_SpriteStudio6.CallBack.FunctionTimeElapseSequence FunctionTimeElapse
@@ -410,7 +397,6 @@ nullに設定すると、初期状態に戻し・その場合の経過時間は�
 ---
 
 ## <a name="Variable-FunctionPlayEnd">再生終了検知
-
 ### 変数（動的）  
 ````
 Library_SpriteStudio6.CallBack.FunctionPlayEndSequence FunctionPlayEnd
@@ -442,8 +428,9 @@ nullを設定するとコールバックは発行されません。
 
 ---
 
-## <a name="Variable-FunctionTimeline">Timeline制御コールバック
+# <a name="Function-CommandsCallBack">コールバック
 
+## <a name="Variable-FunctionTimeline">Timeline制御コールバック
 ### 変数（動的）  
 ````
 Library_SpriteStudio6.CallBack.FunctionTimelineSequence FunctionTimeline
@@ -489,7 +476,6 @@ situationによって呼び出された状況を把握することができま�
 # <a name="Function-CommandsUtility">ユーティリティ
 
 ## <a name="Function-TimeGetDurationSequence">シーケンスの再生時間の取得
-
 ### 関数（動的）  
 ````
 float TimeGetDurationSequence(
@@ -521,7 +507,6 @@ falseで、実際の再生時間を返しますが、末尾でループする設
 ---
 
 ## <a name="Function-TimeGetDurationStep">ステップの再生時間の取得
-
 ### 関数（動的）  
 ````
 float TimeGetDurationStep(ref Library_SpriteStudio6.Data.Sequence.Data.Step dataStep)
@@ -546,7 +531,6 @@ datraStepは個別のステップ（再生コマンド）の実体です。
 ---
 
 ## <a name="Function-SequenceGet">シーケンス制御クラスの取得
-
 ### 関数（静的）  
 ````
 Script_SpriteStudio6_Sequence SequenceGet(
@@ -572,6 +556,62 @@ gameObjectを起点に子のGameObjectを走査して、最初に発見された
 また、gameObjectの直下（直子）にあるGameObject群までは「最初に発見された＝最も浅い階層にある」ということが保証されますが、孫以上の階層になった場合、「最初に発見された＝最も浅い階層にある」ということが保証されなくなります。  
   
 flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず、直子のGameObject群から走査を開始します。
+
+<br>
+
+---
+
+# <a name="Function-CommandsMisc">その他機能群
+
+## <a name="Variable-FlagHideForce">強制非表示指定
+### 変数（動的）  
+````
+bool FlagHideForce
+````
+
+### 値  
+true ... 強制的に非表示にする  
+false ... 強制非表示を解除する（データに従う）
+
+### 解説  
+[アニメーションの同名の変数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89#Variable-FlagHideForce)と同じ機能です。  
+シーケンスは各ステップの内容によってアニメーションを表示するための実体が交換（破棄・生成）が行われる動作ですが、本変数の設定は交換された実体にも都度反映されます。  
+
+<br>
+
+---
+
+## <a name="Variable-FlagPlanarization">平面化描画指定
+### 変数（動的）  
+````
+bool FlagPlanarization
+````
+
+### 値  
+true ... 平面化描画を行う  
+false ... 平面化描画を行わない（データに従う）
+
+### 解説  
+[アニメーションの同名の変数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89#Variable-FlagPlanarization)と同じ機能です。  
+シーケンスは各ステップの内容によってアニメーションを表示するための実体が交換（破棄・生成）が行われる動作ですが、本変数の設定は交換された実体にも都度反映されます。  
+
+<br>
+
+---
+
+## <a name="Variable-FlagColliderInterlockHideForce">衝突判定と非表示状態との強制連動指定
+### 変数（動的）  
+````
+bool FlagColliderInterlockHideForce
+````
+
+### 値  
+true ... 強制的に非表示と連動する  
+false ... 非表示と連動しない（常に衝突判定を行う）
+
+### 解説  
+[アニメーションの同名の変数](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%EF%BC%88%5BRoot%5D%E3%81%9D%E3%81%AE%E4%BB%96%EF%BC%89#Variable-FlagColliderInterlockHideForce)と同じ機能です。  
+シーケンスは各ステップの内容によってアニメーションを表示するための実体が交換（破棄・生成）が行われる動作ですが、本変数の設定は交換された実体にも都度反映されます。  
 
 <br>
 
