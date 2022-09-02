@@ -125,7 +125,7 @@ UnityEngine.Material MaterialReplaceAnimation(
         Library_SpriteStudio6.KindMasking masking,
         string nameShader,
         UnityEngine.Material material,
-        bool flagGlobal = false
+        bool flagGlobal=false
     )
 ````
 
@@ -238,7 +238,7 @@ UnityEngine.Shader ShaderSetStandardEffect(
         UnityEngine.Shader shader,
         Library_SpriteStudio6.CallBack.FunctionMaterialSetUp functionMaterialSetUp,
         bool flagReplaceMaterialCache,
-        bool flagGlobal = false
+        bool flagGlobal=false
     )
 ````
 
@@ -267,7 +267,7 @@ SS6PUが持っているエフェクト描画用（のマテリアルに割り当
 UnityEngine.Shader ShaderSetStandardStencil(
         UnityEngine.Shader shader,
         bool flagReplaceMaterialCache,
-        bool flagGlobal = false
+        bool flagGlobal=false
     )
 ````
 
