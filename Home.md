@@ -21,6 +21,8 @@ Ver.2.0以降のバージョンは、シーケンス機能及びカスタムシ�
 また、各種機能を操作する際のクラス・関数なども一部削除・新規作成・変更されております（プログラム面でも互換性が失われております）。  
 ご注意ください。
 
+<br>
+
 ## プレイヤーの対応バージョンについて  
 
 SS6Player for Unityは、各バージョンによって対応しているSpriteStudio6・及びUnityのバージョンが異なっています。  
@@ -31,18 +33,26 @@ SS6Player for Unityは、各バージョンによって対応しているSpriteS
 - [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_continuous_play/) 
 - [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_chara_action/)
 
+<br>
+
 ## <a name="Process-To-Import">データのインポート手順
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
+
+<br>
 
 ## <a name="Process-To-Play">アニメーションの再生
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F)
 
 [スクリプトの解説はこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
+<br>
+
 ## <a name="sample">サンプルプログラム
 [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。 
 
 ※Ver.2.0以前は（Unityプロジェクト内の）「SpriteStudio6Sample」というアセットフォルダにサンプルが格納されていましたが、Ver.2.1以降は「SpriteStudio6/Sample」の下に移動しております。ご注意ください。  
+
+<br>
 
 ## <a name="branch">各ブランチの違い
 SS6PUは現在3つのブランチを持っています。
@@ -57,6 +67,8 @@ SS6PUは現在3つのブランチを持っています。
 サンプルコードを集めたブランチです（SS6PU本体はdevelopブランチと同じバージョンが反映されていますので、違いはサンプルの有無となります）。
 
 状況に応じて、必要とするブランチを使い分けていただくことが可能です。
+
+<br>
 
 ## ご注意・プレイヤーの制限
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
@@ -81,6 +93,8 @@ SpriteStudio6上で、SS6Player for Unityで使用可能なアトリビュート
 Unity-Native](
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 使用できないアトリビュートについてはインポート時に警告を出して無視されます。  
+
+<br>
 
 ## <a name="inquiry">お問い合わせ
 
