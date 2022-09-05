@@ -10,7 +10,7 @@ Copyright © CRI Middleware Co., Ltd.
 
 ## はじめに
 
-本ソフトウェアは OPTPiX SpriteStudio 6 で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
+本ソフトウェアは OPTPiX SpriteStudio で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6, 7用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
 
 ※Ver.2.x系は、Ver.1.xまでにインポートしたデータとは互換性がありませんので、ご注意ください（データは再インポートが必要になります）。また、スクリプトについても一部互換性がなくなっております。  
