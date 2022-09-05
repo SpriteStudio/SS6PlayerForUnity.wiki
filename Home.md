@@ -11,7 +11,7 @@ Copyright © CRI Middleware Co., Ltd.
 ## はじめに
 
 本ソフトウェアは OPTPiX SpriteStudio 6 で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
-OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
+OPTPiX SpriteStudio 6, 7用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
 
 ※Ver.2.x系は、Ver.1.xまでにインポートしたデータとは互換性がありませんので、ご注意ください（データは再インポートが必要になります）。また、スクリプトについても一部互換性がなくなっております。  
 
@@ -25,13 +25,13 @@ Ver.2.0以降のバージョンは、シーケンス機能及びカスタムシ�
 
 ## プレイヤーの対応バージョンについて  
 
-SS6Player for Unityは、各バージョンによって対応しているSpriteStudio6・及びUnityのバージョンが異なっています。  
+SS6Player for Unityは、各バージョンによって対応している SpriteStudio 及び Unity のバージョンが異なっています。  
 詳細は、[こちら（対応バージョン一覧）](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)を参照ください。  
 
 ## <a name="StartUp">初めての方
-- [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity/)
-- [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_continuous_play/) 
-- [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity_chara_action/)
+- [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity/)
+- [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity_continuous_play/) 
+- [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity_chara_action/)
 
 <br>
 
@@ -119,8 +119,8 @@ Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
-  - ウェブテクノロジの専用メールアドレス `SpriteStudioTechSupport@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:SpriteStudioTechSupport@webtech.co.jp?subject=[SS6PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+  - OPTPiX専用メールアドレス `OPTPiX-TechSupport@cri-mw.co.jp` に添付して送付してください。  
+ - <a href="mailto:OPTPiX-TechSupport@cri-mw.co.jp?subject=[SS6PlayerForUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
@@ -135,5 +135,5 @@ Copyright © CRI Middleware Co., Ltd.
 
 =========================================================
 
-* SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
+* SpriteStudio, Web Technologyは、株式会社ＣＲＩ・ミドルウェアの登録商標です。
 * その他の商品名は各社の登録商標または商標です。
