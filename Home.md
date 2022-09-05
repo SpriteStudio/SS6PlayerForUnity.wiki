@@ -13,12 +13,7 @@ Copyright © CRI Middleware Co., Ltd.
 本ソフトウェアは OPTPiX SpriteStudio 6 で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)を使用してください。  
 
-※Ver.2.0は、Ver.1.1.xまでにインポートしたデータと互換性がありませんので、ご注意ください（データは再インポートが必要になります）。また、スクリプトなどについても一部互換性がなくなっております。  
-
-- Ver.2.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/81)。（Ver.2.0.x更新履歴） 
-- Ver.1.1.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)。（Ver.1.1.x更新履歴）  
-- Ver.1.0.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)。（Ver.1.0.x更新履歴）  
-- Ver.0.9.xへ更新する際の注意点は[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)。（Ver.0.9.0更新履歴）  
+※Ver.2.x系は、Ver.1.xまでにインポートしたデータとは互換性がありませんので、ご注意ください（データは再インポートが必要になります）。また、スクリプトについても一部互換性がなくなっております。  
 
 ## （重要）Ver.2.0.0 に更新される際の注意点  
 Ver.2.0.xはシーケンス機能及びカスタムシェーダ機能への対応の関係から、**Ver.1.1.x系とはデータが異なっております。**  
@@ -30,43 +25,10 @@ Ver.2.0.xはシーケンス機能及びカスタムシェーダ機能への対�
 Ver.1.1.9から（Unity2018.3で正式実装された）新形式のプレハブ出力に対応しました。  
 ただし、ご使用のUnityのバージョンによっての注意点がありますので、必ず[こちら](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/68)をご通読いただき、お手元のプロジェクト等への影響などのご検討後に更新をご判断ください。
 
-
-## （重要）Ver.1.0.xからVer.1.1.0へ更新される際の注意点  
-Ver.1.1.0はデフォーム機能の対応などの関係から、Ver.1.0.x系とはデータが異なっております。
-そのため、Ver.1.0.x系でインポートしたデータも、Ver.1.1.0では再インポートする必要があります。[詳細](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/57)
-
-特に開発中や運用中のプロジェクト等で、Ver.1.1.0への更新される際には、ご注意くださいますようお願い申し上げます。
-
-
-## （重要・更新）Ver.1.0.23以前をご使用の方への注意点  
-以前から本項にてアナウンスしておりました通り、SS6Player for Unity Ver.1.1.0のリリースをもちまして、Ver.1.0.23以前の旧シェーダ群を廃止・消去いたしました。
-  
-特に開発中や運用中のプロジェクト等で、Ver.1.0.23以前から（Ver.1.0.26以降のバージョンを経由しないで直接）Ver.1.1.0への更新される際には、ご注意くださいますようお願い申し上げます。
-
-
 ## プレイヤーの対応バージョンについて  
-  
-[対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)
 
-- SS6PlayerForUnity Ver2.0 Beta 以降 : [バージョン履歴詳細（Ver2.0.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/81)
-  - Unity 2019.4 (LTS) 以降
-  - SpriteStudio 6.5 / 6.6.2  
-
-- SS6PlayerForUnity Ver1.1.19以降 : [バージョン履歴詳細（Ver1.1.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)
-  - Unity 2017.3.0 以降
-  - SpriteStudio 6.3.0  
-
-- SS6PlayerForUnity Ver1.1.x : [バージョン履歴詳細（Ver1.1.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/53)
-  - Unity 2017.3.0 以降
-  - SpriteStudio 6.2.0  
-
-- SS6PlayerForUnity Ver1.0.x : [バージョン履歴詳細（Ver1.0.x）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/13)
-  - Unity 2017.1.0 以降（「Nintendo Switch」環境はUnity5.6以降）   
-  - SpriteStudio 6.0.0  
-
-- SS6PlayerForUnity Ver0.8.0～0.9.5 : [バージョン履歴詳細（Ver0.8.0～Ver1.0.0）](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/6)
-  - Unity 2017.1.0 以降（「Nintendo Switch」環境はUnity5.6以降）   
-  - SpriteStudio 6.0.0  
+SS6Player for Unityは、各バージョンによって対応しているSpriteStudio6・及びUnityのバージョンが異なっています。  
+詳細は、[こちら（対応バージョン一覧）](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)を参照ください。  
 
 ## <a name="StartUp">初めての方
 - [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unity/)
@@ -82,7 +44,9 @@ Ver.1.1.0はデフォーム機能の対応などの関係から、Ver.1.0.x系�
 [スクリプトの解説はこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ## <a name="sample">サンプルプログラム
-[sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。  
+[sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。 
+
+※Ver.2.0以前は（Unityプロジェクト内の）「SpriteStudio6Sample」というアセットフォルダにサンプルが格納されていましたが、Ver.2.1以降は「SpriteStudio6/Sample」の下に移動しております。ご注意ください。  
 
 ## <a name="branch">各ブランチの違い
 SS6PUは現在3つのブランチを持っています。
