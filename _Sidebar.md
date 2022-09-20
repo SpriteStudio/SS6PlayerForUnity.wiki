@@ -41,7 +41,7 @@
 - [Unity-UI変換の注意点について](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-UI)
 
 ### ダウンロード
-- [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v2.0.6.unitypackage?raw=true)
+- [安定版](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/SS6PlayerForUnity_v2.1.8.unitypackage?raw=true)
 - [最新の開発版](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/develop.zip)
 - [サンプルプロジェクト](https://github.com/SpriteStudio/SS6PlayerForUnity/archive/sampledevelop.zip)
 - [過去のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnity/releases)
