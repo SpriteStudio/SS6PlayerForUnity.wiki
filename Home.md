@@ -1,6 +1,6 @@
 =========================================================
 
-# SS6Player For Unity v2.0.6 : master
+# SS6Player For Unity v2.1.8 : master
 
 ## SS6Player For Unity v2.1.8 : develop / sampledevelop
 
