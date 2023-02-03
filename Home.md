@@ -14,7 +14,7 @@ Copyright © CRI Middleware Co., Ltd.
 本ソフトウェアは OPTPiX SpriteStudio で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6, 7用です。OPTPiX SpriteStudio 5を使用する場合は [SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki) を使用してください。  
 
-### （重要）Ver.2.0以降に更新される際の注意点  
+### （重要）Ver.2.1.21とVer.2.2.0の違いについての注意点  
 Ver.2.2.0は、**Ver.2.1.xとはUnity-Nativeモードのデータとクラスの実装に互換性がありません**ので、ご注意ください。  
 Unity-Nativeモードにおける細かな動作が異なる以外は、Ver.2.1.21と機能自体は同じです（SS6Playerモード・Unity-UIモードで使用する分には、相互に互換性があります。互換性がないのはUnity-Nativeモードのみです）。  
 そのため、**Ver.2.2.0ではUnity-Nativeモードで過去にインポートしたデータは再インポートが必要です。**  
