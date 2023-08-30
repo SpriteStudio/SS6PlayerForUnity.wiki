@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-## <a name="Function-CountGetParts">アニメーション番号の取得
+<a id="Function-CountGetParts"></a>
+
+## アニメーション番号の取得
 ### 関数（動的）  
 ````
 int CountGetParts()
@@ -23,7 +25,9 @@ int CountGetParts()
 
 ---
 
-## <a name="Function-IDGetParts">パーツIDの取得
+<a id="Function-IDGetParts"></a>
+
+## パーツIDの取得
 ### 関数（動的）  
 ````
 int IDGetParts(string name)
@@ -49,7 +53,9 @@ int IDGetParts(string name)
 
 ---
 
-## <a name="Function-HideSet">パーツの強制非表示設定
+<a id="Function-HideSet"></a>
+
+## パーツの強制非表示設定
 ### 関数（動的）  
 ````
 bool HideSet(
@@ -90,7 +96,9 @@ flagSwitchは「trueで強制的に非表示」「falseでアニメーション�
 
 ---
 
-## <a name="Function-ColliderSetInterlockHide">パーツが持つ当たり判定の非表示同期設定 （Ver.2.0以降）
+<a id="Function-ColliderSetInterlockHide"></a>
+
+## パーツが持つ当たり判定の非表示同期設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 bool ColliderSetInterlockHide(
@@ -131,7 +139,9 @@ flagSwitchは、trueで「パーツの非表示状態なら当たり判定も無
 
 ---
 
-## <a name="Function-FormGetColorLabel">パーツのカラーラベル種別の取得
+<a id="Function-FormGetColorLabel"></a>
+
+## パーツのカラーラベル種別の取得
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel(
@@ -170,7 +180,9 @@ Library_SpriteStudio6.Data.Parts.Animation.ColorLabel.KindForm FormGetColorLabel
 
 ---
 
-## <a name="Function-ColorGetColorLabel">パーツのカラーラベル色の取得
+<a id="Function-ColorGetColorLabel"></a>
+
+## パーツのカラーラベル色の取得
 ### 関数（動的）  
 ````
 UnityEngine.Color ColorGetColorLabel(
@@ -199,7 +211,9 @@ SpriteStudio6ではカラーラベルの不透明度（A）成分を指定する
 
 ---
 
-## <a name="Function-FlipSetParts">パーツの反転状態の設定 （Ver.2.0以降）
+<a id="Function-FlipSetParts"></a>
+
+## パーツの反転状態の設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 bool FlipSetParts(
@@ -244,7 +258,9 @@ flagFlipImageYは、trueで「パーツの画像（図柄のマッピング状�
 
 ---
 
-## <a name="Function-RootGetHighest">最親Rootの取得
+<a id="Function-RootGetHighest"></a>
+
+## 最親Rootの取得
 ### 関数（動的）  
 ````
 Script_SpriteStudio6_Root RootGetHighest()
@@ -263,7 +279,9 @@ null ... エラー / 自身が最親
 
 ---
 
-## <a name="Function-Parts-RootGet">アニメーション制御クラスの取得
+<a id="Function-Parts-RootGet"></a>
+
+## アニメーション制御クラスの取得
 ### 関数（静的）  
 ````
 Class: Parts

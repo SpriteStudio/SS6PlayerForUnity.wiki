@@ -7,9 +7,13 @@ SS6Player for Unity（以降「SS6PU」）の複製描画（レプリケイト�
 
 ---
 
-# <a name="Function-CommandsPlay">再生関連
+<a id="Function-CommandsPlay"></a>
 
-## <a name="Function-OriginalSet">複製元の設定
+# 再生関連
+
+<a id="Function-OriginalSet"></a>
+
+## 複製元の設定
 
 ### 関数（動的）  
 ````
@@ -39,7 +43,9 @@ false ... 失敗（エラー）
 
 ---
 
-## <a name="Function-Stop">複製描画の停止
+<a id="Function-Stop"></a>
+
+## 複製描画の停止
 
 ### 関数（動的）  
 ````
@@ -59,9 +65,13 @@ void Stop()
 
 ---
 
-# <a name="Function-CommandsCallBack">コールバック
+<a id="Function-CommandsCallBack"></a>
 
-## <a name="Variable-FunctionTimeline">Timeline制御コールバック
+# コールバック
+
+<a id="Variable-FunctionTimeline"></a>
+
+## Timeline制御コールバック
 ### 変数（動的）  
 ````
 Library_SpriteStudio6.CallBack.FunctionTimelineReplicate FunctionTimeline
@@ -104,9 +114,13 @@ situationによって呼び出された状況を把握することができま�
 
 ---
 
-# <a name="Function-CommandsUtility">ユーティリティ
+<a id="Function-CommandsUtility"></a>
 
-## <a name="Function-ReplicateGet">複製描画制御クラスの取得
+# ユーティリティ
+
+<a id="Function-ReplicateGet"></a>
+
+## 複製描画制御クラスの取得
 
 ### 関数（静的）  
 ````
@@ -137,9 +151,13 @@ flagApplySelfをfalseにすると、gameObject自身は走査対象に含まず�
 
 ---
 
-# <a name="Function-CommandsMisc">その他機能群
+<a id="Function-CommandsMisc"></a>
 
-## <a name="Variable-FlagHideForce">強制非表示指定
+# その他機能群
+
+<a id="Variable-FlagHideForce"></a>
+
+## 強制非表示指定
 ### 変数（動的）  
 ````
 bool FlagHideForce

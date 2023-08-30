@@ -14,7 +14,10 @@ SS6PUの「Ver.1.x系」と「Ver.2.0以降」とでは、マテリアルの管�
 <br>
 
 ---
-## <a name="Function-TextureSetCellMap">セルマップに対応したテクスチャの変更 （Ver.2.0以降）
+
+<a id="Function-TextureSetCellMap"></a>
+
+## セルマップに対応したテクスチャの変更 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Texture TextureSetCellMap(
@@ -51,7 +54,9 @@ falseを設定すると「既存のマテリアルキャッシュ内のマテリ
 
 ---
 
-## <a name="Function-TableGetCellMap">セルマップテーブルの取得
+<a id="Function-TableGetCellMap"></a>
+
+## セルマップテーブルの取得
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Data.CellMap[] TableGetCellMap(
@@ -83,7 +88,9 @@ TableSetCellMap関数などを使用して変更した使用中のセルマッ�
 
 ---
 
-## <a name="Function-TableSetCellMap">セルマップテーブルの設定
+<a id="Function-TableSetCellMap"></a>
+
+## セルマップテーブルの設定
 ### 関数（動的）  
 ````
 bool TableSetCellMap(
@@ -116,7 +123,9 @@ false ... 失敗（エラー）
 
 ---
 
-## <a name="Function-CountGetCellMap">セルマップ数の取得
+<a id="Function-CountGetCellMap"></a>
+
+## セルマップ数の取得
 ### 関数（動的）  
 ````
 int CountGetCellMap(
@@ -140,7 +149,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 
 ---
 
-## <a name="Function-IndexGetCellMap">セルマップ番号の取得
+<a id="Function-IndexGetCellMap"></a>
+
+## セルマップ番号の取得
 ### 関数（動的）  
 ````
 int IndexGetCellMap(
@@ -166,7 +177,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 
 ---
 
-## <a name="Function-CellMapGet">セルマップの取得
+<a id="Function-CellMapGet"></a>
+
+## セルマップの取得
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Data.CellMap CellMapGet(
@@ -195,7 +208,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 
 ---
 
-## <a name="Function-CellMapSet">セルマップの設定
+<a id="Function-CellMapSet"></a>
+
+## セルマップの設定
 ### 関数（動的）  
 ````
 bool CellMapSet(
@@ -224,7 +239,9 @@ cellMapで指定される変更後のセルマップは、[TableSetCellMap関数
 
 ---
 
-## <a name="Function-TableCopyCellMapShallow">セルマップテーブルの複製（簡易）
+<a id="Function-TableCopyCellMapShallow"></a>
+
+## セルマップテーブルの複製（簡易）
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapShallow(
@@ -260,7 +277,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap)のflagIn
 
 ---
 
-## <a name="Function-TableCopyCellMapDeep">セルマップテーブルの複製（完全）
+<a id="Function-TableCopyCellMapDeep"></a>
+
+## セルマップテーブルの複製（完全）
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Data.CellMap[] TableCopyCellMapDeep(
@@ -289,7 +308,9 @@ null ... 失敗（エラー）
 
 ---
 
-## <a name="Function-CellChangeParts">パーツの参照セルの変更
+<a id="Function-CellChangeParts"></a>
+
+## パーツの参照セルの変更
 ### 関数（動的）  
 ````
 bool CellChangeParts(
@@ -343,7 +364,9 @@ AnimationPlay関数などで再生しているアニメーションが変更さ�
 
 ---
 
-## <a name="Function-Cell-TableCopyMapShallow">セルマップテーブルの複製（簡易）
+<a id="Function-Cell-TableCopyMapShallow"></a>
+
+## セルマップテーブルの複製（簡易）
 
 ### 関数（静的）  
 ````
@@ -370,7 +393,9 @@ Library_SpriteStudio6.Utility.Cell.TableCopyMapShallow関数のエリアスで�
 
 ---
 
-## <a name="Function-Cell-TableCopyMapDeep">セルマップテーブルの複製（完全）
+<a id="Function-Cell-TableCopyMapDeep"></a>
+
+## セルマップテーブルの複製（完全）
 
 ### 関数（静的）  
 ````
@@ -397,7 +422,9 @@ Library_SpriteStudio6.Utility.Cell.TableCopyMapDeep関数のエリアスです�
 
 ---
 
-## <a name="Function-Cell-MapCopyShallow">セルマップの複製（簡易）
+<a id="Function-Cell-MapCopyShallow"></a>
+
+## セルマップの複製（簡易）
 
 ### 関数（静的）  
 ````
@@ -424,7 +451,9 @@ Library_SpriteStudio6.Utility.Cell.MapCopyShallow関数のエリアスです。
 
 ---
 
-## <a name="Function-Cell-MapCopyDeep">セルマップの複製（完全）
+<a id="Function-Cell-MapCopyDeep"></a>
+
+## セルマップの複製（完全）
 
 ### 関数（静的）  
 ````
@@ -451,7 +480,9 @@ Library_SpriteStudio6.Utility.Cell.MapCopyDeep関数のエリアスです。
 
 ---
 
-## <a name="Function-Cell-CopyShallow">セルの複製（簡易）
+<a id="Function-Cell-CopyShallow"></a>
+
+## セルの複製（簡易）
 
 ### 関数（静的）  
 ````
@@ -511,7 +542,9 @@ cellMapOutputで指定されるセルマップのindexCellOutput番目（0オリ
 
 ---
 
-## <a name="Function-Cell-CopyDeep">セルの複製（完全）
+<a id="Function-Cell-CopyDeep"></a>
+
+## セルの複製（完全）
 
 ### 関数（静的）  
 ````

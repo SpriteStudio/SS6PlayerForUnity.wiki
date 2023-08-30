@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のライブラリ部（Library_Sprite
 
 ---
 
-## <a name="Function-Lib-AdditionalColor-SetOverall">合成色の設定（均一色指定型）
+<a id="Function-Lib-AdditionalColor-SetOverall"></a>
+
+## 合成色の設定（均一色指定型）
 ### 関数（動的）  
 ````
 void SetOverall(
@@ -38,7 +40,9 @@ colorにLibrary_SpriteStudio6.Color.AdditionalColor.ColorClear[operationBlend]�
 
 ---
 
-## <a name="Function-Lib-AdditionalColor-SetVertex">合成色の設定（各4頂点指定型）
+<a id="Function-Lib-AdditionalColor-SetVertex"></a>
+
+## 合成色の設定（各4頂点指定型）
 ### 関数（動的）  
 ````
 void SetVertex(
@@ -82,7 +86,9 @@ colorLU・colorRU・colorRD・colorLDにLibrary_SpriteStudio6.Color.AdditionalCo
 
 ---
 
-## <a name="Variable-Lib-AdditionalColor-ColorClear">描画順強制指定
+<a id="Variable-Lib-AdditionalColor-ColorClear"></a>
+
+## 描画順強制指定
 ### 変数（動的）  
 ````
 Color32[] ColorClear

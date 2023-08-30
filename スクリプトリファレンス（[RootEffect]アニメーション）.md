@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のエフェクト制御用クラス�
 
 ---
 
-## <a name="Function-AnimationPlay">アニメーション再生の開始
+<a id="Function-AnimationPlay"></a>
+
+## アニメーション再生の開始
 
 ### 関数（動的）  
 ````
@@ -42,7 +44,9 @@ framePerSecondは再生時の基準FPSを設定できますが、常に省略し
 
 ---
 
-## <a name="Function-AnimationStop">アニメーション再生の停止
+<a id="Function-AnimationStop"></a>
+
+## アニメーション再生の停止
 
 ### 関数（動的）  
 ````
@@ -68,7 +72,9 @@ flagJumpEndは、「true時はフレームを終端にジャンプさせる」�
 
 ---
 
-## <a name="Function-AnimationPause">アニメーション再生の一時停止
+<a id="Function-AnimationPause"></a>
+
+## アニメーション再生の一時停止
 
 ### 関数（動的）  
 ````

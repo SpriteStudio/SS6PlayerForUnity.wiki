@@ -6,7 +6,9 @@ SS6Player for Unity（以降「SS6PU」）の静的アニメーションデー�
 
 ---
 
-## <a name="Variable-Version">バージョン情報（Read-Only）
+<a id="Variable-Version"></a>
+
+## バージョン情報（Read-Only）
 ### 変数（動的）  
 ````
 Script_SpriteStudio6_DataAnimation.KindVersion Version
@@ -25,7 +27,9 @@ SS6PUの静的アニメーション情報のインポート時のデータバー
 
 ---
 
-## <a name="Variable-CatalogParts">パーツカタログ（Read-Only）
+<a id="Variable-CatalogParts"></a>
+
+## パーツカタログ（Read-Only）
 ### 変数（動的）  
 ````
 Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
@@ -56,7 +60,9 @@ Library_SpriteStudio6.Data.Parts.Animation.Catalog CatalogParts
 
 ---
 
-## <a name="Variable-TableAnimation">アニメーション情報（Read-Only）
+<a id="Variable-TableAnimation"></a>
+
+## アニメーション情報（Read-Only）
 ### 変数（動的）  
 ````
 Library_SpriteStudio6.Data.Animation[] TableAnimation
@@ -94,7 +100,9 @@ TableAnimationの配列添字はアニメーションの番号（インデック
 
 ---
 
-## <a name="Variable-TableAnimationPartsSetup">セットアップアニメーション情報（Read-Only）
+<a id="Variable-TableAnimationPartsSetup"></a>
+
+## セットアップアニメーション情報（Read-Only）
 ### 変数（動的）  
 ````
 DataSetup[] TableAnimationPartsSetup

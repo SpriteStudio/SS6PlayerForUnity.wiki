@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のエフェクト制御用クラス�
 
 ---
 
-## <a name="Variable-FlagHideForce">強制非表示指定
+<a id="Variable-FlagHideForce"></a>
+
+## 強制非表示指定
 ### 変数（動的）  
 ````
 bool FlagHideForce
@@ -20,7 +22,9 @@ false ... 強制非表示を解除する（データに従う）
 
 ---
 
-## <a name="Function-RootGetEffect">エフェクト制御クラスの取得
+<a id="Function-RootGetEffect"></a>
+
+## エフェクト制御クラスの取得
 ### 関数（静的）  
 ````
 Script_SpriteStudio6_RootEffect RootGetEffect(

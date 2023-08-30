@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-## <a name="Function-CountGetAnimation">アニメーション数の取得
+<a id="Function-CountGetAnimation"></a>
+
+## アニメーション数の取得
 ### 関数（動的）  
 ````
 int CountGetAnimation()
@@ -23,7 +25,9 @@ int CountGetAnimation()
 
 ---
 
-## <a name="Function-IndexGetAnimation">アニメーション番号の取得
+<a id="Function-IndexGetAnimation"></a>
+
+## アニメーション番号の取得
 
 ### 関数（動的）  
 ````
@@ -50,7 +54,9 @@ int IndexGetAnimation(string name)
 
 ---
 
-## <a name="Function-AnimationPlay">アニメーション再生の開始
+<a id="Function-AnimationPlay"></a>
+
+## アニメーション再生の開始
 
 ### 関数（動的）  
 ````
@@ -118,7 +124,9 @@ framePerSecondは再生時の基準FPSを設定できますが、常に省略し
 
 ---
 
-## <a name="Function-AnimationStop">アニメーション再生の停止
+<a id="Function-AnimationStop"></a>
+
+## アニメーション再生の停止
 
 ※本関数は、Ver.1.0.0から引数の内容が変更になっていますので、注意してください（下記解説はVer.1.0.0以降のものです）。
 
@@ -164,7 +172,9 @@ flagEngageTransitionは、「トランジションを行っていた場合に、
 
 ---
 
-## <a name="Function-AnimationPause">アニメーション再生の一時停止
+<a id="Function-AnimationPause"></a>
+
+## アニメーション再生の一時停止
 
 ### 関数（動的）  
 ````

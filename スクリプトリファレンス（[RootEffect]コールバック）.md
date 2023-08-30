@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のエフェクト制御用クラス�
 
 ---
 
-## <a name="Property-FunctionTimeElapse">時間経過管理関数定義
+<a id="Property-FunctionTimeElapse"></a>
+
+## 時間経過管理関数定義
 
 ### プロパティ（動的）  
 ````
@@ -32,7 +34,9 @@ nullに設定すると、初期状態に戻し・その場合の経過時間は�
 
 ---
 
-## <a name="Variable-FunctionPlayEnd">再生終了検知
+<a id="Variable-FunctionPlayEnd"></a>
+
+## 再生終了検知
 
 ### 変数（動的）  
 ````
@@ -69,7 +73,9 @@ nullを設定するとコールバックは発行されません。
 
 ---
 
-## <a name="Variable-FunctionTimeline">Timeline制御コールバック
+<a id="Variable-FunctionTimeline"></a>
+
+## Timeline制御コールバック
 
 ### 変数（動的）  
 ````

@@ -5,7 +5,9 @@ SS6PU Ver.1.x系まではエフェクトの単独の設置が非推奨だった�
 <br>
 
 ---
-## <a name="Function-MaterialGet">エフェクト描画用マテリアルの取得
+<a id="Function-MaterialGet"></a>
+
+## エフェクト描画用マテリアルの取得
 ### 関数（動的）  
 ````
 UnityEngine.Material MaterialGet(
@@ -94,7 +96,9 @@ Library_SpriteStudio6.KindOperationBlendEffect型の場合があるので、int�
 
 ---
 
-## <a name="Function-MaterialReplace">エフェクト描画用マテリアルの差し替え
+<a id="Function-MaterialReplace"></a>
+
+## エフェクト描画用マテリアルの差し替え
 ### 関数（動的）  
 ````
 UnityEngine.Material MaterialReplace(
@@ -154,7 +158,9 @@ falseで局所（単体のエフェクトでのみ使用している）マテリ
 
 ---
 
-## <a name="Function-ShaderSetStandardEffect">エフェクト用標準シェーダの設定
+<a id="Function-ShaderSetStandardEffect"></a>
+
+## エフェクト用標準シェーダの設定
 ### 関数（動的）  
 ````
 UnityEngine.Shader ShaderSetStandardEffect(
@@ -200,7 +206,9 @@ falseで局所（単体のアニメーションでのみ使用している）マ
 
 ---
 
-## <a name="Function-CacheBootUpMaterial">エフェクト専用マテリアルキャッシュの作成
+<a id="Function-CacheBootUpMaterial"></a>
+
+## エフェクト専用マテリアルキャッシュの作成
 ### 関数（動的）  
 ````
 bool CacheBootUpMaterial()
@@ -229,7 +237,9 @@ false ... 失敗（エラー）
 
 ---
 
-## <a name="Function-CacheShutDownMaterial"エフェクト専用マテリアルキャッシュの解放
+<a id="Function-CacheShutDownMaterial"></a>
+
+## エフェクト専用マテリアルキャッシュの解放
 ### 関数（動的）  
 ````
 void CacheShutDownMaterial()

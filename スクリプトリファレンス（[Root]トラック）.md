@@ -4,7 +4,7 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-<a name="Property-StatusGetPlay"></a>
+<a id="Property-StatusGetPlay"></a>
 
 ## 再生状態を取得
 
@@ -33,7 +33,7 @@ indexTrackに「-1」を指定すると、アニメーションオブジェク�
 
 ---
 
-<a name="Property-StatusGetPause"></a>
+<a id="Property-StatusGetPause"></a>
 
 ## 一時停止状態を取得
 
@@ -61,7 +61,7 @@ indexTrackに「-1」を指定すると、「全ての再生しているトラ�
 
 ---
 
-<a name="Function-CountGetTrack"></a>
+<a id="Function-CountGetTrack"></a>
 
 ## 再生トラック数の取得
 ### 関数（動的）  
@@ -83,7 +83,7 @@ int CountGetTrack()
 
 ---
 
-<a name="Function-TrackReboot"></a>
+<a id="Function-TrackReboot"></a>
 
 ## 再生トラック数の変更
 
@@ -119,7 +119,7 @@ countに0以下の値を与えないでください（明確にトラック数�
 
 ---
 
-<a name="Function-TrackConnectParts"></a>
+<a id="Function-TrackConnectParts"></a>
 
 ## 再生トラックをパーツに接続
 
@@ -160,7 +160,7 @@ flagChildPartsは、「true時はidPartsの子パーツにもindexTrackを設定
 
 ---
 
-<a name="Function-TrackTransition"></a>
+<a id="Function-TrackTransition"></a>
 
 ## トラックトランジション開始
 
@@ -233,7 +233,7 @@ flagCancelPauseAfterTransitionは、大半の場合スレーブ側が一時停�
 
 ---
 
-<a name="Function-IndexGetAnimation"></a>
+<a id="Function-IndexGetAnimation"></a>
 
 ## トラックで再生中のアニメーション番号の取得 （Ver.2.0以降）
 
@@ -259,7 +259,7 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
 
 ---
 
-<a name="Function-IndexGetTrack"></a>
+<a id="Function-IndexGetTrack"></a>
 
 ## パーツに接続されているトラック番号の取得
 
@@ -284,7 +284,7 @@ idPartsは[IDGetParts関数](https://github.com/SpriteStudio/SS6PlayerForUnity/w
 
 ---
 
-<a name="Function-IndexGetTrackSlave"></a>
+<a id="Function-IndexGetTrackSlave"></a>
 
 ## スレーブトラック番号の取得
 
@@ -310,7 +310,7 @@ indexTrackは「0 ～ CountGetTrack-1」の値である必要があります（0
 
 ---
 
-<a name="Function-RateTimeSet"></a>
+<a id="Function-RateTimeSet"></a>
 
 ## 再生の速度変更
 ※本関数は「Ver.0.8.0」に限り「AnimationSetRateTime」になっています。  
@@ -356,7 +356,7 @@ indexTrackに「-1」を設定すると、「全ての再生しているトラ�
 
 ---
 
-<a name="Function-RateTimeGet"></a>
+<a id="Function-RateTimeGet"></a>
 
 ## 再生の速度取得
 
@@ -382,7 +382,7 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
 
 ---
 
-<a name="Function-PlayTimesGetRemain"></a>
+<a id="Function-PlayTimesGetRemain"></a>
 
 ## 残り再生（ループ）回数の取得
 
@@ -410,7 +410,7 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
 
 ---
 
-<a name="Function-RangeGetCursor"></a>
+<a id="Function-RangeGetCursor"></a>
 
 ## 再生しているアニメーションのトラックカーソル最大値を取得 （Ver.2.0以降）
 
@@ -438,7 +438,7 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
 
 ---
 
-<a name="Function-CursorGet"></a>
+<a id="Function-CursorGet"></a>
 
 ## 再生しているアニメーションのトラックカーソルを取得 （Ver.2.0以降）
 
@@ -466,7 +466,7 @@ indexTrackは、0オリジンのトラック番号で、現状の最大数は[Co
 
 ---
 
-<a name="Function-CursorSet"></a>
+<a id="Function-CursorSet"></a>
 
 ## 再生しているアニメーションのトラックカーソルを設定 （Ver.2.0以降）
 
@@ -500,7 +500,7 @@ cursorは、「0～RangeGetCursor(indexTrack)」の範囲をとり・1.0を1秒�
 
 ---
 
-<a name="Function-CursorSnapFrame"></a>
+<a id="Function-CursorSnapFrame"></a>
 
 ## トラックカーソルをフレームにスナップ （Ver.2.0以降）
 

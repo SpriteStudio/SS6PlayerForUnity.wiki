@@ -16,9 +16,13 @@ SS6PUの「Ver.1.x系」と「Ver.2.0以降」とでは、マテリアルの管�
 
 ---
 
-# <a name="Function-Material">Ver.2.0以降 マテリアル操作関数群
+<a id="Function-Material"></a>
 
-## <a name="Function-MaterialGet">アニメーション描画用マテリアルの取得 （Ver.2.0以降）
+# Ver.2.0以降 マテリアル操作関数群
+
+<a id="Function-MaterialGet"></a>
+
+## アニメーション描画用マテリアルの取得 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Material MaterialGet(
@@ -116,7 +120,9 @@ Library_SpriteStudio6.KindOperationBlendEffect型の場合があるので、int�
 
 ---
 
-## <a name="Function-MaterialReplaceAnimation">アニメーション描画用マテリアルの差し替え （Ver.2.0以降）
+<a id="Function-MaterialReplaceAnimation"></a>
+
+## アニメーション描画用マテリアルの差し替え （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Material MaterialReplaceAnimation(
@@ -185,7 +191,9 @@ falseで局所（単体のアニメーションでのみ使用している）マ
 
 ---
 
-## <a name="Function-ShaderSetStandardAnimation">アニメーション用標準シェーダの設定 （Ver.2.0以降）
+<a id="Function-ShaderSetStandardAnimation"></a>
+
+## アニメーション用標準シェーダの設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Shader ShaderSetStandardAnimation(
@@ -231,7 +239,9 @@ falseで局所（単体のアニメーションでのみ使用している）マ
 
 ---
 
-## <a name="Function-ShaderSetStandardEffect">エフェクト用標準シェーダの設定 （Ver.2.0以降）
+<a id="Function-ShaderSetStandardEffect"></a>
+
+## エフェクト用標準シェーダの設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Shader ShaderSetStandardEffect(
@@ -261,7 +271,9 @@ SS6PUが持っているエフェクト描画用（のマテリアルに割り当
 
 ---
 
-## <a name="Function-ShaderSetStandardStencil">ステンシル用標準シェーダの設定 （Ver.2.0以降）
+<a id="Function-ShaderSetStandardStencil"></a>
+
+## ステンシル用標準シェーダの設定 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 UnityEngine.Shader ShaderSetStandardStencil(
@@ -294,7 +306,9 @@ ShaderSetStandardAnimation関数やShaderSetStandardEffect関数に存在した�
 
 ---
 
-## <a name="Function-CacheBootUpMaterial">アニメーション専用マテリアルキャッシュの作成 （Ver.2.0以降）
+<a id="Function-CacheBootUpMaterial"></a>
+
+## アニメーション専用マテリアルキャッシュの作成 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 bool CacheBootUpMaterial(bool flagInvolveChildren=true)
@@ -327,7 +341,9 @@ falseの場合、子アニメーション群は既に設定されているマテ
 
 ---
 
-## <a name="Function-CacheShutDownMaterial">アニメーション専用マテリアルキャッシュの解放 （Ver.2.0以降）
+<a id="Function-CacheShutDownMaterial"></a>
+
+## アニメーション専用マテリアルキャッシュの解放 （Ver.2.0以降）
 ### 関数（動的）  
 ````
 void CacheShutDownMaterial()
@@ -345,9 +361,13 @@ void CacheShutDownMaterial()
 
 ---
 
-# <a name="Function-Material-Ver1">Ver.1.x系 マテリアル操作関数群
+<a id="Function-Material-Ver1"></a>
 
-## <a name="Function-MaterialGet-Ver1">マテリアルの取得 （Ver.1.x系）
+# Ver.1.x系 マテリアル操作関数群
+
+<a id="Function-MaterialGet-Ver1"></a>
+
+## マテリアルの取得 （Ver.1.x系）
 ### 関数（動的）  
 ````
 UnityEngine.Material MaterialGet(
@@ -395,7 +415,9 @@ maskingは対象とするマスキング種別で、下記の指定となりま�
 
 ---
 
-## <a name="Function-TableGetMaterial-Ver1">マテリアルテーブルの取得 （Ver.1.x系）
+<a id="Function-TableGetMaterial-Ver1"></a>
+
+## マテリアルテーブルの取得 （Ver.1.x系）
 ### 関数（動的）  
 ````
 UnityEngine.Material[] TableGetMaterial(
@@ -425,7 +447,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap-Ver1)のf
 
 ---
 
-## <a name="Function-TableSetMaterial-Ver1">マテリアルテーブルの設定 （Ver.1.x系）
+<a id="Function-TableSetMaterial-Ver1"></a>
+
+## マテリアルテーブルの設定 （Ver.1.x系）
 ### 関数（動的）  
 ````
 bool TableSetMaterial(
@@ -464,7 +488,9 @@ false ... 失敗（エラー）
 
 ---
 
-## <a name="Function-CountGetTableMaterial-Ver1">マテリアルテーブルのマテリアル数の取得 （Ver.1.x系）
+<a id="Function-CountGetTableMaterial-Ver1"></a>
+
+## マテリアルテーブルのマテリアル数の取得 （Ver.1.x系）
 ### 関数（動的）  
 ````
 int CountGetTableMaterial(
@@ -492,7 +518,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap-Ver1)のf
 
 ---
 
-## <a name="Function-TableCopyMaterialShallow-Ver1">マテリアルテーブルの複製（簡易） （Ver.1.x系）
+<a id="Function-TableCopyMaterialShallow-Ver1"></a>
+
+## マテリアルテーブルの複製（簡易） （Ver.1.x系）
 ### 関数（動的）  
 ````
 UnityEngine.Material[] TableCopyMaterialDeep(
@@ -518,7 +546,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap-Ver1)のf
 
 ---
 
-## <a name="Function-TableCopyMaterialDeep-Ver1">マテリアルテーブルの複製（完全） （Ver.1.x系）
+<a id="Function-TableCopyMaterialDeep-Ver1"></a>
+
+## マテリアルテーブルの複製（完全） （Ver.1.x系）
 ### 関数（動的）  
 ````
 UnityEngine.Material[] TableCopyMaterialDeep(
@@ -543,7 +573,9 @@ null ... 失敗（エラー）
 
 ---
 
-## <a name="Function-CountGetTextureTableMaterial-Ver1">マテリアルテーブルのテクスチャ数の取得 （Ver.1.x系）
+<a id="Function-CountGetTextureTableMaterial-Ver1"></a>
+
+## マテリアルテーブルのテクスチャ数の取得 （Ver.1.x系）
 ### 関数（動的）  
 ````
 int CountGetTextureTableMaterial(
@@ -575,7 +607,9 @@ flagInUseの設定は[TableGetCellMap関数](#Function-TableGetCellMap-Ver1)のf
 
 ---
 
-## <a name="Function-TableSetMaterialInstance-Ver1">インスタンスへのマテリアルテーブルの設定 （Ver.1.x系）
+<a id="Function-TableSetMaterialInstance-Ver1"></a>
+
+## インスタンスへのマテリアルテーブルの設定 （Ver.1.x系）
 ### 関数（動的）  
 ````
 bool TableSetMaterialInstance(
@@ -609,7 +643,9 @@ flagInvolveChildInstanceはインスタンスの持つ子アニメーション�
 
 ---
 
-## <a name="Function-TableSetMaterialEffect-Ver1">エフェクトへのマテリアルテーブルの設定 （Ver.1.x系）
+<a id="Function-TableSetMaterialEffect-Ver1"></a>
+
+## エフェクトへのマテリアルテーブルの設定 （Ver.1.x系）
 ### 関数（動的）  
 ````
 bool TableSetMaterialEffect(
@@ -636,7 +672,9 @@ tableMaterialはエフェクトが使用しているマテリアルテーブル�
 
 ---
 
-## <a name="Function-Material-CountGetTable-Ver1">指定セルマップを格納するためのマテリアルテーブル長の取得 （Ver.1.x系）
+<a id="Function-Material-CountGetTable-Ver1"></a>
+
+## 指定セルマップを格納するためのマテリアルテーブル長の取得 （Ver.1.x系）
 ### 関数（静的）  
 ````
 Class: Material
@@ -661,7 +699,9 @@ int CountGetTable(
 
 ---
 
-## <a name="Function-Material-IndexGetTable-Ver1">マテリアルテーブル内インデックスの取得 （Ver.1.x系）
+<a id="Function-Material-IndexGetTable-Ver1"></a>
+
+## マテリアルテーブル内インデックスの取得 （Ver.1.x系）
 ### 関数（静的）  
 ````
 Class: Material
@@ -692,7 +732,9 @@ int IndexGetTable(
 
 ---
 
-## <a name="Function-Material-CountGetTexture-Ver1">マテリアルテーブルのテクスチャス数の取得 （Ver.1.x系）
+<a id="Function-Material-CountGetTexture-Ver1"></a>
+
+## マテリアルテーブルのテクスチャス数の取得 （Ver.1.x系）
 ### 関数（静的）  
 ````
 Class: Material
@@ -719,7 +761,9 @@ int CountGetTexture(
 
 ---
 
-## <a name="Function-Material-TextureSet-Ver1">マテリアルテーブルにテクスチャを設定 （Ver.1.x系）
+<a id="Function-Material-TextureSet-Ver1"></a>
+
+## マテリアルテーブルにテクスチャを設定 （Ver.1.x系）
 ### 関数（静的）  
 ````
 Class: Material

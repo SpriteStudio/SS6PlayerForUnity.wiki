@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-## <a name="Property-FunctionTimeElapse">時間経過管理関数定義
+<a id="Property-FunctionTimeElapse"></a>
+
+## 時間経過管理関数定義
 
 ### プロパティ（動的）  
 ````
@@ -41,7 +43,9 @@ nullに設定すると、初期状態に戻し・その場合の経過時間は�
 
 ---
 
-## <a name="Variable-FunctionPlayEnd">再生終了検知
+<a id="Variable-FunctionPlayEnd"></a>
+
+## 再生終了検知
 
 ### 変数（動的）  
 ````
@@ -92,7 +96,9 @@ nullを設定するとコールバックは発行されません。
 
 ---
 
-## <a name="Variable-FunctionPlayEndTrack">トラック再生終了検知
+<a id="Variable-FunctionPlayEndTrack"></a>
+
+## トラック再生終了検知
 
 ### 変数（動的）  
 ````
@@ -146,7 +152,9 @@ nullを設定するとコールバックは発行されません。
 
 ---
 
-## <a name="Variable-FunctionUserData">ユーザーデータ検知
+<a id="Variable-FunctionUserData"></a>
+
+## ユーザーデータ検知
 
 ### 変数（動的）  
 ````
@@ -222,7 +230,9 @@ nullを設定するとコールバックは発行されません。
 
 ---
 
-## <a name="Variable-FunctionCollider">コライダ（進入・離脱・継続）接触検知
+<a id="Variable-FunctionCollider"></a>
+
+## コライダ（進入・離脱・継続）接触検知
 ※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter」「FunctionColliderOnTriggerExit」「FunctionColliderOnTriggerStay」になっています。  
 
 ### 変数（動的）  
@@ -269,7 +279,9 @@ FunctionCollision～がコリジョン型の接触検知ですので、[イン�
 
 ---
 
-## <a name="Variable-FunctionCollision">コリジョン（進入・離脱・継続）接触検知
+<a id="Variable-FunctionCollision"></a>
+
+## コリジョン（進入・離脱・継続）接触検知
 ※本変数は「Ver.0.8.0」に限り「FunctionColliderOnTriggerEnter 」「FunctionCollisionOnTriggerExit」「FunctionCollisionOnTriggerStay」になっています。  
 
 ### 変数（動的）  
@@ -316,7 +328,9 @@ FunctionCollider～がコライダ型の接触検知ですので、[インポー
 
 ---
 
-## <a name="Variable-FunctionTimeline">Timeline制御コールバック
+<a id="Variable-FunctionTimeline"></a>
+
+## Timeline制御コールバック
 
 ### 変数（動的）  
 ````

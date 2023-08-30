@@ -4,7 +4,9 @@ SS6Player for Unity（以降「SS6PU」）のアニメーション制御用ク�
 
 ---
 
-## <a name="Property-StatustGetValid">初期化完了状態を取得
+<a id="Property-StatustGetValid"></a>
+
+## 初期化完了状態を取得
 ### 関数（動的）  
 ````
 bool StatustGetValid()
@@ -25,7 +27,9 @@ false ... 初期化未了 / 初期化異常終了
 
 ---
 
-## <a name="Property-StatustGetValid">初期化完了状態を取得
+<a id="Property-StatustGetValid"></a>
+
+## 初期化完了状態を取得
 ### 関数（動的）  
 ````
 bool StatustGetValid()
@@ -46,7 +50,9 @@ false ... 初期化未了 / 初期化異常終了
 
 ---
 
-## <a name="Function-RefreshCancelTransform">Transformリフレッシュの抑止
+<a id="Function-RefreshCancelTransform"></a>
+
+## Transformリフレッシュの抑止
 ### 関数（動的）  
 ````
 bool RefreshCancelTransform(
@@ -92,7 +98,9 @@ flagPosition・flagRotation・flagScalingにはそれぞれ下記の指定を行
 
 ---
 
-## <a name="Function-InstanceGet">インスタンスの取得
+<a id="Function-InstanceGet"></a>
+
+## インスタンスの取得
 ### 関数（動的）  
 ````
 Script_SpriteStudio6_Root InstanceGet(
@@ -122,7 +130,9 @@ null ... インスタンスがない / 失敗（エラー）
 
 ---
 
-## <a name="Function-InstanceChange">インスタンスの変更
+<a id="Function-InstanceChange"></a>
+
+## インスタンスの変更
 ### 関数（動的）  
 ````
 bool InstanceChange(
@@ -165,7 +175,9 @@ sourceで与えられたGameObject（Prefab）はinstantiate（複製か展開�
 
 ---
 
-## <a name="Function-AnimationChangeInstance">インスタンスの再生アニメーションの変更
+<a id="Function-AnimationChangeInstance"></a>
+
+## インスタンスの再生アニメーションの変更
 ### 関数（動的）  
 ````
 1. bool AnimationChangeInstance(
@@ -254,7 +266,9 @@ timesPlay・rateTime・style・labelRangeStart・frameRangeOffsetStart・labelRa
 
 ---
 
-## <a name="Function-AdditionalColorCreate">動的カラーパラメータ作成
+<a id="Function-AdditionalColorCreate"></a>
+
+## 動的カラーパラメータ作成
 ### 関数（動的）  
 ````
 Library_SpriteStudio6.Control.AdditionalColor AdditionalColorCreate()
@@ -285,7 +299,9 @@ null ... 失敗（エラー）
 
 ---
 
-## <a name="Function-AdditionalColorRelease">動的カラーパラメータ解放
+<a id="Function-AdditionalColorRelease"></a>
+
+## 動的カラーパラメータ解放
 ### 関数（動的）  
 ````
 void AdditionalColorRelease()
@@ -307,7 +323,9 @@ void AdditionalColorRelease()
 
 ---
 
-## <a name="Variable-DataAnimation">静的アニメーションデータ（Read-Only）
+<a id="Variable-DataAnimation"></a>
+
+## 静的アニメーションデータ（Read-Only）
 ### 変数（動的）  
 ````
 Script_SpriteStudio6_DataAnimation DataAnimation
@@ -330,7 +348,9 @@ SS6PUのアニメーションオブジェクトがアニメーションを再生
 
 ---
 
-## <a name="Variable-FlagHideForce">強制非表示指定
+<a id="Variable-FlagHideForce"></a>
+
+## 強制非表示指定
 ### 変数（動的）  
 ````
 bool FlagHideForce
@@ -349,7 +369,9 @@ false ... 強制非表示を解除する（データに従う）
 
 ---
 
-## <a name="Variable-FlagPlanarization">平面化描画指定
+<a id="Variable-FlagPlanarization"></a>
+
+## 平面化描画指定
 ### 変数（動的）  
 ````
 bool FlagPlanarization
@@ -394,7 +416,9 @@ SpriteStudio6上で、下記のような場合に「アニメーションが厚�
 
 ---
 
-## <a name="Variable-FlagColliderInterlockHideForce">衝突判定と非表示状態との強制連動指定
+<a id="Variable-FlagColliderInterlockHideForce"></a>
+
+## 衝突判定と非表示状態との強制連動指定
 ### 変数（動的）  
 ````
 bool FlagColliderInterlockHideForce
@@ -417,7 +441,9 @@ trueに設定すると、パーツが非表示状態になるとコライダも�
 
 ---
 
-## <a name="Variable-OrderInLayer">描画順強制指定
+<a id="Variable-OrderInLayer"></a>
+
+## 描画順強制指定
 ### 変数（動的）  
 ````
 int OrderInLayer
