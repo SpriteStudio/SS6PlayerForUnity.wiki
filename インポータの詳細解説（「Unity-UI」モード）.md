@@ -13,7 +13,9 @@
 基本的に「高度(Advanced)なオプション」の中にあるオプション群は、通常の状態で使用している分には設定を変更する必要のないオプション群です。  
 これらの値を変更する時には、十分な注意を払うようにしてください。
 
-## <a name="Caution-TrackingAssets">再インポート時の注意について
+<a id="Caution-TrackingAssets"></a>
+
+## 再インポート時の注意について
 「Convert To Unity-UI」モードには、（「SpriteStudio6」モードのように）「Tracking Assets（使用しているアセットを追跡して、フォルダなどが移動していても、格納場所を特定して上書する機能）」がありません（都合、パス名での追跡のみしか対応できないためです）。  
 つまり、インポートした状態から
 - [プロジェクトフォルダ作成の設定](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateProjectFolder)
@@ -23,38 +25,54 @@
 などを変更してしまった場合、その変更した後のアセットを追跡することができないため、再インポート時に設定されている内容を使用したパス名で新規にデータが作られてしまいます。  
 その点に、十分に注意してください。  
 
-## <a name="Group-Caution">「Caution」
+<a id="Group-Caution"></a>
+
+## 「Caution」
 本項目には、本モードを使用する上での注意点が記載されています。  
 原則、[こちらに記載してある内容](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Convert-To-Unity-UI)と同じです。
 
 ![Importer-UnityUI-Caution](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Caution.jpg)
 
-## <a name="Group-Basic">「Basic」オプション
+<a id="Group-Basic"></a>
+
+## 「Basic」オプション
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 ※「Convert To Unity-UI」モードでは「制御プレハブ」を作成するオプションはありません。  
 
 ![Importer-UnityUI-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Basic.jpg)
 
-### <a name="Group-Basic-UseScriptForControlPrefab">Use Script For "Control-Prefab" （Ver.2.1.0以降）
+ <a id="Group-Basic-UseScriptForControlPrefab"></a>
+
+### Use Script For "Control-Prefab" （Ver.2.1.0以降）
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-UseScriptForControlPrefab)と同じ働きをします。  
 
-### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
+<a id="Group-Basic-CreateProjectFolder"></a>
+
+### Create Project Folder
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-CreateProjectFolder)と同じ働きをします。  
 
-### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
+<a id="Group-Basic-InvisiblePartsToHide"></a>
+
+### "Invisible" part to "Hide" attribute
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-InvisiblePartsToHide)と同じ働きをします。  
 
-### <a name="Group-Basic-SetTextureReadWriteEnable">Set Texture "Read/Write Enable"
+<a id="Group-Basic-SetTextureReadWriteEnable"></a>
+
+### Set Texture "Read/Write Enable"
 [「SpriteStudio6」モードの同名のオプション](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Basic-SetTextureReadWriteEnable)と同じ働きをします。  
 
-### <a name="Group-Basic-IgnoreSetupAnimation">Ignore "Setup" Animation
+<a id="Group-Basic-IgnoreSetupAnimation"></a>
+
+### Ignore "Setup" Animation
 チェックされている場合、アニメーションをインポートする際に「Setup」アニメーションのデータを初期設定から外します。  
 SpriteStduio6のアニメーション（ssae）ファイルに登録されているパーツ構成がほぼそのままインポート後のプレハブの中に子GameObjectとして格納されていますが、その初期値の設定状態が変化します（非チェック時はSetupアニメーションを考慮したフレーム0の値になりますが、チェック時はデータ上のフレーム0の値になります）。  
 通常は非チェック状態で構いません。
 
 <br>
 
-## <a name="Group-Advanced"> 高度(Advanced)なオプション
+<a id="Group-Advanced"> </a>
+
+## 高度(Advanced)なオプション
 基本的に本オプション群はみだりに変更しないでください。  
 また、変更する際でもUnity及び本モードの動作仕様を十分に理解してから行うようにしてください（設定を間違えると誤動作などを起こす可能性があるオプション群です）。  
 
@@ -64,7 +82,9 @@ SpriteStduio6のアニメーション（ssae）ファイルに登録されてい
 - [「Naming Asset-Folders」オプション](#Group-Advanced-NamingAssetFolders)
 - [「Preset Material」オプション](#Group-Advanced-PresetMaterial)
 
-### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
+<a id="Group-Advanced-NamingAssets"></a>
+
+### 「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Advanced-NamingAssets)と同じ内容・機能になります（設定できる項目が違うだけです）。  
   
@@ -72,21 +92,31 @@ SpriteStduio6のアニメーション（ssae）ファイルに登録されてい
 
 ![Importer-UnityUI-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Advanced_NamingAssets.jpg)
 
-#### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
+<a id="Group-Advanced-NamingAssets-AddSSPJName"></a>
+
+#### Add SSPJ-Name
 インポートしたSpriteStudio6のプロジェクト（sspj）のファイル名を追加します。
 
-#### <a name="Group-Advanced-NamingAssets-Texture">Texture
+<a id="Group-Advanced-NamingAssets-Texture"></a>
+
+#### Texture
 テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-Prefab">Prefab
+<a id="Group-Advanced-NamingAssets-Prefab"></a>
+
+#### Prefab
 Canvas上に設置して実際に使用する（UI.Image相当の）プレハブにつける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-AnimationClip">Animation-Clip
+<a id="Group-Advanced-NamingAssets-AnimationClip"></a>
+
+#### Animation-Clip
 アニメーションの静的データ（アニメーションクリップ）に付ける接頭句を指定します（空欄にすると何も付与しません）。
 
 <br>
 
-### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
+<a id="Group-Advanced-NamingAssetFolders"></a>
+
+### 「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
 [「SpriteStudio6」モードの同名のグループ](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BF%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%80%8CSpriteStudio6%E3%80%8D%E3%83%A2%E3%83%BC%E3%83%89%EF%BC%89#Group-Advanced-NamingAssetFolders)と同じ内容・機能になります（設定できる項目が違うだけです）。  
   
@@ -94,15 +124,21 @@ Canvas上に設置して実際に使用する（UI.Image相当の）プレハブ
 
 ![Importer-UnityUI-AdvancedNamingAssetFolders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Advanced_NamingAssetFolders.jpg)
 
-#### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+<a id="Group-Advanced-NamingAssetFolders-Texture"></a>
+
+#### Texture
 テクスチャを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-AnimationClip">Animation-Clip
+<a id="Group-Advanced-NamingAssetFolders-AnimationClip"></a>
+
+#### Animation-Clip
 アニメーションの静的データ（アニメーションクリップ）を格納するサブフォルダ名を指定します。
 
 <br>
 
-### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション
+<a id="Group-Advanced-PresetMaterial"></a>
+
+### 「Preset Material」オプション
 UIの表示に使用する標準マテリアルを設定するためのオプション群です。  
 ここにデフォルト以外のマテリアルを設定することによって、インポート時に独自のシェーダを割り当てることができます。  
   
@@ -115,13 +151,17 @@ UIの表示に使用する標準マテリアルを設定するためのオプシ
 
 ![Importer-UnityUI-AdvancedPresetMaterial](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Advanced_PresetMaterial.jpg)
 
-#### <a name="Group-Advanced-PresetMaterial-BaseFolder">Base Folder
+<a id="Group-Advanced-PresetMaterial-BaseFolder"></a>
+
+#### Base Folder
 何かの都合で本項目の内容が失われたりした（下記の各マテリアルが「None」などになってしまった）時に、一斉にマテリアルを割り当てるための簡易復旧目的で設置してあります。  
 本項目に、Projectウィンドウの（プリセットのマテリアルが格納されている）フォルダをドラッグ＆ドロップすることで、その中に格納されているマテリアル名から復旧を行います。  
 ※大元の本項目の初期値は、SS6PUが格納されているフォルダ（普通であれば「SpriteStudio6」）の下の「Material/UnityUI」フォルダです。  
 ※通常時は「None」で構いません。
 
-#### <a name="Group-Advanced-PresetMaterial-Sprite">[Sprite]
+<a id="Group-Advanced-PresetMaterial-Sprite"></a>
+
+#### [Sprite]
 UIの描画時にブレンドに関係なく（「ミックス」「加算」共用で）使用するマテリアルを自作や特殊設定のものに置き換える場合に、インポート時に標準で設定するマテリアルを指定します。  
 ※通常時は「None」で構いません。
 
@@ -129,13 +169,17 @@ UIの描画時にブレンドに関係なく（「ミックス」「加算」共
 
 ---
 
-## <a name="After-Put-Animation">アニメーションのシーン配置後に必要な作業
+<a id="After-Put-Animation"></a>
+
+## アニメーションのシーン配置後に必要な作業
 「Convert To Unity-UI」モードでインポートしたデータは、再生するために追加の手順が必要です。  
 ここで解説しているのは、「[Canvasの追加設定](#After-Put-Animation-SetCanvas)」と「[UI.Buttonの機能を追加](#After-Put-Animation-AddButton)」になります。  
 
 <br>
 
-### <a name="After-Put-Animation-SetCanvas">Canvasをシーンに設置・追加設定する
+<a id="After-Put-Animation-SetCanvas"></a>
+
+### Canvasをシーンに設置・追加設定する
 「Convert To Unity-UI」モードでインポートしたアニメーション表示するためには、必ずシーン上に「Canvas」オブジェクトが設置されている必要があります。  
 ※Unityの標準のUIオブジェクト群はシーンに設置した際にCanvasがなければ自動的にCamvasも追加してくれますが、SS6PUでインポートしたデータは現在Canvasの自動設置ができません。そのためにCanvasは別に手動で設置する必要があります。  
 
@@ -162,7 +206,9 @@ UIの描画時にブレンドに関係なく（「ミックス」「加算」共
 
 <br>
 
-### <a name="After-Put-Animation-AddButton">UI.Buttonの機能を追加する
+<a id="After-Put-Animation-AddButton"></a>
+
+### UI.Buttonの機能を追加する
 
 Canvas下に設置したプレハブ（の実体）は、（UI.Imageと同様の扱いができるので、Unityの純正のUIパーツと同じ方法で）設置後にUIの各種コンポーネントを追加することで「UIのパーツとしての機能」を変更することができます。  
 

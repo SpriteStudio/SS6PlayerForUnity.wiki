@@ -8,11 +8,15 @@
 - [Not break processing when error occurs](#Group-Basic-NotBreakError)
 - [「Options」オプション](#Group-Options)
 
-## <a name="Group-Basic">基本オプション
+<a id="Group-Basic"></a>
+
+## 基本オプション
 「Batch Import」モードの基本オプションは、（フォールドアウトでたたむことはできず）常に表示されています。  
 このグループのオプションはバッチインポート全体の動作指定を設定するためのものです。  
 
-### <a name="Group-Basic-OutputLogFile">Output log file
+<a id="Group-Basic-OutputLogFile"></a>
+
+### Output log file
 チェックされている場合、バッチインポートの結果をテキストログファイルに出力します。  
 チェックされていない場合は、ログファイルの出力は行いません。  
   
@@ -31,25 +35,34 @@ SS6PU-Message: Success
 インポートの途中で発生した警告やエラーなども出力されます。  
 
 
-### <a name="Group-Basic-NotBreakError">Not break processing when error occurs
+<a id="Group-Basic-NotBreakError"></a>
+
+### Not break processing when error occurs
 チェックされている場合、バッチインポートの途中でエラーが発生してもバッチインポートを終了しません。  
 チェックされていない場合は、エラーが発生した場合はバッチインポートの途中で終了します。  
   
 エラーで停止した場合、バッチリスト上のエラーを起こしたファイルが記載されている時点で終了しますので、その行以降のインポート処理は行われていません。
 
+<br>
 
-## <a name="Group-Options">「Options」オプション
+<a id="Group-Options"></a>
+
+## 「Options」オプション
 このグループには、バッチリストを解釈する際の挙動を設定するオプションがまとめられています。  
 
 ![Importer-Batch-Oprions](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/Batch/Options.jpg)
 
-### <a name="Group-Options-OverwriteConfirm">Enable "OverWrite Confirm" settings
+<a id="Group-Options-OverwriteConfirm"></a>
+
+### Enable "OverWrite Confirm" settings
 チェックされている場合、バッチリスト中の「SettingFile」コマンドで読み込まれたインポート設定内の「Overwrite Confirm（上書き確認）」の設定を有効にします。  
 チェックされていない場合は、「Overwrite Confirm」の設定は無視されます。  
   
 ※通常、バッチインポートを行う場合、都度上書き確認が入るとバッチインポートの意味が非常に薄れることになります。ですので、実用上バッチリストのデバグ時などに使用することが多いと思われます。
 
-### <a name="Group-Options-CheckSSxxVersion">Enable "Checking SSxx Version" settings
+<a id="Group-Options-CheckSSxxVersion"></a>
+
+### Enable "Checking SSxx Version" settings
 チェックされている場合、バッチリスト中の「SettingFile」コマンドで読み込まれたインポート設定内の「Checking SSxx Version（バージョンチェック）」の設定を有効にします。  
 チェックされていない場合は、「Checking SSxx Version」の設定は無視されます。  
   

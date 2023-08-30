@@ -16,32 +16,46 @@
 
 <br>
 
-## <a name="Group-Basic">「Basic」オプション
+<a name="Group-Basic"></a>
+
+## 「Basic」オプション
 このグループには、基本的なインポート状態を設定するためのオプションがまとめられています。
 
 ![Importer-SS6PU-Basic](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Basic.jpg)
 
-### <a name="Group-Basic-CreateControlPrefab">Create Control-Prefab
+<a name="Group-Basic-CreateControlPrefab"></a>
+
+### Create Control-Prefab
 チェックされている場合、「制御プレハブ」を作成します。  
 制御用プレハブの仕様は、SS6PUの「Ver.2.1以降」と「Ver.2.1未満」とで異なっていますので注意してください。  
 [「制御プレハブ」（の目的と役割）についてはこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#ControlPrefab)  
 
-### <a name="Group-Basic-UseScriptForControlPrefab">Use Script For "Control-Prefab" （Ver.2.1.0以降）
+<a name="Group-Basic-UseScriptForControlPrefab"></a>
+
+### Use Script For "Control-Prefab" （Ver.2.1.0以降）
 チェックされている場合、「制御プレハブ」を「Ver.2.1未満」の仕様で作成します（Ver.2.0.x系までのバージョンと同じ制御用プレハブを作成するための、後方互換用オプションです）。  
 
-### <a name="Group-Basic-CreateProjectFolder">Create Project Folder
+<a name="Group-Basic-CreateProjectFolder"></a>
+
+### Create Project Folder
 チェックされている場合、指定されたインポート先のアセットフォルダの直下にインポートしたsspjファイルのボディ名のアセットフォルダを作成して、その下に全てのデータを（各サブフォルダを作成して）格納します。  
 チェックされていない場合は、指定されたインポート先のアセットフォルダの下に全てのデータを（各サブフォルダを作成して）格納します。
 
-### <a name="Group-Basic-InvisiblePartsToHide">"Invisible" part to "Hide" attribute
+<a name="Group-Basic-InvisiblePartsToHide"></a>
+
+### "Invisible" part to "Hide" attribute
 チェックされている場合、SpriteStudio6上でパーツが不可視（フレームコントロールのパーツ名の前の目のアイコンが閉じている）場合、そのパーツは「全てのフレームが非表示」としてインポートします（パーツが削除されるわけではありません）。  
 チェックされていない場合、SpriteStudio6上でのパーツの可視状態に関わらず、非表示のキーデータに従ってアニメーションをインポートします。
 
-### <a name="Group-Basic-SetTextureReadWriteEnable">Set Texture "Read/Write Enable"
+<a name="Group-Basic-SetTextureReadWriteEnable"></a>
+
+### Set Texture "Read/Write Enable"
 チェックされている場合、インポートしたテクスチャを「読み書き可能」状態にします。  
 読み書き可能なテクスチャにすると、ランタイムでの使用メモリが増える可能性がありますので、注意してください。
 
-### <a name="Group-Basic-TrackingAssets">Tracking Assets
+<a name="Group-Basic-TrackingAssets"></a>
+
+### Tracking Assets
 チェックされている場合、最初にインポートした後に、データ群の一部（例えばテクスチャのみ）を別のアセットフォルダなどに移動したりした場合でも、再インポート時にアニメーション用プレハブとエフェクト用プレハブの内容を見て、データの移動先を追跡して上書インポートを行います。  
 チェックされていない場合、データの移動先の追跡を行わず、指定したアセットフォルダの下に（最初のインストールと同じように）データを作成します。  
   
@@ -50,29 +64,41 @@
   
 削除されていたデータ等があった場合、最初のインポートと同じサブフォルダ名とファイル名で新規にデータが作成されます。
 
-### <a name="Group-Basic-SetDisableRenderersLighting">Set disable Renderer's lighting
+<a name="Group-Basic-SetDisableRenderersLighting"></a>
+
+### Set disable Renderer's lighting
 チェックされている場合、アニメーションオブジェクトが持つ描画用の「MeshRenderer」のライト設定を全て「無効」に設定します。  
 通常の2Dアニメーションオブジェクトとして扱う場合、基本的にはライティングが必要ないと思われますので、シーン上の光源などを反映させたいアニメーションオブジェクトに対してのみ非チェックにすることを推奨します。
   
-### <a name="Group-Basic-TakeOverRenderersLightSetting">Take over Renderer's light setting
+<a name="Group-Basic-TakeOverRenderersLightSetting"></a>
+
+### Take over Renderer's light setting
 チェックされている場合に、「MeshRenderer」のライト設定を（上書される側のプレハブから）引き継ぎます。  
 
-### <a name="Group-Basic-ConvertAttributeSignal">Convert Attribute "Signal"
+<a name="Group-Basic-ConvertAttributeSignal"></a>
+
+### Convert Attribute "Signal"
 チェックされている場合に、SpriteStudio6の「シグナル」のアトリビュートを変換して所持します（非チェックの場合、「シグナル」の内容は一切無視します）。  
 ※「シグナル」はデータ的に重いのと、β機能としての実装のため、本オプションが設置されています。
 
-### <a name="Group-Basic-DeleteMaterialUnreferenced">Delete Material Unreferenced（Ver.1.x系）
+<a name="Group-Basic-DeleteMaterialUnreferenced"></a>
+
+### Delete Material Unreferenced（Ver.1.x系）
 チェックされている場合に、アニメーションデータから参照されていない生成マテリアルを削除します。  
 ※本設定は、実行時にマテリアルを動的生成するVer.2.0以降では廃止されています。
 
 <br>
 
-## <a name="Group-PreCalculation">「PreCalculation」オプション
+<a name="Group-PreCalculation"></a>
+
+## 「PreCalculation」オプション
 このグループには、インポート時に事前計算やデータの加工を行うことでプレーヤーの動作などを軽くするためのオプションがまとめられています。  
 
 ![Importer-SS6PU-PreCalculation](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/PreCalculation.jpg)
 
-### <a name="Group-PreCalculation-TrimTransparentPixels">Trim transparent-pixels
+<a name="Group-PreCalculation-TrimTransparentPixels"></a>
+
+### Trim transparent-pixels
 チェックされていた場合、セルのデータを事前に検査して、透明ピクセルを部分をなるだけ含まないセルの大きさに変更することで、GPUのフィルレートを稼ぎます。  
 ただし、チェック時には以下のようなデメリットが生じますので、目的にあわせて運用を判断してください。  
 - 頂点変形の効果状態が変わる可能性があります。
@@ -82,75 +108,110 @@
 
 <br>
 
-## <a name="Group-Collider">「Collider」オプション
+<a name="Group-Collider"></a>
+
+## 「Collider」オプション
 このグループには、「当たり判定」データをインポートする時の設定を行うためのオプションがまとめられています。  
 「当たり判定」を使用する際の注意点については、[こちらを参照してください](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)。  
 
 ![Importer-SS6PU-Collider](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Collider.jpg)
 
-### <a name="Group-Collider-AttachCollider">Attach Collider
+<a name="Group-Collider-AttachCollider"></a>
+
+### Attach Collider
 チェックされていた場合、SpriteStudio6上でパーツにあたり判定を設定していた場合に、パーツに対応するGameObjectにコライダが付加されます。  
 チェックされていない場合、SpriteStudio6上でのパーツの当たり判定設定に関わらず、GameObjectにコライダがつきません。
 
-### <a name="Group-Collider-Collider2D">Attach Collider（Ver.2.0.0以降）
+<a name="Group-Collider-Collider2D"></a>
+
+### Attach Collider（Ver.2.0.0以降）
 チェックされていた場合、当たり判定に使用するコライダを2D用（Collider2D）にします。
 チェックされていない場合、当たり判定に使用するコライダを3D用（Collider）にします。
 
-### <a name="Group-Collider-AttachRigidBody">Attach Rigid-Body
+<a name="Group-Collider-AttachRigidBody"></a>
+
+### Attach Rigid-Body
 チェックされていた場合、コライダにRigid-Bodyを設定します。  
 Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS6PUのアニメーションデータに指定する衝突時のコールバックの種類が変わるので、目的と実装にあわせて指定してください。
 
-### <a name="Group-Collider-SetIsTrigger">Set "Is Trigger"
+<a name="Group-Collider-SetIsTrigger"></a>
+
+### Set "Is Trigger"
 チェックされていた場合、コライダにトリガーを設定します。  
 オブジェクト同士が「接触しているかどうかだけ検知したい（物理的衝突処理を行わない）」場合にトリガーを使用することが多いです。
 
-### <a name="Group-Collider-SizeZ">Collider Size-Z
+<a name="Group-Collider-SizeZ"></a>
+
+### Collider Size-Z
 パーツが描画面に正対している（X軸回転やY軸回転していない）時のコライダのZ軸方向の厚みです。  
 当たり判定が円形である場合、コライダはカプセルになり、その円柱部の長さになります。  
 当たり判定が四角形である場合、コライダはボックスになり、直方体の厚みになります。
 
 <br>
 
-## <a name="Group-OverwriteConfirm">「Overwrite Confirm」オプション
+<a name="Group-OverwriteConfirm"></a>
+
+## 「Overwrite Confirm」オプション
 このグループには、データを更新インストールする際にデータの上書きの確認を行うかどうかのオプションがまとめられています。
 
 ![Importer-SS6PU-OverwriteConfirm](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/OverwriteConfirm.jpg)
 
-### <a name="Group-OverwriteConfirm-PrefabAnimation">Prefab-Animation
+<a name="Group-OverwriteConfirm-PrefabAnimation"></a>
+
+### Prefab-Animation
 チェックされていると、アニメーション用プレハブを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-PrefabEffect">Prefab-Effect
+<a name="Group-OverwriteConfirm-PrefabEffect"></a>
+
+### Prefab-Effect
 チェックされていると、エフェクト用プレハブを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-DataProject">Data-CellMap（Ver.2.0.0以降）
+<a name="Group-OverwriteConfirm-DataProject"></a>
+
+### Data-CellMap（Ver.2.0.0以降）
 チェックされていると、プロジェクトの静的データを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-DataCellMap">Data-CellMap
+<a name="Group-OverwriteConfirm-DataCellMap"></a>
+
+### Data-CellMap
 チェックされていると、セルマップの静的データを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-DataAnimation">Data-Animation
+<a name="Group-OverwriteConfirm-DataAnimation"></a>
+
+### Data-Animation
 チェックされていると、アニメーションの静的データを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-DataEffect">Data-Effect
+<a name="Group-OverwriteConfirm-DataEffect"></a>
+
+### Data-Effect
 チェックされていると、エフェクトの静的データを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-DataSequence">Data-Sequence（Ver.2.1.4以降）
+<a name="Group-OverwriteConfirm-DataSequence"></a>
+
+### Data-Sequence（Ver.2.1.4以降）
 チェックされていると、シーケンスの静的データを上書しようとした場合に確認ダイアログが出ます。
 
-### <a name="Group-OverwriteConfirm-MaterialsForAnimation">Materials for Animation（Ver.2.1.4未満）
+<a name="Group-OverwriteConfirm-MaterialsForAnimation"></a>
+
+### Materials for Animation（Ver.2.1.4未満）
 チェックされていると、アニメーション用のマテリアルを上書しようとした場合に確認ダイアログが出ます。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
-### <a name="Group-OverwriteConfirm-MaterialsForEffect">Materials for Effect（Ver.2.1.4未満）
+<a name="Group-OverwriteConfirm-MaterialsForEffect"></a>
+
+### Materials for Effect（Ver.2.1.4未満）
 チェックされていると、エフェクト用のマテリアルを上書しようとした場合に確認ダイアログが出ます。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
-### <a name="Group-OverwriteConfirm-Textures">Textures
+<a name="Group-OverwriteConfirm-Textures"></a>
+### Textures
 チェックされていると、テクスチャを上書しようとした場合に確認ダイアログが出ます。
 
 <br>
 
-## <a name="Group-CheckingSSxxVersion">「Checking SSxx Version」オプション
+<a name="Group-CheckingSSxxVersion"></a>
+
+## 「Checking SSxx Version」オプション
 このグループには、データのバージョンチェックを行って対応していないデータの無効バージョンのチェックなどを行うかどうかのオプションがまとめられています。  
   
 チェックされている場合は、「SpriteStudio6のデータであるに関わらず、対応バージョンではない」データである場合に警告を出します（主にアプリケーション開発時でのデータミスのチェッカになると思います）。  
@@ -162,24 +223,36 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-CheckingVersion](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/CheckingSSxxVersion.jpg)
 
-### <a name="Group-CheckingVersion-SSPJ">SSPJ(Project)
+<a name="Group-CheckingVersion-SSPJ"></a>
+
+### SSPJ(Project)
 チェックされていると、SpriteStudio6のプロジェクト（sspj）の無効バージョンチェックを行います。
 
-### <a name="Group-CheckingVersion-SSCE">SSCE(CellMap)
+<a name="Group-CheckingVersion-SSCE"></a>
+
+### SSCE(CellMap)
 チェックされていると、SpriteStudio6のセルマップ（ssce）の無効バージョンチェックを行います。
 
-### <a name="Group-CheckingVersion-SSAE">SSAE(Animation)
+<a name="Group-CheckingVersion-SSAE"></a>
+
+### SSAE(Animation)
 チェックされていると、SpriteStudio6のアニメーション（ssae）の無効バージョンチェックを行います。
 
-### <a name="Group-CheckingVersion-SSEE">SSEE(Effect)
+<a name="Group-CheckingVersion-SSEE"></a>
+
+### SSEE(Effect)
 チェックされていると、SpriteStudio6のエフェクト（ssee）の無効バージョンチェックを行います。
 
-### <a name="Group-CheckingVersion-SSQE">SSQE(Sequence)
+<a name="Group-CheckingVersion-SSQE"></a>
+
+### SSQE(Sequence)
 チェックされていると、SpriteStudio6のシーケンス（ssqe）の無効バージョンチェックを行います。
 
 <br>
 
-## <a name="Group-Advanced"> 高度(Advanced)なオプション
+<a name="Group-Advanced"></a>
+
+## 高度(Advanced)なオプション
 基本的に本オプション群はみだりに変更しないでください。  
 また、変更する際でもSS6PUの詳細な仕様を十分に理解してから行うようにしてください（設定を間違えると誤動作などを起こす可能性があるオプション群です）。  
 
@@ -191,7 +264,9 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 - [「Preset Material」オプション](#Group-Advanced-PresetMaterial)（Ver.1.x系）
 - [「Holder Asset」オプション](#Group-Advanced-HolderAsset)（Ver.2.0以降）
 
-### <a name="Group-Advanced-NamingAssets">「Naming Assets」オプション
+<a name="Group-Advanced-NamingAssets"></a>
+
+### 「Naming Assets」オプション
 各データのアセット名を付ける際に、データ種別やsspj名を接頭語として付与するためのオプション群です。  
 主に、アセットバンドルなどにデータを格納する際に名前が重複しないようにするためのものですが、初期設定の段階で基本的には重複しないように設定されています（「Add SSPJ-Name」以外は、原則として変更する必要のないオプションです）。  
 通常の使用方法では回避できないアセットバンドルへの格納状態などを制御する際に使用してください。  
@@ -202,81 +277,126 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedNamingAssets](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssets.jpg)
 
-#### <a name="Group-Advanced-NamingAssets-AddSSPJName">Add SSPJ-Name
+<a name="Group-Advanced-NamingAssets-AddSSPJName"></a>
+
+#### Add SSPJ-Name
 インポートしたSpriteStudio6のプロジェクト（sspj）のファイル名を追加します。
 
-#### <a name="Group-Advanced-NamingAssets-Texture">Texture
+<a name="Group-Advanced-NamingAssets-Texture"></a>
+
+#### Texture
 テクスチャに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-PrefabAnimation">Prefab-Animation
+<a name="Group-Advanced-NamingAssets-PrefabAnimation"></a>
+
+#### Prefab-Animation
 アニメーション用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-PrefabEffect">Prefab-Effect
+<a name="Group-Advanced-NamingAssets-PrefabEffect"></a>
+
+#### Prefab-Effect
 エフェクト用プレハブに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataProject">Data-Project（Ver.2.0.0以降）
+<a name="Group-Advanced-NamingAssets-DataProject"></a>
+
+#### Data-Project（Ver.2.0.0以降）
 プロジェクト（SSPJファイルに相当）の静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataCellMap">Data-CellMap
+<a name="Group-Advanced-NamingAssets-DataCellMap"></a>
+
+#### Data-CellMap
 セルマップの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataAnimation">Data-Animation
+<a name="Group-Advanced-NamingAssets-DataAnimation"></a>
+
+#### Data-Animation
 アニメーションの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataEffect">Data-Effect
+<a name="Group-Advanced-NamingAssets-DataEffect"></a>
+
+#### Data-Effect
 エフェクトの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-DataSequence">Data-Sequence（Ver.2.0.0以降）
+<a name="Group-Advanced-NamingAssets-DataSequence"></a>
+
+#### Data-Sequence（Ver.2.0.0以降）
 シーケンスの静的データに付ける接頭句を指定します（空欄にすると何も付与しません）。
 
-#### <a name="Group-Advanced-NamingAssets-MaterialAnimation">Material-Animation（Ver.2.1.4未満）
+<a name="Group-Advanced-NamingAssets-MaterialAnimation"></a>
+
+#### Material-Animation（Ver.2.1.4未満）
 アニメーション用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
-#### <a name="Group-Advanced-NamingAssets-MaterialEffect">Material-Effect（Ver.2.1.4未満）
+<a name="Group-Advanced-NamingAssets-MaterialEffect"></a>
+
+#### Material-Effect（Ver.2.1.4未満）
 エフェクト用マテリアルに付ける接頭句を指定します（空欄にすると何も付与しません）。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
-### <a name="Group-Advanced-NamingAssetFolders">「Naming Asset-Folders」オプション
+<a name="Group-Advanced-NamingAssetFolders"></a>
+
+### 「Naming Asset-Folders」オプション
 各データ別の格納サブフォルダ名を変更することができるオプション群です。  
 本グループも[「Naming Assets」オプション](#Group-Advanced-NamingAssets)と同様に、特殊な格納状態が必要になった時以外は変更する必要のないオプションです。  
 
 ![Importer-SS6PU-AdvancedNamingAssetFolders](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_NamingAssetFolders.jpg)
 
-#### <a name="Group-Advanced-NamingAssetFolders-Texture">Texture
+<a name="Group-Advanced-NamingAssetFolders-Texture"></a>
+
+#### Texture
 テクスチャを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-PrefabAnimation">Prefab-Animation
+<a name="Group-Advanced-NamingAssetFolders-PrefabAnimation"></a>
+#### Prefab-Animation
 アニメーション用プレハブを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-PrefabEffect">Prefab-Effect
+<a name="Group-Advanced-NamingAssetFolders-PrefabEffect"></a>
+
+#### Prefab-Effect
 エフェクト用プレハブを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-DataProject">Data-Project（Ver.2.0.0以降）
+<a name="Group-Advanced-NamingAssetFolders-DataProject"></a>
+
+#### Data-Project（Ver.2.0.0以降）
 プロジェクト（SSPJファイルに相当）の静的データを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-DataCellMap">Data-CellMap
+<a name="Group-Advanced-NamingAssetFolders-DataCellMap"></a>
+
+#### Data-CellMap
 セルマップの静的データを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-DataAnimation">Data-Animation
+<a name="Group-Advanced-NamingAssetFolders-DataAnimation"></a>
+
+#### Data-Animation
 アニメーションの静的データを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-DataEffect">Data-Effect
+<a name="Group-Advanced-NamingAssetFolders-DataEffect"></a>
+
+#### Data-Effect
 エフェクトの静的データを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-DataSequence">Data-Sequence（Ver.2.0.0以降）
+<a name="Group-Advanced-NamingAssetFolders-DataSequence"></a>
+
+#### Data-Sequence（Ver.2.0.0以降）
 シーケンスの静的データを格納するサブフォルダ名を指定します。
 
-#### <a name="Group-Advanced-NamingAssetFolders-MaterialAnimation">Material-Animation（Ver.2.1.4未満）
+<a name="Group-Advanced-NamingAssetFolders-MaterialAnimation"></a>
+
+#### Material-Animation（Ver.2.1.4未満）
 アニメーション用マテリアルを格納するサブフォルダ名を指定します。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
-#### <a name="Group-Advanced-NamingAssetFolders-MaterialEffect">Material-Effect（Ver.2.1.4未満）
+<a name="Group-Advanced-NamingAssetFolders-MaterialEffect"></a>
+
+#### Material-Effect（Ver.2.1.4未満）
 エフェクト用マテリアルを格納するサブフォルダ名を指定します。  
 ※Ver.2.0.0～Ver.2.1.2においては、設定できますが実際に機能していません（機能する状況が存在しません）。
 
 
-### <a name="Group-Advanced-AttributePacking">「Attribute data Packing」オプション
+<a name="Group-Advanced-AttributePacking"></a>
+
+### 「Attribute data Packing」オプション
 アニメーションの各アトリビュートデータの格納形式（データ圧縮方式）を変更するためのオプション群です。  
 このオプションは、変更に際してSS6PUの格納データ仕様への理解が必要になります。  
 各アトリビュートに対して使用不可能なデータ形式は選択できないようになっていますが、これらのデータ格納形式はデータの大きさやパフォーマンスに直結することに注意してください（デフォルトの設定は、パフォーマンス優先の設定になっています）。  
@@ -284,73 +404,115 @@ Rigid-Bodyが設定されているか否かでUnityの衝突判定の特性やSS
 
 ![Importer-SS6PU-AdvancedAttributePacking](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_AttributeDataPacking.jpg)
 
-#### <a name="Group-Advanced-AttributePacking-Status">Status
+<a name="Group-Advanced-AttributePacking-Status"></a>
+
+#### Status
 非表示・左右上下反転・イメージ反転や描画チェイン情報の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainCell">Cell
+<a name="Group-Advanced-AttributePacking-PlainCell"></a>
+
+#### Cell
 参照セルの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Position">Position
+<a name="Group-Advanced-AttributePacking-Position"></a>
+
+#### Position
 X/Y/Z座標の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Rotation">Rotation
+<a name="Group-Advanced-AttributePacking-Rotation"></a>
+
+#### Rotation
 X/Y/Z軸回転の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Scaling">Scaling
+<a name="Group-Advanced-AttributePacking-Scaling"></a>
+
+#### Scaling
 X/Yスケールの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-ScalingLocal">ScalingLocal
+<a name="Group-Advanced-AttributePacking-ScalingLocal"></a>
+
+#### ScalingLocal
 X/Yローカルスケールの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-RateOpacity">RateOpacity
+<a name="Group-Advanced-AttributePacking-RateOpacity"></a>
+
+#### RateOpacity
 不透明度の格納形式を選択します。  
 このアトリビュートは、ローカル不透明度・マスク強度と格納領域を共有します。  
   
 ※本項目に「CPE & Interpolate（変化点抽出+補間式）」を指定した場合、「不透明度」を格納する際には「Stadard CPE（変化点抽出）」が適用されます（「ローカル不透明度」「マスク強度」は設定通りになります）。  
 [理由の詳細はこちらの解説を参照してください](#Group-Advanced-AttributePackingKind)。
 
-#### <a name="Group-Advanced-AttributePacking-PartsColor">PartsColor
+<a name="Group-Advanced-AttributePacking-PartsColor"></a>
+
+#### PartsColor
 パーツカラーの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainVertexCorrection">VertexCorrection
+<a name="Group-Advanced-AttributePacking-PlainVertexCorrection"></a>
+
+#### VertexCorrection
 頂点変形の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainOffsetPivot">OffsetPivot
+<a name="Group-Advanced-AttributePacking-PlainOffsetPivot"></a>
+
+#### OffsetPivot
 原点オフセットの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PositionAnchor">PositionAnchor
+<a name="Group-Advanced-AttributePacking-PositionAnchor"></a>
+
+#### PositionAnchor
 X/Yアンカー座標の格納形式を選択します。  
 ※設定項目は存在しますが、SS6PUはアンカーには非対応なので設定しても意味はありません（将来での対応もしくは拡張用に予約してあります）。
 
-#### <a name="Group-Advanced-AttributePacking-PlainSizeForce">SizeForce
+<a name="Group-Advanced-AttributePacking-PlainSizeForce"></a>
+
+#### SizeForce
 X/Yサイズの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainPositionTexture">PositionTexture
+<a name="Group-Advanced-AttributePacking-PlainPositionTexture"></a>
+
+#### PositionTexture
 UV X/Y移動の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainRotationTexture">RotationTexture
+<a name="Group-Advanced-AttributePacking-PlainRotationTexture"></a>
+
+#### RotationTexture
 UV回転の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-PlainScalingTexture">ScalingTexture
+<a name="Group-Advanced-AttributePacking-PlainScalingTexture"></a>
+
+#### ScalingTexture
 UV X/Yスケールの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-RadiusCollision">RadiusCollision
+<a name="Group-Advanced-AttributePacking-RadiusCollision"></a>
+
+#### RadiusCollision
 当たり半径の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-UserData">UserData
+<a name="Group-Advanced-AttributePacking-UserData"></a>
+
+#### UserData
 ユーザーデータの格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Instance">Instance
+<a name="Group-Advanced-AttributePacking-Instance"></a>
+
+#### Instance
 インスタンス（再生設定）の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Effect">Effect
+<a name="Group-Advanced-AttributePacking-Effect"></a>
+
+#### Effect
 エフェクト（再生設定）の格納形式を選択します。
 
-#### <a name="Group-Advanced-AttributePacking-Deform">Deform
+<a name="Group-Advanced-AttributePacking-Deform"></a>
+
+#### Deform
 デフォームの格納形式を選択します。  
 ※デフォルトの（初期設定から変更していない）状態では、本項目だけ「CPE＋Interpolate」になっています。これは、デフォームのデータが他のアトリビュートに比べて単位データが大きいために、データが容易に肥大化する可能性が高いので初期状態の圧縮方法を変えています。
 
-### <a name="Group-Advanced-PresetMaterial">「Preset Material」オプション（Ver.1.x系）
+<a name="Group-Advanced-PresetMaterial"></a>
+
+### 「Preset Material」オプション（Ver.1.x系）
 アニメーションのターゲット合成に使用するマテリアルを設定するためのオプション群です。  
 本項目は、Ver.1.x系にしか存在しません（Ver.2.x系から描画に使用するマテリアルは、実行時に動的に作成されるために静的データとして保持していません）。  
 
@@ -367,46 +529,72 @@ UV X/Yスケールの格納形式を選択します。
 ![Importer-UnityNative-PresetMaterial-NonMasked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_NonMasked.jpg)
 ![Importer-UnityNative-PresetMaterial-Masked](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/SS6PU/Advanced_PresetMaterial_Masked.jpg)
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUMaskPreDraw">[Mask]Pre-Draw
+<a name="Group-Advanced-PresetMaterial-SS6PUMaskPreDraw"></a>
+
+#### [Mask]Pre-Draw
 マスクパーツの描画前描画に使用するマテリアルです。  
 ※「描画前描画」は、マスクを正常に効果させるために描画の前に行う特別な描画の工程のことをさします。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUMaskDraw">[Mask]Draw
+<a name="Group-Advanced-PresetMaterial-SS6PUMaskDraw"></a>
+
+#### [Mask]Draw
 マスクパーツの描画で使用するマテリアルです。  
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMix">[Sprite]Mix
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteMix"></a>
+
+#### [Sprite]Mix
 通常パーツの「ミックス」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteAdd">[Sprite]Add
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteAdd"></a>
+
+#### [Sprite]Add
 通常パーツの「加算（Add）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteSub">[Sprite]Sub
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteSub"></a>
+
+#### [Sprite]Sub
 通常パーツの「減算（Subtract）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMul">[Sprite]Mul
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteMul"></a>
+
+#### [Sprite]Mul
 通常パーツの「アルファ乗算（Multiple）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteMulNA">[Sprite]MulNA
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteMulNA"></a>
+
+#### [Sprite]MulNA
 通常パーツの「乗算（Multiple-NonAlpha）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteScr">[Sprite]Scr
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteScr"></a>
+
+#### [Sprite]Scr
 通常パーツの「スクリーン（Screen）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteExc">[Sprite]Exc
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteExc"></a>
+
+#### [Sprite]Exc
 通常パーツの「除外（Exclude）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUSpriteInv">[Sprite]Inv
+<a name="Group-Advanced-PresetMaterial-SS6PUSpriteInv"></a>
+
+#### [Sprite]Inv
 通常パーツの「反転（Inverse）」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUEffectMix">[Effect]Mix
+<a name="Group-Advanced-PresetMaterial-SS6PUEffectMix"></a>
+
+#### [Effect]Mix
 エフェクトパーツの「ミックス」に使用するマテリアルです。
 
-#### <a name="Group-Advanced-PresetMaterial-SS6PUEffectAdd">[Effect]Add
+<a name="Group-Advanced-PresetMaterial-SS6PUEffectAdd"></a>
+
+#### [Effect]Add
 エフェクトパーツの「加算（Add）」に使用するマテリアルです。
 
 <br>
 
-### <a name="Group-Advanced-HolderAsset">「Holder Asset」オプション（Ver.2.0.0以降）
+<a name="Group-Advanced-HolderAsset"></a>
+
+### 「Holder Asset」オプション（Ver.2.0.0以降）
 ここで設定する「アセットホルダ」は少々特殊な目的を持っています。  
 「アセットホルダ」自体の詳細は[こちら（アセットホルダ用インスペクタ詳細解説）](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%83%9B%E3%83%AB%E3%83%80%E7%94%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E8%A9%B3%E7%B4%B0%E8%A7%A3%E8%AA%AC#Aboud-HolderAsset)を参照ください。  
 
@@ -420,7 +608,9 @@ UV X/Yスケールの格納形式を選択します。
 
 ---
 
-## <a name="Group-Advanced-AttributePackingKind">アトリビュートの格納形式の特性について
+<a name="Group-Advanced-AttributePackingKind"></a>
+
+## アトリビュートの格納形式の特性について
 SS6PUの「アトリビュートの格納形式」は「アトリビュートデータの圧縮方法」と直結しています。  
 
 その上で、下記の注意点があります。
@@ -443,12 +633,16 @@ SS6PUの「アトリビュートの格納形式」は「アトリビュートデ
 現実的には、（SS6PUの内部実装で）各形式の格納をするための「格納前の生（RAW）データ」を作成する「最基底」のデータ構造としての存在意義が一番大きい形式です。  
 使用機会があるとすれば、「データ容量がどれだけ大きくなっても構わないから、アニメーションの再生のCPU負荷ができるだけ最低限になるように保証したい」場合程度でしょう（様々なコストを度外視できる状態でないと実用になりません）。
 
+<br>
+
 ### **「Standard CPE」（変化点抽出: Changing-Point Extract）**
 現状、唯一「全てのアトリビュート」に対応した格納形式で、「SS6PUの基礎データ格納形式」です。  
 アトリビュート毎に、キーデータ間の補間を全て展開した上で、「値が変化している」箇所を抽出・辞書化して格納しています。  
 ただし、常に補間が発生しているようなデータに対しては、データサイズが非圧縮に漸近するというデメリットを持っています。  
 
 現在設定可能な格納方式の中で、現実的にプレーヤーの動作が最も高速な格納形式です（他の格納形式は、主に本形式のデータサイズ面でのデメリットを緩和するための派生形式ともいえるため、本形式よりも処理量が増えています）。
+
+<br>
 
 ### **「CPE + Flyweight」（変化点抽出 + GoF's Flyweight pattern）**
 Standard CPEでのデータの増加を抑えるために「GoF's Flyweight pattern」を併用して、同じデータ値の重複格納を抑制した格納形式です（「（Standard CPEでは）各アニメーション中の各アトリビュート毎で持っている変化点での値辞書を、複数のアニメーションとアトリビュート間での共通辞書に変えた」と言い換えることができます）。  
@@ -479,6 +673,8 @@ Standard CPEでのデータの増加を抑えるために「GoF's Flyweight patt
 - パーツカラー色成分専用Color値
 
 同じfloat（浮動小数）の辞書が3分割されているのは、これらを全てひとつの辞書に集めてしまうと辞書のオーバーフローが相当な頻度で起こるため、それを緩和する目的で辞書の使用状態を分散させているためです。  
+
+<br>
 
 ### **「CPE & Interpolate」（変化点抽出 + 補間式）**
 Standard CPEでのデータの増加を抑えるために、「直線」「加速」「減速」のCPU負荷が低い補間式を用いている箇所は補間式のまま格納し・その他のリアルタイムで計算すると負荷が大きい補間式については展開した後にCPEを適用する方式です。  

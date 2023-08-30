@@ -5,7 +5,9 @@ SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Playe
 
 ---
 
-## <a name="Menu">機能解説メニュー
+<a id="Menu"></a>
+
+## 機能解説メニュー
 
 - [基本仕様](#Timeline-Basic)
 - [Timelineへの配置方法](#Timeline-SetTimeline)
@@ -16,7 +18,9 @@ SS6Player For Unity（以降「SS6PU」）の[「SpriteStudio6 Player（SS6Playe
 
 ---
 
-## <a name="Timeline-Basic">基本仕様
+<a id="Timeline-Basic"></a>
+
+## 基本仕様
 SS6Playerモードでインポートした下記のプレハブ（のシーン上の実体＝オブジェクト）は、（Unityの）Timeline上で制御することが可能です。  
 - 「アニメーション」オブジェクト（「Script_SpriteStudio6_Root」コンポーネント）
 - 「エフェクト」オブジェクト（「Script_SpriteStudio6_RootEffect」コンポーネント）
@@ -33,7 +37,9 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 
 ---
 
-## <a name="Timeline-SetTimeline">Timelineへの配置方法
+<a id="Timeline-SetTimeline"></a>
+
+## Timelineへの配置方法
 シーンを制御するTimelineを作成して、シーン上に配置したSS6PUのアニメーションをTimeline上に設定する簡単な手順を解説します。  
 
 基本的に、UnityのTimeline機能そのものの仕様や扱い方などについては、[UnityのTimelineの解説](https://docs.unity3d.com/ja/2018.4/Manual/TimelineSection.html)などをご参照ください。  
@@ -41,7 +47,9 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 
 <br>
 
-### <a name="Timeline-SetTimeline-CreateAsset">Timelineのアセットとインスタンスを作成
+<a id="Timeline-SetTimeline-CreateAsset"></a>
+
+### Timelineのアセットとインスタンスを作成
 
 1. Timelineアセットを作成  
     Projectウィンドウで、Timelineアセットを作成するアセットフォルダを選択して、右クリックから[Create]-[Timeline]を選択します。  
@@ -64,7 +72,9 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 
 <br>
 
-### <a name="Timeline-SetTimeline-SetAnmationScene">シーンに操作対象のアニメーションを設置
+<a id="Timeline-SetTimeline-SetAnmationScene"></a>
+
+### シーンに操作対象のアニメーションを設置
 
 4. シーン上にTimelineで制御するアニメーションを設置  
     ![Timeline_Play_Step04](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Timeline/Timeline_Play_Step04.jpg)
@@ -92,7 +102,9 @@ SS6Playerモードでインポートした下記のプレハブ（のシーン�
 
 ---
 
-## <a name="Timeline-Complex">Timelineで制御するオブジェクトに複雑な動作をさせる場合
+<a id="Timeline-Complex"></a>
+
+## Timelineで制御するオブジェクトに複雑な動作をさせる場合
 
 Timelineに設置したSS6Playerモードのオブジェクトに対して、もっと複雑な動作などを行わせる場合には下記の手段などで実現できます。  
 
@@ -117,7 +129,9 @@ Timelineに設置したSS6Playerモードのオブジェクトに対して、も
 
 ---
 
-## <a name="Timeline-Callback">コールバック機能
+<a id="Timeline-Callback"></a>
+
+## コールバック機能
 下記のオブジェクト（コンポーネント）は、共通して「Timeline上で動作している時に、コールバックを発生」する機能を持っています。  
 
 - 「アニメーション」オブジェクト（「Script_SpriteStudio6_Root」コンポーネント）

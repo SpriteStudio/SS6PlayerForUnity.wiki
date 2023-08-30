@@ -35,43 +35,53 @@ Ver.2.0以降のバージョンは、シーケンス機能及びカスタムシ�
 SS6Player for Unityは、各バージョンによって対応している SpriteStudio 及び Unity のバージョンが異なっています。  
 詳細は、[こちら（対応バージョン一覧）](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7)を参照ください。  
 
-## <a name="StartUp">初めての方
+<a id="StartUp"></a>
+
+## 初めての方
 - [Unityにアニメーションを表示する](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity/)
 - [複数のsspjをUnity上で連続再生する](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity_continuous_play/) 
 - [Unityでキャラクターを動かす方法](https://www.webtech.co.jp/help/ja/spritestudio7/guide/output/unity_chara_action/)
 
 <br>
 
-## <a name="Process-To-Import">データのインポート手順
+<a id="Process-To-Import"></a>
+
+## データのインポート手順
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
 
 <br>
 
-## <a name="Process-To-Play">アニメーションの再生
+<a id="Process-To-Play"></a>
+
+## アニメーションの再生
 [こちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F)
 
 [スクリプトの解説はこちらを参照してください。](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 <br>
 
-## <a name="sample">サンプルプログラム
+<a id="sample"></a>
+
+## サンプルプログラム
 [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。 
 
 ※Ver.2.0以前は（Unityプロジェクト内の）「SpriteStudio6Sample」というアセットフォルダにサンプルが格納されていましたが、Ver.2.1以降は「SpriteStudio6/Sample」の下に移動しております。ご注意ください。  
 
 <br>
 
-## <a name="branch">各ブランチの違い
+<a id="branch"></a>
+
+## 各ブランチの違い
 SS6PUは現在3つのブランチを持っています。
 
 - [masterブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/master/)  
-現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります（本Wikiの先頭に書かれているバージョンも、原則このバージョンです）。
+    現在の安定版のバージョンで、原則UnityのAssetStoreで提供されているバージョンと同じものになります（本Wikiの先頭に書かれているバージョンも、原則このバージョンです）。
 - [developブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/develop/)  
-現在の最新バージョンで、SS6PU本体のみのものです。  
-原則masterブランチよりも新しく、機能追加やバグ修正が先行して行われているバージョンになります。  
-ただし、状況によってmasterブランチのものよりも安定性に欠ける場合があります。
+    現在の最新バージョンで、SS6PU本体のみのものです。  
+    原則masterブランチよりも新しく、機能追加やバグ修正が先行して行われているバージョンになります。  
+    ただし、状況によってmasterブランチのものよりも安定性に欠ける場合があります。
 - [sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/)  
-サンプルコードを集めたブランチです（SS6PU本体はdevelopブランチと同じバージョンが反映されていますので、違いはサンプルの有無となります）。
+    サンプルコードを集めたブランチです（SS6PU本体はdevelopブランチと同じバージョンが反映されていますので、違いはサンプルの有無となります）。
 
 状況に応じて、必要とするブランチを使い分けていただくことが可能です。
 
@@ -103,7 +113,9 @@ https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTE
 
 <br>
 
-## <a name="inquiry">お問い合わせ
+<a id="inquiry"></a>
+
+## お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SS6PlayerForUnity/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
 <a href="https://github.com/SpriteStudio/SS6PlayerForUnity/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
