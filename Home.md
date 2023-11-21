@@ -63,7 +63,7 @@ SS6Player for Unityは、各バージョンによって対応している Sprite
 <a id="sample"></a>
 
 ## サンプルプログラム
-[sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。 
+[sampledevelopブランチ](https://github.com/SpriteStudio/SS6PlayerForUnity/tree/sampledevelop/Assets/SpriteStudio6/Sample)にアニメーション制御のサンプルが含まれていますので参考にしてください。 
 
 ※Ver.2.0以前は（Unityプロジェクト内の）「SpriteStudio6Sample」というアセットフォルダにサンプルが格納されていましたが、Ver.2.1以降は「SpriteStudio6/Sample」の下に移動しております。ご注意ください。  
 
