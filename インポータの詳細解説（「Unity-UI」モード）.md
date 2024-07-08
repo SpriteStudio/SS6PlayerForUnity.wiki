@@ -225,8 +225,11 @@ Canvas下に設置したプレハブ（の実体）は、（UI.Imageと同様の
 ![InitialPlay-UnityUI-AddStep02b](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Play_Step02b.jpg)
 
 また、このボタンを「Animatorでの状態遷移を利用したアニメーションの変化」にする場合を追記します。  
+
 3. シーンに設置したオブジェクト（プレハブの実体）を選択して、上記の2で追加したUI.Buttonのインスペクタ内にある「Transition」を「Animation」に変更します。  
+
 4. （一番簡単な方法としては）3で「Animation」に切り替わったら表示される「Auto Generate Animation」をクリックすると、遷移を管理するAnimatorを格納するアセットフォルダとアセット名を指定するためのファイルダイアログが開きますので指定します。  
+
 5. 4が終了するとAnimatorが生成され、オブジェクトに設置されます。このAnimatorの遷移設定を変更するために上部メニューから[Window]-[Animation]-[Animator]を選択して、Animatorの遷移設定のウィンドウを開きます（オブジェクトのインスペクタの「Animator」に表示されている「Controller」をダブルクリックしても同様にAnimatorのウィンドウが開きます）。  
 
 ![InitialPlay-UnityUI-AddStep02c](https://github.com/SpriteStudio/SS6PlayerForUnity/wiki/images/Importer/UnityUI/Play_Step02c.jpg)
