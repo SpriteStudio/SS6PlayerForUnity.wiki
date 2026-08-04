@@ -2,8 +2,7 @@
 
 # SS6Player For Unity v2.2.5 : master
 
-## SS6Player For Unity v2.1.28 : develop
-## SS6Player For Unity v2.2.9 : develop_v2_2_0 / sampledevelop
+## SS6Player For Unity v2.3.0 : develop
 
 Copyright © CRI Middleware Co., Ltd.
 
@@ -14,29 +13,14 @@ Copyright © CRI Middleware Co., Ltd.
 本ソフトウェアは OPTPiX SpriteStudio で作成したアニメーションを Unity 上で再生するためのプレイヤープログラムのパッケージです。  
 OPTPiX SpriteStudio 6, 7用です。OPTPiX SpriteStudio 5を使用する場合は [SS5Player For Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki) を使用してください。  
 
-### （重要）Ver.2.1 と Ver.2.2 の違い
-
-Ver.2.2.0 で **Unity-Nativeモード** のデータとクラスに破壊的変更が加えられました。  
-このため Ver.2.1.x から 2.2.x にアップデートされる場合、**Unity-Nativeモードでインポートしたデータは再インポートが必要**になります。  
-※SS6Player モード、Unity-UI モードに影響はありません。  
-
-#### 変更内容
-
-Unityエディタ上での動作が変わりました。  
-例えばアニメーションをシーンに（AnimationClipを適用しないで）配置した際の挙動が違う他、表示の安定性が向上しています。  
-これはVer.2.1.xで直接マテリアルやレンダラに設定した値群を一度動作クラス内部にバッファリングして描画時に更新するようにしたためです。  
-※Unity-Nativeモードが提供する機能は Ver.2.1.21 と同じです。  
-具体的な変更点は[更新履歴](https://github.com/SpriteStudio/SS6PlayerForUnity/issues/89) を確認してください。   
-
-#### Ver.2.1.x のメンテナンス
-
-当面は Ver.2.2.0 と並行でメンテナンスしていきますが、前述の Unity-Native モードの変更による不都合がない場合は、Ver.2.2.x の利用を推奨しております。
-
-### （重要）Ver.2.0以降に更新される際の注意点  
-Ver.2.0以降のバージョンは、シーケンス機能及びカスタムシェーダ機能への対応の関係から、**Ver.1.x系とはデータが異なっております。**  
-そのため、Ver.1.x系でインポートしたデータも、Ver.2.xでは再インポートする必要があります。  
+### （重要）Ver.2.3.0以降に更新される際の注意点  
+Ver.2.3.0以降のバージョンは、Ver.2.1.x / Ver.2.2.x系でインポートしたデータは使用できません。**格納されているデータが異なっております。**  
+そのため、Ver.2.1.X系及びVer.2.2.x系でインポートしたデータも、Ver.2.3.xでは再インポートする必要があります。  
 また、各種機能を操作する際のクラス・関数なども一部削除・新規作成・変更されております（プログラム面でも互換性が失われております）。  
-ご注意ください。
+ご注意ください。  
+
+また、Ver.2.3.0は、Ver.2.2.x系の動作仕様を受け継いでおりますので、Ver.2.1.x系の動作と実装の更新ではありません（Unity-Nativeモードをご使用の方はご注意ください）。  
+※SS6PモードとUnity-UIモードは、Ver.2.1.x系とVer.2.2.x系の仕様差はありませんが、Unity-Nativeモードに限って細かな挙動の差異と実装の異なりがあります。  
 
 <br>
 
