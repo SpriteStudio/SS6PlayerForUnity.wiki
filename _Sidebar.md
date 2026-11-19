@@ -1,6 +1,7 @@
 ### 後継
 - [SpriteStudio Player for Unity](https://github.com/cri-middleware/SSPlayerForUnity)
 - [SS6Player for Unity からのマイグレーション](https://cri-middleware.github.io/SSPlayerForUnity/ja/migration_from_ss6/)
+- [SpriteStudio Docs](https://cri-middleware.github.io/SpriteStudio-Docs/ja/)
 
 ### はじめに
 - [ライセンス](https://github.com/SpriteStudio/SS6PlayerForUnity/blob/master/LICENSE)
