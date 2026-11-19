@@ -122,8 +122,7 @@ https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTE
 
 ## お問い合わせ
 
-ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
-非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+ご質問、ご要望、不具合のご報告は [ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
 再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。  
 
 ### 旧バージョンのドキュメントについて
